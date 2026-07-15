@@ -1,7 +1,7 @@
 <?php
 
 define('HOTELID', 16049);
-define('SITE', 'https://goldenleafresorts.com/');
+define('SITE', '/');
 define('HOST_SITE', 'https://login.retrod.app');
 define('IMG_HOST', 'https://login.retrod.app/proimg/golden-leaf/public/');
 define('ROOM_IMG_HOST', 'https://login.retrod.app/proimg/');

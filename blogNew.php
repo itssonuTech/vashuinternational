@@ -1,3 +1,30 @@
+<?php 
+if (!function_exists('fetchBlog')) {
+    function fetchBlog()
+    {
+        $BlogapiUrl = "https://api.retrod.app/api/blog.php";
+        $BlogResponse = callApi($BlogapiUrl, "GET", ['HotelId' => '16049']);
+        $BlogResponseData = $BlogResponse['json'] ?? [];
+        $blogContent = [];
+        
+        if ($BlogResponseData && isset($BlogResponseData['status']) && $BlogResponseData['status'] === 'success') {
+            foreach ($BlogResponseData['data'] as $item) {
+                $blogContent[] = [
+                    'title'     => $item['title'],
+                    'slug'      => $item['slug'],
+                    'date'      => !empty($item['addOn']) ? date("Y-m-d", strtotime($item['addOn'])) : "",
+                    'shortDesc' => $item['shortDes'],
+                    'desc'      => $item['description'],
+                    'img'       => !empty($item['image'])
+                        ? 'https://login.retrod.app/proimg/golden-leaf/public/' . $item['image']
+                        : "img/blog/demo-img.png"
+                ];
+            }
+        }
+        return $blogContent;
+    }
+}
+?>
 <!doctype html>
 <html class="no-js" lang="en">
 
@@ -8,18 +35,23 @@
     <meta name="description" content="The golden leaf resort- Best resort in jamshedpur">
     <meta name="keywords"
         content="The Golden Leaf Resort is a popular   located in Jamshedpur Jharkhand,  Book now for a premium stay and exceptional service ">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.9.0/css/bootstrap-datepicker.min.css"
-        rel="stylesheet">
     <?php include('screen/link.php') ?>
     <?php
+    $blogContent = fetchBlog();
+    
     $blogtitle = 'BlogNew';
+    $blogData = null;
     if (isset($_GET['id'])) {
-
-        // $id = $_GET['id'] - 1;
         $slug = $_GET['id'];
-        $index = getIndexBySlugName($slug, $blogContentBackup);
-        $blogData = $blogContentBackup[$index];
-        $blogtitle = $blogData['title'];
+        foreach ($blogContent as $item) {
+            if (isset($item['slug']) && $item['slug'] === $slug) {
+                $blogData = $item;
+                break;
+            }
+        }
+        if ($blogData) {
+            $blogtitle = $blogData['title'];
+        }
     }
     ?>
     <title>The Golden Leaf Resort || <?= $blogtitle ?></title>
@@ -1085,7 +1117,7 @@
                                     <nav aria-label="breadcrumb">
                                         <ol class="breadcrumb">
                                             <li class="breadcrumb-item"><a
-                                                    href="https://goldenleafresorts.com/index.php">Home</a></li>
+                                                    href="/index.php">Home</a></li>
                                             <li class="breadcrumb-item active" aria-current="page">Blog New</li>
                                         </ol>
                                     </nav>
@@ -1118,15 +1150,11 @@
         </div> -->
 
 
-        <?php
-
-        if (isset($_GET['id'])) {
-            echo "this execute";
-            // $id = $_GET['id'] - 1;
-            $blogData = $blogContent[$id];
-            $slug = $_GET['id'];
-            $index = getIndexBySlugName($slug, $blogContentBackup);
-            $blogData = $blogContentBackup[$index];
+        <?php if (isset($_GET['id'])) {
+            if (!$blogData) {
+                echo "<h3 style='text-align:center'>Blog not found</h3>";
+                exit;
+            }
 
             $title = $blogData['title'];
             $shortDesc = $blogData['shortDesc'];
@@ -1135,8 +1163,7 @@
             $date = $blogData['date'];
         ?>
         <section id="blogDetailSection">
-            <div class="
-                ">
+            <div class="">
                 <div class="row" style="justify-content: center;">
                     <div class="col-md-8 col-sm-12">
                         <div class="cs-blog-detail">
@@ -1158,31 +1185,42 @@
 
         <?php } else { ?>
         <section id="blogSection">
-            <div class="container">
-                <div class="calendarsec">
-                    <div class="container">
-                        <div class="row" style="position: relative; z-index: 3">
-                            <h2>Select Month and Year</h2>
+            <div class="container mt-5">
+                <div class="row" id="blogSectionContent">
+                    <?php 
+                    if (!empty($blogContent)) {
+                        foreach ($blogContent as $val) {
+                            $date = !empty($val['date']) ? date('M Y', strtotime($val['date'])) : '';
+                            $desc = $val['desc'] ?? '';
+                            $img = $val['img'] ?? '';
+                            $shortDesc = $val['shortDesc'] ?? '';
+                            $slug = $val['slug'] ?? '';
+                            $title = $val['title'] ?? '';
+                            $link = SITE . 'blogNew/' . $slug;
+                            ?>
+                            <div class="col-md-4 mb-3">
+                                <div class="blogItem">
+                                    <div class="img-con"><img src="<?= $img ?>"/></div>
 
-                            <form action="" id="dateForm" method="post" class="mt-3"
-                                style="justify-content: center; margin-bottom:30px;">
-                                <div class="input-group mb-3" style="width: 29%; position: relative;">
-                                    <input type="text" class="form-control" id="monthYearPicker"
-                                        placeholder="Select Month and Year" value="" readonly>
-                                    <div class="input-group-append" style="position: absolute; right: 20px; top: 13px;">
+                                    <a class="titleBtn" href="<?= $link ?>"><h4><?= $title ?></h4>
+                                    <p> <?= $date ?></p>
+                                    </a>
 
+                                    <div class="onHover">
+                                        <h4><?= $title ?></h4>
+                                        <p><?= $shortDesc ?></p>
+                                        <div class="ditailBtn"><a class="" href="<?= $link ?>">Visit Now</a></div>
                                     </div>
                                 </div>
-
-                                <div id="blogSectionContent" class="row">
-
-                                </div>
-                            </form>
-                        </div>
-                    </div>
-
+                            </div>
+                            <?php
+                        }
+                    } else {
+                        echo "<p style='text-align:center;'>No blogs found.</p>";
+                    }
+                    ?>
                 </div>
-
+            </div>
         </section>
         <?php } ?>
 
@@ -1195,78 +1233,7 @@
 
     <?php include('screen/script.php') ?>
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.9.0/js/bootstrap-datepicker.min.js">
-    </script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.30.1/moment.min.js"></script>
-    <script>
-    function getBlog(date = '') {
-        $.ajax({
-            url: 'https://goldenleafresorts.com/include/ajax/blogNew.php',
-            type: 'post',
-            data: {
-                'date': date
-            },
-            success: function(data) {
-                console.log('error is: '+data);
-                var response = JSON.parse(data);
-                var blogCon = '';
 
-                $.each(response, function(key, val) {
-                    var date = moment(val.date).format('MMM YYYY');;
-                    var desc = val.desc;
-                    var frontSite = '<?= SITE ?>';
-                    var img = val.img;
-                    var shortDesc = val.shortDesc;
-                    var slug = val.slug;
-                    var title = val.title;
-                    var link = frontSite + 'blogNew/' + slug
-
-                    blogCon += `
-                            <div class="col-md-4 mb-3">
-                                <div class="blogItem">
-                                    <div class="img-con"><img src="${img}"/></div>
-
-                                    <a class="titleBtn" href=""><h4>${title}</h4>
-                                    <p> ${date}</P>
-                                    </a>
-
-
-                                    <div class="onHover">
-                                        <h4>${title}</h4>
-                                        <p>${shortDesc}</p>
-                                        <div class="ditailBtn"><a class="" href="${link}">Visit Now</a></div>
-                                    </div>
-                                </div>
-                            </div>
-                        `;
-                })
-
-                $('#blogSectionContent').html(blogCon);
-            }
-        })
-    }
-
-    $('#monthYearPicker').datepicker({
-        format: "M",
-        viewMode: "months",
-        minViewMode: "months"
-    }).on('changeDate', function(e) {
-        var selectedMonth = e.date.getMonth() + 1;
-        var selectedYear = e.date.getFullYear();
-        getBlog(selectedMonth + '-' + selectedYear);
-
-        var data = {
-            'month': selectedMonth,
-            'year': selectedYear
-        };
-
-    });
-
-
-    $(document).ready(function() {
-        getBlog();
-    });
-    </script>
 </body>
 
 </html>

@@ -191,7 +191,7 @@ if ($BlogResponseData && isset($BlogResponseData['status']) && $BlogResponseData
 
         <!-- See More Button at the Bottom of the Section -->
         <div class="see-more-section">
-            <a href="https://goldenleafresorts.com/blog" class="see-more-btn">See More Blogs</a>
+            <a href="/blog" class="see-more-btn">See More Blogs</a>
         </div>
     </div>
 </section>
