@@ -1,0 +1,8 @@
+[23-Nov-2024 18:21:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/goldenleafresort/public_html/wp-content/mu-plugins/automation-by-installatron.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/goldenleafresort/public_html/wp-content/mu-plugins/automation-by-installatron.php on line 16
+[17-Dec-2024 21:59:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_filter() in /home/goldenleafresort/public_html/wp-content/mu-plugins/automation-by-installatron.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/goldenleafresort/public_html/wp-content/mu-plugins/automation-by-installatron.php on line 16
