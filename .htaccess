@@ -1,6 +1,5 @@
 Options -MultiViews +FollowSymLinks
 RewriteEngine On
-RewriteBase /
 
 # Route specific blog detail pages (e.g. /blog/my-post-slug)
 RewriteRule ^blog/([^/.]+)/?$ blog.php?id=$1 [QSA,L]
@@ -8,7 +7,7 @@ RewriteRule ^blogNew/([^/.]+)/?$ blogNew.php?id=$1 [QSA,L]
 
 # Extensionless PHP routing
 RewriteCond %{REQUEST_FILENAME} !-d
-RewriteCond %{DOCUMENT_ROOT}/$1.php -f
+RewriteCond %{REQUEST_FILENAME}\.php -f
 RewriteRule ^(.*?)/?$ $1.php [L]
 
 # php -- BEGIN cPanel-generated handler, do not edit
