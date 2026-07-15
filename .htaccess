@@ -1,11 +1,15 @@
-
+Options -MultiViews +FollowSymLinks
 RewriteEngine On
+RewriteBase /
 
-RewriteRule ^([^/\.]+)/([^/\.]+)?$ blog.php?p=$1&id=$2
+# Route specific blog detail pages (e.g. /blog/my-post-slug)
+RewriteRule ^blog/([^/.]+)/?$ blog.php?id=$1 [QSA,L]
+RewriteRule ^blogNew/([^/.]+)/?$ blogNew.php?id=$1 [QSA,L]
 
+# Extensionless PHP routing
 RewriteCond %{REQUEST_FILENAME} !-d
-RewriteCond %{REQUEST_FILENAME}\.php -f
-RewriteRule ^(.*)$ $1.php [NC,L]
+RewriteCond %{DOCUMENT_ROOT}/$1.php -f
+RewriteRule ^(.*?)/?$ $1.php [L]
 
 # php -- BEGIN cPanel-generated handler, do not edit
 # Set the “ea-php74” package as the default “PHP” programming language.
