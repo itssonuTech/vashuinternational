@@ -84,12 +84,12 @@ $RoomResponseData = $RoomResponse['json'] ?? [];
                     $desc = $item['description'];
                     $price = $item['mrp'];
                     $service = [
-                        'img/icon/sve-icon1.png',
-                        'img/icon/sve-icon2.png',
-                        'img/icon/sve-icon3.png',
-                        'img/icon/sve-icon4.png',
-                        'img/icon/sve-icon5.png',
-                        'img/icon/sve-icon6.png'
+                        SITE.'img/icon/sve-icon1.png',
+                        SITE.'img/icon/sve-icon2.png',
+                        SITE.'img/icon/sve-icon3.png',
+                        SITE.'img/icon/sve-icon4.png',
+                        SITE.'img/icon/sve-icon5.png',
+                        SITE.'img/icon/sve-icon6.png'
                     ];
                     $link = BOOKING_HOST;
 
@@ -121,7 +121,6 @@ $RoomResponseData = $RoomResponse['json'] ?? [];
                                     <h4><a  href="'.$link.'">'.$title.'</a></h4>
                                     <p>'.$desc.'</p>
                                     <div class="icon">
-                                    '.$Image.'
                                         <ul>
                                         '.$serviceHtml.'
                                         </ul>

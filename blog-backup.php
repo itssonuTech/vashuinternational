@@ -1085,7 +1085,7 @@
                                     <nav aria-label="breadcrumb">
                                         <ol class="breadcrumb">
                                             <li class="breadcrumb-item"><a
-                                                    href="/index.php">Home</a></li>
+                                                    href="<?= SITE ?>index.php">Home</a></li>
                                             <li class="breadcrumb-item active" aria-current="page">Blog</li>
                                         </ol>
                                     </nav>
@@ -1138,7 +1138,7 @@
                     <div class="col-md-8 col-sm-12">
                         <div class="cs-blog-detail">
                             <div class="cs-main-post">
-                                <img src="/<?= $img ?>" alt="">
+                                <img src="<?= SITE ?><?= $img ?>" alt="">
                             </div>
 
                             <div class="cs-post-option-panel">

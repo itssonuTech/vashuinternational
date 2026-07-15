@@ -268,7 +268,7 @@
         <div class="closeBg"></div>
         <div class="content">
             <div class="closeBox">X</div>
-            <img src="/img/popup.jpeg">
+            <img src="<?= SITE ?>img/popup.jpeg">
         </div>
     </div>
 

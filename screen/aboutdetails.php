@@ -1,15 +1,15 @@
 <section id="about-animate" class="about-area about-p pt-20 pb-10 p-relative fix">
-    <img class="shape" src="img/golden-leaf-icon.png" alt=" hotel golden leaf icon image">
-    <img class="line-art_img" src="img/about/about.line-art.png" alt=" hotel golden leaf about lineart image">
+    <img class="shape" src="<?= SITE ?>img/golden-leaf-icon.png" alt=" hotel golden leaf icon image">
+    <img class="line-art_img" src="<?= SITE ?>img/about/about.line-art.png" alt=" hotel golden leaf about lineart image">
 
     <div class="container">
 
         <div class="row justify-content-center align-items-center">
             <div class="col-lg-6 col-md-12 col-sm-12 mb-3">
                 <div class="imgContent">
-                    <img src="img/about/bar_outside_view.jpg" alt=" hotel golden leaf bar image" class="img1">
-                    <img src="img/about/bar-area.jpg" alt=" hotel golden leaf bar image" class="img2">
-                    <img src="img/about/theater-room.jpg" alt="hotel golden leaf theater hall image" class="img3">
+                    <img src="<?= SITE ?>img/about/bar_outside_view.jpg" alt=" hotel golden leaf bar image" class="img1">
+                    <img src="<?= SITE ?>img/about/bar-area.jpg" alt=" hotel golden leaf bar image" class="img2">
+                    <img src="<?= SITE ?>img/about/theater-room.jpg" alt="hotel golden leaf theater hall image" class="img3">
                 </div>
             </div>
 

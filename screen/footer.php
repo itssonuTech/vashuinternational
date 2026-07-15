@@ -31,7 +31,7 @@ strong.brand {
                 <div class="col-lg-3 col-md-6">
                     <div class="single-widget">
                         <a href="index.php">
-                            <img class="footer_imgs" src="/img/logo/logo.png"
+                            <img class="footer_imgs" src="<?= SITE ?>img/logo/logo.png"
                                 alt=" hotel Golden leaf resorts logo">
                         </a>
                         <p><?php echo $HotelDesc; ?></p>
@@ -201,7 +201,7 @@ strong.brand {
 
                 <div class="col-lg-2">
                     <div class="sitemap_sec">
-                        <a href="sitemap.php">Sitemap</a>
+                        <a href="<?= SITE ?>sitemap.php">Sitemap</a>
                     </div>
 
                 </div>
@@ -228,7 +228,7 @@ strong.brand {
     </div>
 
     <div class="footer-shape">
-        <img src="/img/footer/white-shape-bottom.png" alt="Image">
+        <img src="<?= SITE ?>img/footer/white-shape-bottom.png" alt="Image">
     </div>
 
 </footer>

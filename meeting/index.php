@@ -73,7 +73,7 @@
                         </div>
                         <div class="col-md-6">
 
-                            <img src="img/wedding/meeting-space.png" alt=" golden leaf resort meeting room image">
+                            <img src="<?= SITE ?>/img/wedding/meeting-space.png" alt=" golden leaf resort meeting room image">
                         </div>
 
                         <div class="imagesection">
@@ -81,14 +81,14 @@
                                 <div class="two-column">
                                     <div class="row">
                                         <div class="image-column col-xl-4 col-lg-12 col-md-12">
-                                            <figure class="image"><img src="img/wedding/meeting_room.jpg" alt=" golden leaf resort meeting room"></figure>
+                                            <figure class="image"><img src="<?= SITE ?>/img/wedding/meeting_room.jpg" alt=" golden leaf resort meeting room"></figure>
                                         </div>
                                         <div class="text-column col-xl-4 col-lg-12 col-md-12">
-                                            <figure class="image"><img src="img/wedding/meeting_room-Recovered.jpg" alt="golden leaf resort meeting room"></figure>
+                                            <figure class="image"><img src="<?= SITE ?>/img/wedding/meeting_room-Recovered.jpg" alt="golden leaf resort meeting room"></figure>
                                         </div>
 
                                         <div class="text-column col-xl-4 col-lg-12 col-md-12">
-                                            <figure class="image"><img src="img/wedding/meeting_area-room.jpg" alt="golden leaf resort meeting room"></figure>
+                                            <figure class="image"><img src="<?= SITE ?>/img/wedding/meeting_area-room.jpg" alt="golden leaf resort meeting room"></figure>
                                         </div>
 
 

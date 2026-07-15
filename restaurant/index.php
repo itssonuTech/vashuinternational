@@ -18,7 +18,7 @@
 
     <main>
 
-        <section class="breadcrumb-area d-flex align-items-center" style="background-image:url(img/resturant/resturant-banner-img.jpg);">
+        <section class="breadcrumb-area d-flex align-items-center" style="background-image:url(<?= SITE ?>/img/resturant/resturant-banner-img.jpg);">
             <div class="banner-bottom-pattern"></div>
             <div class="container">
                 <div class="row align-items-center">
@@ -52,7 +52,7 @@
                 <div class="row pb-3">
                     <div class="col-sm-5">
                         <div class="hov-img">
-                            <img src="img/resturant/resturant.png" alt="golden leaf resturant image">
+                            <img src="<?= SITE ?>/img/resturant/resturant.png" alt="golden leaf resturant image">
                         </div>
 
                     </div>
@@ -81,7 +81,7 @@
 
                     <div class="col-md-4 col-sm-6 col-xs-12 mb-3">
                         <div class="hov-img">
-                            <img src="img/resturant/dining_area-img.jpg" alt="golden leaf resturant image" class="hov-img-bottom img-fluid">
+                            <img src="<?= SITE ?>/img/resturant/dining_area-img.jpg" alt="golden leaf resturant image" class="hov-img-bottom img-fluid">
                             <div class="hov-img-top hov-img-slideup">
                                 <div class="hov-img-text">
                                     <h5>Dining</h5>
@@ -93,7 +93,7 @@
 
                     <div class="col-md-4 col-sm-6 col-xs-12 mb-3">
                         <div class="hov-img">
-                            <img src="img/resturant/bar_outside_view.jpg" alt="golden leaf bar image" class="hov-img-bottom img-fluid">
+                            <img src="<?= SITE ?>/img/resturant/bar_outside_view.jpg" alt="golden leaf bar image" class="hov-img-bottom img-fluid">
                             <div class="hov-img-top hov-img-slideup">
                                 <div class="hov-img-text">
                                     <h5>Bar & Lounge</h5>
@@ -105,7 +105,7 @@
 
                     <div class="col-md-4 col-sm-6 col-xs-12 mb-3">
                         <div class="hov-img">
-                            <img src="img/resturant/hotel_spcial_drink.jpg" alt="golden leaf resturant spcial drink image" class="hov-img-bottom img-fluid">
+                            <img src="<?= SITE ?>/<?= SITE ?>/img/resturant/hotel_spcial_drink.jpg" alt="golden leaf resturant spcial drink image" class="hov-img-bottom img-fluid">
                             <div class="hov-img-top hov-img-slideup">
                                 <div class="hov-img-text">
                                     <h5> Cocktails & Light Fare</h5>
@@ -177,7 +177,7 @@
                                 <div class="col-sm-5">
                                     <div class="right-cover">
                                         <h3>Breakfast</h3>
-                                        <img src="img/resturant/breakfast.jpg" class="menu-img img-fluid" alt=" hotel golden resort food image">
+                                        <img src="<?= SITE ?>/img/resturant/breakfast.jpg" class="menu-img img-fluid" alt=" hotel golden resort food image">
                                     </div>
                                 </div>
                             </div>
@@ -212,7 +212,7 @@
                                 <div class="col-sm-5">
                                     <div class="right-cover">
                                         <h3>Small Bites</h3>
-                                        <img src="img/resturant/lunch.jpg" class="menu-img img-fluid" alt=" hotel golden leaf resort brekfast-img">
+                                        <img src="<?= SITE ?>/img/resturant/lunch.jpg" class="menu-img img-fluid" alt=" hotel golden leaf resort brekfast-img">
                                     </div>
                                 </div>
                             </div>
@@ -247,7 +247,7 @@
                                 <div class="col-sm-5">
                                     <div class="right-cover">
                                         <h3>PIzza</h3>
-                                        <img src="img/resturant/dinner.jpg" class="menu-img img-fluid" alt="hotel golden resort food image">
+                                        <img src="<?= SITE ?>/img/resturant/dinner.jpg" class="menu-img img-fluid" alt="hotel golden resort food image">
                                     </div>
                                 </div>
                             </div>
@@ -282,7 +282,7 @@
                                 <div class="col-sm-5">
                                     <div class="right-cover">
                                         <h3>Dessert</h3>
-                                        <img src="img/resturant/dessert.jpg" class="menu-img img-fluid" alt=" hotel golden resort food image">
+                                        <img src="<?= SITE ?>/img/resturant/dessert.jpg" class="menu-img img-fluid" alt=" hotel golden resort food image">
                                     </div>
                                 </div>
                             </div>
@@ -314,7 +314,7 @@
                                 <div class="col-sm-5">
                                     <div class="right-cover">
                                         <h3>Salads</h3>
-                                        <img src="img/resturant/salads.jpg" class="menu-img img-fluid" alt="hotel golden resort food image">
+                                        <img src="<?= SITE ?>/img/resturant/salads.jpg" class="menu-img img-fluid" alt="hotel golden resort food image">
                                     </div>
                                 </div>
                             </div>
@@ -345,7 +345,7 @@
                                 <div class="col-sm-5">
                                     <div class="right-cover">
                                         <h3>Drink</h3>
-                                        <img src="img/resturant/hotel_spcial_drink.jpg" class="menu-img img-fluid" alt="golden leaf special drink image">
+                                        <img src="<?= SITE ?>/img/resturant/hotel_spcial_drink.jpg" class="menu-img img-fluid" alt="golden leaf special drink image">
                                     </div>
                                 </div>
                             </div>
@@ -392,93 +392,93 @@
                 <div class="row no-gutter gallery slideanim">
 
                     <div class="col-sm-4 portfolio-item">
-                        <a href="img/resturant/bar_outside_view.jpg" data-fancybox="restaurantImg" class="portfolio-link">
+                        <a href="<?= SITE ?>/img/resturant/bar_outside_view.jpg" data-fancybox="restaurantImg" class="portfolio-link">
                             <div class="caption">
                                 <div class="caption-content">
                                     <i class="fa fa-instagram fa-3x"></i>
                                 </div>
                             </div>
-                            <img src="img/resturant/bar_outside_view.jpg" class="img-fluid " alt="hotel golden leaf bar image">
+                            <img src="<?= SITE ?>/img/resturant/bar_outside_view.jpg" class="img-fluid " alt="hotel golden leaf bar image">
                         </a>
                     </div>
                     <div class="col-sm-4 portfolio-item">
-                        <a href="img/resturant/bar-img.jpg" data-fancybox="restaurantImg" class="portfolio-link">
+                        <a href="<?= SITE ?>/img/resturant/bar-img.jpg" data-fancybox="restaurantImg" class="portfolio-link">
                             <div class="caption">
                                 <div class="caption-content">
                                     <i class="fa fa-instagram fa-3x"></i>
                                 </div>
                             </div>
-                            <img src="img/resturant/bar-img.jpg" class="img-fluid" alt="hotel golden leaf bar image">
+                            <img src="<?= SITE ?>/img/resturant/bar-img.jpg" class="img-fluid" alt="hotel golden leaf bar image">
                         </a>
                     </div>
                     <div class="col-sm-4 portfolio-item">
-                        <a href="img/resturant/hotel_spcial_drink.jpg" data-fancybox="restaurantImg" class="portfolio-link">
+                        <a href="<?= SITE ?>/img/resturant/hotel_spcial_drink.jpg" data-fancybox="restaurantImg" class="portfolio-link">
                             <div class="caption">
                                 <div class="caption-content">
                                     <i class="fa fa-instagram fa-3x"></i>
                                 </div>
                             </div>
-                            <img src="img/resturant/hotel_spcial_drink.jpg" class="img-fluid" alt="hotel golden leaf special drink image">
+                            <img src="<?= SITE ?>/img/resturant/hotel_spcial_drink.jpg" class="img-fluid" alt="hotel golden leaf special drink image">
                         </a>
                     </div>
                     <div class="col-sm-4 portfolio-item">
-                        <a href="img/resturant/guest_image.jpg" data-fancybox="restaurantImg" class="portfolio-link">
+                        <a href="<?= SITE ?>/img/resturant/guest_image.jpg" data-fancybox="restaurantImg" class="portfolio-link">
                             <div class="caption">
                                 <div class="caption-content">
                                     <i class="fa fa-instagram fa-3x"></i>
                                 </div>
                             </div>
-                            <img src="img/resturant/guest_image.jpg" class="img-fluid" alt="hotel golden leaf restaurant image">
+                            <img src="<?= SITE ?>/img/resturant/guest_image.jpg" class="img-fluid" alt="hotel golden leaf restaurant image">
                         </a>
                     </div>
                     <div class="col-sm-4 portfolio-item">
-                        <a href="img/resturant/cafe-area.jpg" data-fancybox="restaurantImg" class="portfolio-link">
+                        <a href="<?= SITE ?>/img/resturant/cafe-area.jpg" data-fancybox="restaurantImg" class="portfolio-link">
                             <div class="caption">
                                 <div class="caption-content">
                                     <i class="fa fa-instagram fa-3x"></i>
                                 </div>
                             </div>
-                            <img src="img/resturant/cafe-area.jpg" class="img-fluid" alt="hotel golden leaf  cafeteria image">
+                            <img src="<?= SITE ?>/img/resturant/cafe-area.jpg" class="img-fluid" alt="hotel golden leaf  cafeteria image">
                         </a>
                     </div>
                     <div class="col-sm-4 portfolio-item">
-                        <a href="img/resturant/mocktail-drink.jpg" data-fancybox="restaurantImg" class="portfolio-link">
+                        <a href="<?= SITE ?>/img/resturant/mocktail-drink.jpg" data-fancybox="restaurantImg" class="portfolio-link">
                             <div class="caption">
                                 <div class="caption-content">
                                     <i class="fa fa-instagram fa-3x"></i>
                                 </div>
                             </div>
-                            <img src="img/resturant/mocktail-drink.jpg" class="img-fluid" alt="hotel golden leaf restaurant special drink image">
+                            <img src="<?= SITE ?>/img/resturant/mocktail-drink.jpg" class="img-fluid" alt="hotel golden leaf restaurant special drink image">
                         </a>
                     </div>
                     <div class="col-sm-4 portfolio-item">
-                        <a href="img/resturant/goldenleaf-restaurant.webp" data-fancybox="restaurantImg" class="portfolio-link">
+                        <a href="<?= SITE ?>/img/resturant/goldenleaf-restaurant.webp" data-fancybox="restaurantImg" class="portfolio-link">
                             <div class="caption">
                                 <div class="caption-content">
                                     <i class="fa fa-instagram fa-3x"></i>
                                 </div>
                             </div>
-                            <img src="img/resturant/goldenleaf-restaurant.webp" class="img-fluid" alt="hotel golden leaf restaurant  image">
+                            <img src="<?= SITE ?>/img/resturant/goldenleaf-restaurant.webp" class="img-fluid" alt="hotel golden leaf restaurant  image">
                         </a>
                     </div>
                     <div class="col-sm-4 portfolio-item">
-                        <a href="img/resturant/goldenleaf_restaurant.webp" data-fancybox="restaurantImg" class="portfolio-link">
+                        <a href="<?= SITE ?>/img/resturant/goldenleaf_restaurant.webp" data-fancybox="restaurantImg" class="portfolio-link">
                             <div class="caption">
                                 <div class="caption-content">
                                     <i class="fa fa-instagram fa-3x"></i>
                                 </div>
                             </div>
-                            <img src="img/resturant/goldenleaf_restaurant.webp" class="img-fluid" alt="hotel golden leaf restaurant  image">
+                            <img src="<?= SITE ?>/img/resturant/goldenleaf_restaurant.webp" class="img-fluid" alt="hotel golden leaf restaurant  image">
                         </a>
                     </div>
                     <div class="col-sm-4 portfolio-item">
-                        <a href="img/resturant/cafeArea-goldenleaf.webp" data-fancybox="restaurantImg" class="portfolio-link">
+                        <a href="<?= SITE ?>/img/resturant/cafeArea-goldenleaf.webp" data-fancybox="restaurantImg" class="portfolio-link">
                             <div class="caption">
                                 <div class="caption-content">
                                     <i class="fa fa-instagram fa-3x"></i>
                                 </div>
                             </div>
-                            <img src="img/resturant/cafeArea-goldenleaf.webp" class="img-fluid" alt="hotel golden leaf restaurant  image">
+                            <img src="<?= SITE ?>/img/resturant/cafeArea-goldenleaf.webp" class="img-fluid" alt="hotel golden leaf restaurant  image">
                         </a>
                     </div>
                 </div>
@@ -489,7 +489,7 @@
             <div class="modal-dialog modal-dialog-centered">
                 <div class="modal-content">
                     <div class="modal-body">
-                        <embed src="img/menu/food-menu.pdf" width="100%" height="550px" type="application/pdf">
+                        <embed src="<?= SITE ?>/img/menu/food-menu.pdf" width="100%" height="550px" type="application/pdf">
                         <div class="modal-btn delete-action">
                             <div class="row">
 

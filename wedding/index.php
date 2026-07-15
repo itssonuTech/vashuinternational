@@ -102,10 +102,10 @@
                                     <div class="two-column">
                                         <div class="row">
                                             <div class="image-column col-xl-6 col-lg-12 col-md-12">
-                                                <figure class="image"><img src="img/wedding/wedding-img-6.jpeg" alt=" hotel golden leaf event image"></figure>
+                                                <figure class="image"><img src="<?= SITE ?>/img/wedding/wedding-img-6.jpeg" alt=" hotel golden leaf event image"></figure>
                                             </div>
                                             <div class="text-column col-xl-6 col-lg-12 col-md-12">
-                                                <figure class="image"><img src="img/wedding/wedding-img-.webp" alt=" hotel golden leaf event image"></figure>
+                                                <figure class="image"><img src="<?= SITE ?>/img/wedding/wedding-img-.webp" alt=" hotel golden leaf event image"></figure>
                                             </div>
 
                                         </div>
@@ -118,7 +118,7 @@
                                     <div class="two-column">
                                         <div class="row">
                                             <div class="image-column col-xl-12 col-lg-12 col-md-12">
-                                                <figure class="image"><img src="img/wedding/wedding-img-7.jpg" alt="hotel golden leaf event image"></figure>
+                                                <figure class="image"><img src="<?= SITE ?>/img/wedding/wedding-img-7.jpg" alt="hotel golden leaf event image"></figure>
                                             </div>
 
 

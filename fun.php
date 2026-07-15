@@ -1,7 +1,8 @@
 <?php
 
 define('HOTELID', 16049);
-define('SITE', '/');
+$isLocal = ($_SERVER['HTTP_HOST'] == 'localhost' || $_SERVER['HTTP_HOST'] == '127.0.0.1');
+define('SITE', $isLocal ? '/goldenleaf/' : '/');
 define('HOST_SITE', 'https://login.retrod.app');
 define('IMG_HOST', 'https://login.retrod.app/proimg/golden-leaf/public/');
 define('ROOM_IMG_HOST', 'https://login.retrod.app/proimg/');

@@ -96,7 +96,7 @@
                                     <div class="col-md-4 col-sm-6 col-xs-12 mb-3">
                                         <div class="single-testimonial">
                                             <div class="testi-author">
-                                                <img src="' . $img . '" alt="' . $name . ' reviw">
+                                                <img src="' . SITE . $img . '" alt="' . $name . ' reviw">
                                                 <div class="ta-info">
                                                     <h6>' . $name . '</h6>
                                                     <span>' . $degi . '</span>
@@ -104,12 +104,12 @@
                                                 </div>
                                             </div>
                                             <div class="review-icon">
-                                                <img src="' . $rating . '" alt="img">
+                                                <img src="' . SITE . $rating . '" alt="img">
                                             </div>
                                             <p>' . $desc . '</p>
 
                                             <div class="qt-img">
-                                                <img src="img/testimonial/qt-icon.png" alt="img">
+                                                <img src="' . SITE . 'img/testimonial/qt-icon.png" alt="img">
                                             </div>
                                         </div>
                                     </div>

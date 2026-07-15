@@ -16,7 +16,7 @@
 <body>
     <?php include('../screen/nav.php') ?>
     <main>
-    <?
+    <?php
     // API URL
                 $HotelId = HOTELID;
                 $apiUrl = API_HOST."api/gallery_api.php/?HotelId=" . $HotelId;
@@ -83,7 +83,7 @@
                 <div class="row justify-content-center align-items-center">
                     <div class="col-lg-6 col-md-12 col-sm-12 pr-30">
                         <div class="feature-img">
-                            <!-- <img src="img/features/feature.png" alt="img" class="img"> -->
+                            <img src="<?= SITE ?>/img/features/feature.png" alt="img" class="img">
                             <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
                                 <div class="carousel-inner">
 

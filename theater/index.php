@@ -18,7 +18,7 @@
     <main>
 
         <!-- breadcrumb-area -->
-        <section class="breadcrumb-area d-flex align-items-center" style="background-image:url(img/theater/theater_banner.jpg)">
+        <section class="breadcrumb-area d-flex align-items-center" style="background-image:url(../img/theater/theater_banner.jpg)">
             <div class="banner-bottom-pattern"></div>
             <div class="container">
                 <div class="row align-items-center">
@@ -59,7 +59,7 @@
                         </div>
                         <div class="col-lg-6 col-md-6">
                             <div class="pricing-box2 ">
-                                <img src="img/theater/hotel-golden-leaf-resort-theater.jpg" alt=" hotel golden leaf theater image">
+                                <img src="<?= SITE ?>/img/theater/hotel-golden-leaf-resort-theater.jpg" alt=" hotel golden leaf theater image">
                             </div>
 
                         </div>
