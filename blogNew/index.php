@@ -1,28 +1,30 @@
 <?php 
-function fetchBlog()
-{
-    $BlogapiUrl = "https://api.retrod.app/api/blog.php";
-    $BlogResponse = callApi($BlogapiUrl, "GET", ['HotelId' => '16049']);
-    $BlogResponseData = $BlogResponse['json'] ?? [];
-    $blogContent = [];
-    
-    if ($BlogResponseData && isset($BlogResponseData['status']) && $BlogResponseData['status'] === 'success') {
-        foreach ($BlogResponseData['data'] as $item) {
-            $blogContent[] = [
-                'title'     => $item['title'],
-                'slug'      => $item['slug'],
-                'date'      => !empty($item['addOn']) ? date("Y-m-d", strtotime($item['addOn'])) : "",
-                'shortDesc' => $item['shortDes'],
-                'desc'      => $item['description'],
-                'img'       => !empty($item['image'])
-                    ? 'https://login.retrod.app/proimg/golden-leaf/public/' . $item['image']
-                    : "img/blog/demo-img.png"
-            ];
+if (!function_exists('fetchBlog')) {
+    function fetchBlog()
+    {
+        $BlogapiUrl = "https://api.retrod.app/api/blog.php";
+        $BlogResponse = callApi($BlogapiUrl, "GET", ['HotelId' => '16049']);
+        $BlogResponseData = $BlogResponse['json'] ?? [];
+        $blogContent = [];
+        
+        if ($BlogResponseData && isset($BlogResponseData['status']) && $BlogResponseData['status'] === 'success') {
+            foreach ($BlogResponseData['data'] as $item) {
+                $blogContent[] = [
+                    'title'     => $item['title'],
+                    'slug'      => $item['slug'],
+                    'date'      => !empty($item['addOn']) ? date("Y-m-d", strtotime($item['addOn'])) : "",
+                    'shortDesc' => $item['shortDes'],
+                    'desc'      => $item['description'],
+                    'img'       => !empty($item['image'])
+                        ? 'https://login.retrod.app/proimg/golden-leaf/public/' . $item['image']
+                        : "img/blog/demo-img.png"
+                ];
+            }
         }
+        return $blogContent;
     }
-    return $blogContent;
 }
- ?>
+?>
 <!doctype html>
 <html class="no-js" lang="en">
 
@@ -33,10 +35,11 @@ function fetchBlog()
     <meta name="description" content="The golden leaf resort- Best resort in jamshedpur">
     <meta name="keywords"
         content="The Golden Leaf Resort is a popular   located in Jamshedpur Jharkhand,  Book now for a premium stay and exceptional service ">
-    <?php include('screen/link.php') ?>
+    <?php include('../screen/link.php') ?>
     <?php
     $blogContent = fetchBlog();
-    $blogtitle = 'Blog';
+    
+    $blogtitle = 'BlogNew';
     $blogData = null;
     if (isset($_GET['id'])) {
         $slug = $_GET['id'];
@@ -1097,7 +1100,7 @@ function fetchBlog()
 
 <body>
 
-    <?php include('screen/nav.php') ?>
+    <?php include('../screen/nav.php') ?>
     <main>
 
 
@@ -1108,14 +1111,14 @@ function fetchBlog()
                     <div class="col-xl-12 col-lg-12">
                         <div class="breadcrumb-wrap text-center">
                             <div class="breadcrumb-title">
-                                <h2>Blog</h2>
+                                <h2>Blog New</h2>
                                 <div class="breadcrumb-wrap">
 
                                     <nav aria-label="breadcrumb">
                                         <ol class="breadcrumb">
                                             <li class="breadcrumb-item"><a
                                                     href="/index.php">Home</a></li>
-                                            <li class="breadcrumb-item active" aria-current="page">Blog</li>
+                                            <li class="breadcrumb-item active" aria-current="page">Blog New</li>
                                         </ol>
                                     </nav>
                                 </div>
@@ -1130,7 +1133,7 @@ function fetchBlog()
         <!-- <div class="calendarsec">
             <div class="container">
                 <div class="row" style="position: relative; z-index: 3">
-                    <h2>Select Month and Year old</h2>
+                    <h2>Select Month and Year</h2>
 
                 <form action="" id="dateForm" method="post" class="mt-3" style="justify-content: center; margin-bottom:30px;">
                     <div class="input-group mb-3" style="width: 29%; position: relative;">
@@ -1193,7 +1196,7 @@ function fetchBlog()
                             $shortDesc = $val['shortDesc'] ?? '';
                             $slug = $val['slug'] ?? '';
                             $title = $val['title'] ?? '';
-                            $link = SITE . 'blog/' . $slug;
+                            $link = SITE . 'blogNew/?id=' . $slug;
                             ?>
                             <div class="col-md-4 mb-3">
                                 <div class="blogItem">
@@ -1226,9 +1229,9 @@ function fetchBlog()
 
     </main>
 
-    <?php include 'screen/footer.php'; ?>
+    <?php include('../screen/footer.php') ?>
 
-    <?php include 'screen/script.php'; ?>
+    <?php include('../screen/script.php') ?>
 
 
 </body>

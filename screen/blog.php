@@ -170,6 +170,7 @@ if ($BlogResponseData && isset($BlogResponseData['status']) && $BlogResponseData
                         $img       = !empty($item['image'])
                                         ? IMG_HOST . $item['image']
                                         : "img/blog/demo-img.png";
+                        $link      = SITE . 'blog/?id=' . $slug;
 
                     echo '
                     <div class="col-md-3 col-sm-12">
@@ -191,7 +192,7 @@ if ($BlogResponseData && isset($BlogResponseData['status']) && $BlogResponseData
 
         <!-- See More Button at the Bottom of the Section -->
         <div class="see-more-section">
-            <a href="/blog" class="see-more-btn">See More Blogs</a>
+            <a href="<?= SITE ?>blog/" class="see-more-btn">See More Blogs</a>
         </div>
     </div>
 </section>

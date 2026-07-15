@@ -10,11 +10,11 @@
     <meta name="description" content="">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <?php include('screen/link.php') ?>
+    <?php include('../screen/link.php') ?>
 </head>
 
 <body>
-    <?php include('screen/nav.php') ?>
+    <?php include('../screen/nav.php') ?>
 
     <main>
 
@@ -111,9 +111,9 @@
 
     </main>
 
-    <?php include('screen/footer.php') ?>
+    <?php include('../screen/footer.php') ?>
 
-    <?php include('screen/script.php') ?>
+    <?php include('../screen/script.php') ?>
 </body>
 
 

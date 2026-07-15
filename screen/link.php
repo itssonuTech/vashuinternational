@@ -1,4 +1,4 @@
-<?php include('fun.php') ?>
+<?php include(__DIR__ . '/../fun.php') ?>
 <link rel="shortcut icon" type="image/x-icon" href="/img/favicon.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
     <link rel="stylesheet" href="/css/bootstrap.min.css">
