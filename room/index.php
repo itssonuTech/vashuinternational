@@ -23,7 +23,7 @@
     <?php include('../screen/nav.php') ?>
     <main>
 
-        <section class="breadcrumb-area d-flex align-items-center" style="background-image:url(img/room/room_banner.jpg)">
+        <section class="breadcrumb-area d-flex align-items-center" style="background-image:url(../img/room/room_banner.jpg)">
             <div class="banner-bottom-pattern"></div>
             <div class="container">
                 <div class="row align-items-center">
