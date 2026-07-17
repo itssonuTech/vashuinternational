@@ -19,7 +19,7 @@
     <main>
 
 
-        <section class="breadcrumb-area d-flex align-items-center" style="background-image:url(img/bg/bdrc-bg.jpg)">
+        <section class="breadcrumb-area d-flex align-items-center" style="background-image:url('../img/bg/bdrc-bg.jpg')">
         <div class="banner-bottom-pattern"></div>
             <div class="container">
                 <div class="row align-items-center">

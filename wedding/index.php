@@ -18,7 +18,7 @@
 
     <main>
 
-        <section class="breadcrumb-area d-flex align-items-center" style="background-image:url(img/wedding/wedding-banner.jpg);">
+        <section class="breadcrumb-area d-flex align-items-center" style="background-image:url('../img/wedding/wedding-banner.jpg');">
             <div class="banner-bottom-pattern"></div>
             <div class="container">
                 <div class="row align-items-center">
