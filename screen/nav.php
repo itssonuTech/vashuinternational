@@ -114,4 +114,4 @@
 </header>
 
 <div id="whatsapp"> <a href="https://wa.me/+917763813010" target="_blank" id="togglel" class="whatsapp"><i><img
-                class="whatsapp_imgs" src="<?= SITE ?>/img/icon/whatsapp-icon.png" alt="  image"></i></a></div>
+                class="whatsapp_imgs" src="https://goldenleafresorts.com/img/icon/whatsapp-icon.png" alt="  image"></i></a></div>
