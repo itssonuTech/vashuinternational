@@ -4,7 +4,7 @@
         "place_name": "Great Buddha Statue, Bodh Gaya",
         "location_tag": "Bodh Gaya, Bihar",
         "description": "Experience Spiritual Bihar at the iconic 80-foot Great Buddha statue, a serene monument of meditation and peace.",
-        "image_url": "assets/images/slider/bodhgaya.jpg",
+        "image_url": "assets/images/slider/bihar4.jpg",
         "sort_order": 10
     },
     {
@@ -27,7 +27,7 @@
         "id": "sl_4",
         "place_name": "Kakolat Waterfall, Nawada",
         "location_tag": "Nawada, Bihar",
-        "description": "Picturesque natural cascade surrounded by lush green hills—Nawada's most celebrated scenic retreat.",
+        "description": "Picturesque natural cascade surrounded by lush green hills\u2014Nawada's most celebrated scenic retreat.",
         "image_url": "assets/images/slider/kakolat.jpg",
         "sort_order": 40
     }

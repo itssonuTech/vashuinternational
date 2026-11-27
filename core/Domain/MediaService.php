@@ -11,7 +11,7 @@ use Gl\Support\Str;
 
 final class MediaService
 {
-    public const FOLDERS = ['blogs', 'rooms', 'site', 'cms'];
+    public const FOLDERS = ['rooms', 'slider', 'gallery', 'events', 'banners', 'testimonials', 'site', 'cms'];
     public const MAX_BYTES = 5 * 1024 * 1024;
     public const MAX_DIMENSION = 4000;
     public const MAX_WIDTH_STORED = 1920;
@@ -33,7 +33,7 @@ final class MediaService
 
     public static function isManagedPath(string $path): bool
     {
-        return (bool) preg_match('#^uploads/(blogs|rooms|site|cms)/\d{4}/\d{2}/[a-z0-9_]+\.(jpg|png|webp)$#', $path);
+        return (bool) preg_match('#^(uploads/(rooms|slider|gallery|events|banners|testimonials|site|cms)/\d{4}/\d{2}/[a-z0-9_]+\.(jpg|png|webp)|assets/images/[a-z0-9_\-\/]+\.(jpg|png|webp))$#i', $path);
     }
 
     /** Paths the public site may render: local uploads, legacy img/, or https after import. */
@@ -247,11 +247,6 @@ final class MediaService
     public function references(string $path): array
     {
         $refs = [];
-        foreach (RepositoryFactory::blogs()->all() as $b) {
-            if (($b['featuredImage'] ?? '') === $path) {
-                $refs[] = ['type' => 'blog', 'id' => (string) $b['id'], 'label' => (string) $b['title']];
-            }
-        }
         foreach (RepositoryFactory::rooms()->all() as $r) {
             if (($r['mainImage'] ?? '') === $path) {
                 $refs[] = ['type' => 'room', 'id' => (string) $r['id'], 'label' => (string) $r['name']];
@@ -267,7 +262,7 @@ final class MediaService
             return;
         }
         if ($this->references((string) $m['path']) !== []) {
-            throw new ValidationException(['_' => 'This image is still used by a post or room. Replace it there first.']);
+            throw new ValidationException(['_' => 'This image is still used by a room. Replace it there first.']);
         }
         $abs = Paths::root() . '/' . $m['path'];
         if (is_file($abs)) {
