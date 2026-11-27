@@ -50,66 +50,174 @@ $initials = strtoupper(substr(preg_replace('/\s+/', '', $userName) ?: 'A', 0, 1)
     <link rel="stylesheet" href="<?= $assetBase ?>/admin.css?v=dash16">
     <link rel="stylesheet" href="<?= e(site_url('assets/css/custom-theme.css')) ?>">
     <style>
-        /* Luxury Dark & Gold Admin Theme Overrides */
+        /* Luxury Dark & Gold Admin Theme Overrides Across ALL /admin/* Pages */
         :root {
-            --bgClr: #121212;
-            --primary: #121212;
-            --primary1: #c9a227;
-            --primary2: #e5b94c;
-            --primary3: #e5b94c;
-            --lightPrimary: #0d0d0d;
-            --brown: #ffffff;
-            --ink: #ffffff;
-            --muted: #a0a0a0;
-            --card: #161616;
-            --line: rgba(229, 185, 76, 0.28);
-            --danger: #ef4444;
-            --warn: #f59e0b;
+            --bgClr: #121212 !important;
+            --primary: #121212 !important;
+            --primary1: #c9a227 !important;
+            --primary2: #e5b94c !important;
+            --primary3: #e5b94c !important;
+            --lightPrimary: #0d0d0d !important;
+            --brown: #ffffff !important;
+            --ink: #ffffff !important;
+            --muted: #a0a0a0 !important;
+            --card: #161616 !important;
+            --line: rgba(229, 185, 76, 0.28) !important;
+            --danger: #ef4444 !important;
+            --warn: #f59e0b !important;
         }
-        body {
+        body, html {
             background: #0D0D0D !important;
-            color: #D8D8D8 !important;
+            color: #EAEAEA !important;
         }
-        .app-shell {
+        .app-shell, .workspace, .main {
             background: #0D0D0D !important;
+            color: #EAEAEA !important;
         }
         .sidebar {
             background: #121212 !important;
             border-right: 1px solid rgba(229, 185, 76, 0.25) !important;
         }
-        .workspace {
-            background: #0D0D0D !important;
-            position: relative !important;
-        }
         .app-header {
             background: #141414 !important;
             border-bottom: 1px solid rgba(229, 185, 76, 0.25) !important;
         }
-        .main {
-            background: #0D0D0D !important;
-            color: #D8D8D8 !important;
-            position: relative !important;
-            z-index: 1 !important;
-        }
-        h1, h2, h3, h4 {
-            color: #FFFFFF !important;
-        }
-        .page-head h1, .topbar h1 {
-            color: #FFFFFF !important;
-        }
-        label {
-            color: #D8D8D8 !important;
-        }
-        input[type="email"], input[type="password"], input[type="text"], input[type="number"], input[type="url"], input[type="search"], textarea, select {
-            background: #181818 !important;
+        /* ALL CARDS, PANELS, FORMS, AND CONTAINERS ACROSS EVERY SUB-PAGE */
+        .card, .panel, .list-card, .table-wrap, .form-card, 
+        .col-main > div, .col-side > div, .main section,
+        .module-tile, .switch-list, .switch-row, 
+        .editor, .editor-toolbar, .media-tile, .picker-tile, .modal-card,
+        .media-detail, .empty, .image-preview, .thumb-cell,
+        [class*="card"], [class*="panel"] {
+            background: #161616 !important;
             border: 1px solid rgba(229, 185, 76, 0.28) !important;
-            color: #F5F5F5 !important;
+            color: #EAEAEA !important;
+        }
+        /* Override any inline light backgrounds on subpages */
+        .main form, .col-main form, .col-side form,
+        .main div[style*="background"], .main form[style*="background"] {
+            background: #161616 !important;
+            border-color: rgba(229, 185, 76, 0.28) !important;
+            color: #EAEAEA !important;
+        }
+        /* CRISP GOLD LABELS & HEADINGS */
+        label, .form-label, .module-group-label, dt {
+            color: #E5B94C !important;
+            font-weight: 600 !important;
+            font-size: 13px !important;
+        }
+        h1, h2, h3, h4, h5, h6, .page-head h1, .topbar h1, .brand strong, .card h2, .card h3 {
+            color: #FFFFFF !important;
+        }
+        p, .muted, small, .help-text, .stat-meta, .dash-date, .dash-welcome, dd {
+            color: #A8A8A8 !important;
+        }
+        /* DARK INPUTS, TEXTAREAS, SELECTS */
+        input[type="email"], input[type="password"], input[type="text"], 
+        input[type="number"], input[type="url"], input[type="search"], 
+        input[type="date"], input[type="time"], input[type="file"],
+        textarea, select, .form-control {
+            background: #0F0F0F !important;
+            color: #FFFFFF !important;
+            border: 1px solid rgba(229, 185, 76, 0.35) !important;
+            border-radius: 10px !important;
         }
         input:focus, textarea:focus, select:focus {
-            border-color: #e5b94c !important;
-            box-shadow: 0 0 0 3px rgba(229, 185, 76, 0.22) !important;
-            background: #1a1a1a !important;
+            background: #141414 !important;
+            border-color: #E5B94C !important;
+            box-shadow: 0 0 0 3px rgba(229, 185, 76, 0.25) !important;
+            color: #FFFFFF !important;
+            outline: none !important;
         }
+        select option {
+            background: #161616 !important;
+            color: #FFFFFF !important;
+        }
+        /* TABLES ACROSS ALL PAGES */
+        .table {
+            background: #161616 !important;
+            color: #EAEAEA !important;
+        }
+        .table th {
+            background: #1C1C1C !important;
+            color: #E5B94C !important;
+            border-bottom: 1px solid rgba(229, 185, 76, 0.28) !important;
+            font-weight: 700 !important;
+        }
+        .table td {
+            background: #161616 !important;
+            color: #EAEAEA !important;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+        }
+        .table tr:hover td {
+            background: #1F1F1F !important;
+        }
+        .row-title {
+            color: #FFFFFF !important;
+        }
+        .row-title:hover {
+            color: #E5B94C !important;
+        }
+        /* TOOLBAR, BULK BAR, CHIPS */
+        .toolbar, .list-head, .bulk-bar, .filters {
+            background: #161616 !important;
+            color: #EAEAEA !important;
+            border-color: rgba(229, 185, 76, 0.28) !important;
+        }
+        .bulk-bar label {
+            color: #E5B94C !important;
+        }
+        .chip {
+            background: #1C1C1C !important;
+            border-color: rgba(229, 185, 76, 0.35) !important;
+            color: #EAEAEA !important;
+        }
+        .chip.active, .chip:hover {
+            background: #E5B94C !important;
+            color: #111111 !important;
+            border-color: #E5B94C !important;
+        }
+        /* BUTTONS */
+        .btn-primary {
+            background: linear-gradient(135deg, #E5B94C, #C9A227) !important;
+            color: #111111 !important;
+            border: none !important;
+            font-weight: 700 !important;
+        }
+        .btn-primary:hover {
+            background: linear-gradient(135deg, #FFD700, #E5B94C) !important;
+            color: #000000 !important;
+        }
+        .btn-secondary {
+            background: #242424 !important;
+            border: 1px solid rgba(229, 185, 76, 0.35) !important;
+            color: #E5B94C !important;
+        }
+        .btn-secondary:hover {
+            background: #303030 !important;
+            color: #FFFFFF !important;
+        }
+        .btn-ghost-dark {
+            background: transparent !important;
+            color: #E5B94C !important;
+            border: 1px solid rgba(229, 185, 76, 0.35) !important;
+        }
+        .btn-ghost-dark:hover {
+            background: #242424 !important;
+            color: #FFFFFF !important;
+        }
+        /* TABS */
+        .tabs {
+            border-bottom: 1px solid rgba(229, 185, 76, 0.28) !important;
+        }
+        .tabs a {
+            color: #A8A8A8 !important;
+        }
+        .tabs a.active, .tabs a:hover {
+            color: #E5B94C !important;
+            border-bottom: 3px solid #E5B94C !important;
+        }
+        /* STAT CARDS & QUICK ACTIONS */
         .stat-card {
             background: #161616 !important;
             border: 1px solid rgba(229, 185, 76, 0.28) !important;
@@ -181,36 +289,6 @@ $initials = strtoupper(substr(preg_replace('/\s+/', '', $userName) ?: 'A', 0, 1)
         }
         .user-pop a:hover, .user-pop button:hover {
             background: #222222 !important;
-            color: #E5B94C !important;
-        }
-        .card, .list-card, .table-wrap {
-            background: #161616 !important;
-            border: 1px solid rgba(229, 185, 76, 0.28) !important;
-            color: #D8D8D8 !important;
-        }
-        .table th {
-            background: #1C1C1C !important;
-            color: #E5B94C !important;
-            border-bottom: 1px solid rgba(229, 185, 76, 0.28) !important;
-        }
-        .table td {
-            border-bottom: 1px solid rgba(255, 255, 255, 0.07) !important;
-            color: #D8D8D8 !important;
-        }
-        .bulk-bar {
-            background: #191919 !important;
-            border-bottom: 1px solid rgba(229, 185, 76, 0.25) !important;
-            color: #D8D8D8 !important;
-        }
-        .filters input, .filters select, .bulk-bar select {
-            background: #181818 !important;
-            border: 1px solid rgba(229, 185, 76, 0.28) !important;
-            color: #F5F5F5 !important;
-        }
-        .row-title {
-            color: #FFFFFF !important;
-        }
-        .row-title:hover {
             color: #E5B94C !important;
         }
         .activity li {

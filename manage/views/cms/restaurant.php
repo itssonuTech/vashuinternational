@@ -43,8 +43,8 @@ use Gl\Site\ContentFacade;
             <h2 style="margin-top: 24px;">Featured Dining Cards</h2>
             
             <!-- Card 1 -->
-            <div style="border: 1px solid #e2e8f0; border-radius: 8px; padding: 16px; margin-bottom: 16px;">
-                <h4>Dining Card 1</h4>
+            <div style="border: 1px solid rgba(229, 185, 76, 0.28); border-radius: 10px; padding: 18px; margin-bottom: 18px; background: #1C1C1C;">
+                <h4 style="color: #E5B94C; margin-top: 0;">Dining Card 1</h4>
                 <div class="two-col">
                     <div>
                         <label for="feature1Title">Title</label>
@@ -56,14 +56,14 @@ use Gl\Site\ContentFacade;
                     </div>
                 </div>
                 <?php if (!empty($values['feature1Img'])): ?>
-                    <div style="margin: 8px 0;"><img src="<?= e(ContentFacade::imageUrl($values['feature1Img'])) ?>" style="max-width: 160px; border-radius: 4px;"></div>
+                    <div style="margin: 8px 0;"><img src="/<?= ltrim(e(ContentFacade::imageUrl($values['feature1Img'])), '/') ?>" style="max-width: 160px; border-radius: 6px; border: 1px solid rgba(229,185,76,0.3);"></div>
                 <?php endif; ?>
                 <input name="feature1Img" type="file" accept="image/*">
             </div>
 
             <!-- Card 2 -->
-            <div style="border: 1px solid #e2e8f0; border-radius: 8px; padding: 16px; margin-bottom: 16px;">
-                <h4>Dining Card 2</h4>
+            <div style="border: 1px solid rgba(229, 185, 76, 0.28); border-radius: 10px; padding: 18px; margin-bottom: 18px; background: #1C1C1C;">
+                <h4 style="color: #E5B94C; margin-top: 0;">Dining Card 2</h4>
                 <div class="two-col">
                     <div>
                         <label for="feature2Title">Title</label>
@@ -75,14 +75,14 @@ use Gl\Site\ContentFacade;
                     </div>
                 </div>
                 <?php if (!empty($values['feature2Img'])): ?>
-                    <div style="margin: 8px 0;"><img src="<?= e(ContentFacade::imageUrl($values['feature2Img'])) ?>" style="max-width: 160px; border-radius: 4px;"></div>
+                    <div style="margin: 8px 0;"><img src="/<?= ltrim(e(ContentFacade::imageUrl($values['feature2Img'])), '/') ?>" style="max-width: 160px; border-radius: 6px; border: 1px solid rgba(229,185,76,0.3);"></div>
                 <?php endif; ?>
                 <input name="feature2Img" type="file" accept="image/*">
             </div>
 
             <!-- Card 3 -->
-            <div style="border: 1px solid #e2e8f0; border-radius: 8px; padding: 16px; margin-bottom: 16px;">
-                <h4>Dining Card 3</h4>
+            <div style="border: 1px solid rgba(229, 185, 76, 0.28); border-radius: 10px; padding: 18px; margin-bottom: 18px; background: #1C1C1C;">
+                <h4 style="color: #E5B94C; margin-top: 0;">Dining Card 3</h4>
                 <div class="two-col">
                     <div>
                         <label for="feature3Title">Title</label>
@@ -94,7 +94,7 @@ use Gl\Site\ContentFacade;
                     </div>
                 </div>
                 <?php if (!empty($values['feature3Img'])): ?>
-                    <div style="margin: 8px 0;"><img src="<?= e(ContentFacade::imageUrl($values['feature3Img'])) ?>" style="max-width: 160px; border-radius: 4px;"></div>
+                    <div style="margin: 8px 0;"><img src="/<?= ltrim(e(ContentFacade::imageUrl($values['feature3Img'])), '/') ?>" style="max-width: 160px; border-radius: 6px; border: 1px solid rgba(229,185,76,0.3);"></div>
                 <?php endif; ?>
                 <input name="feature3Img" type="file" accept="image/*">
             </div>

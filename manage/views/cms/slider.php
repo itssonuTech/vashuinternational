@@ -12,41 +12,41 @@
             <h3>Current Slider Places (<?= count($slides) ?>)</h3>
             <div style="display: flex; flex-direction: column; gap: 16px; margin-top: 16px;">
                 <?php foreach ($slides as $s): ?>
-                    <form method="post" action="<?= e(manage_url('slider-cms')) ?>" style="border: 1px solid #e2e8f0; border-radius: 8px; padding: 16px; background: #fafafa; display: flex; gap: 16px; align-items: center;">
+                    <form method="post" action="<?= e(manage_url('slider-cms')) ?>" style="border: 1px solid rgba(229, 185, 76, 0.28); border-radius: 12px; padding: 18px; background: #1C1C1C; display: flex; gap: 16px; align-items: center;">
                         <?= \Gl\Auth\Csrf::field() ?>
                         <input type="hidden" name="form_action" value="update">
                         <input type="hidden" name="slide_id" value="<?= e($s['id']) ?>">
                         
-                        <div style="width: 140px; height: 90px; flex-shrink: 0; border-radius: 6px; overflow: hidden; background: #ddd;">
-                            <img src="<?= e($s['image_url']) ?>" alt="Place" style="width: 100%; height: 100%; object-fit: cover;">
+                        <div style="width: 140px; height: 95px; flex-shrink: 0; border-radius: 8px; overflow: hidden; background: #181818; border: 1px solid rgba(229, 185, 76, 0.35);">
+                            <img src="<?= str_starts_with($s['image_url'], 'http') ? e($s['image_url']) : '/' . ltrim(e($s['image_url']), '/') ?>" alt="<?= e($s['place_name']) ?>" style="width: 100%; height: 100%; object-fit: cover;">
                         </div>
 
                         <div style="flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
                             <div>
                                 <label style="font-size: 11px;">Place Name</label>
-                                <input type="text" name="place_name" value="<?= e($s['place_name']) ?>" required style="padding: 6px; font-size: 13px;">
+                                <input type="text" name="place_name" value="<?= e($s['place_name']) ?>" required style="padding: 8px; font-size: 13px;">
                             </div>
                             <div>
                                 <label style="font-size: 11px;">Location Tag</label>
-                                <input type="text" name="location_tag" value="<?= e($s['location_tag']) ?>" required style="padding: 6px; font-size: 13px;">
+                                <input type="text" name="location_tag" value="<?= e($s['location_tag']) ?>" required style="padding: 8px; font-size: 13px;">
                             </div>
                             <div style="grid-column: span 2;">
-                                <label style="font-size: 11px;">Image URL</label>
-                                <input type="text" name="image_url" value="<?= e($s['image_url']) ?>" required style="padding: 6px; font-size: 13px;">
+                                <label style="font-size: 11px;">Image URL / Local Path</label>
+                                <input type="text" name="image_url" value="<?= e($s['image_url']) ?>" required style="padding: 8px; font-size: 13px;">
                             </div>
                             <div style="grid-column: span 2;">
                                 <label style="font-size: 11px;">Short Description</label>
-                                <input type="text" name="description" value="<?= e($s['description']) ?>" style="padding: 6px; font-size: 13px;">
+                                <input type="text" name="description" value="<?= e($s['description']) ?>" style="padding: 8px; font-size: 13px;">
                             </div>
                             <div>
                                 <label style="font-size: 11px;">Sort Order</label>
-                                <input type="number" name="sort_order" value="<?= e((string)$s['sort_order']) ?>" style="padding: 6px; font-size: 13px; width: 80px;">
+                                <input type="number" name="sort_order" value="<?= e((string)$s['sort_order']) ?>" style="padding: 8px; font-size: 13px; width: 80px;">
                             </div>
                         </div>
 
                         <div style="display: flex; flex-direction: column; gap: 8px;">
-                            <button type="submit" class="btn btn-sm btn-primary" style="padding: 6px 12px; font-size: 12px;">Save</button>
-                            <button type="button" onclick="if(confirm('Delete slide?')){ this.form.form_action.value='delete'; this.form.submit(); }" class="btn btn-sm btn-danger" style="background:#dc3545; color:#fff; border:none; padding: 6px 12px; font-size: 12px; border-radius: 4px;">Delete</button>
+                            <button type="submit" class="btn btn-sm btn-primary" style="padding: 8px 16px; font-size: 12px; border-radius: 8px;">Save</button>
+                            <button type="button" onclick="if(confirm('Delete slide?')){ this.form.form_action.value='delete'; this.form.submit(); }" class="btn btn-sm btn-danger" style="background:#dc3545; color:#fff; border:none; padding: 8px 16px; font-size: 12px; border-radius: 8px;">Delete</button>
                         </div>
                     </form>
                 <?php endforeach; ?>

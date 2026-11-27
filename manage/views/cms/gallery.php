@@ -44,14 +44,14 @@ use Gl\Site\ContentFacade;
             <h2>Current Gallery Photos (<?= count($items) ?>)</h2>
             <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 16px; margin-top: 16px;">
                 <?php foreach ($items as $item): ?>
-                    <div style="border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,0.05); display: flex; flex-direction: column;">
-                        <div style="height: 120px; overflow: hidden; background: #eee;">
-                            <img src="<?= e(ContentFacade::imageUrl($item['img'])) ?>" alt="<?= e($item['title']) ?>" style="width: 100%; height: 100%; object-fit: cover;">
+                    <div style="border: 1px solid rgba(229, 185, 76, 0.28); border-radius: 12px; overflow: hidden; background: #1C1C1C; box-shadow: 0 4px 14px rgba(0,0,0,0.3); display: flex; flex-direction: column;">
+                        <div style="height: 130px; overflow: hidden; background: #181818;">
+                            <img src="/<?= ltrim(e(ContentFacade::imageUrl($item['img'])), '/') ?>" alt="<?= e($item['title']) ?>" style="width: 100%; height: 100%; object-fit: cover;">
                         </div>
-                        <div style="padding: 10px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
+                        <div style="padding: 12px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
                             <div>
-                                <strong style="display: block; font-size: 13px; line-height: 1.3; margin-bottom: 4px;"><?= e($item['title']) ?></strong>
-                                <span style="display: inline-block; font-size: 11px; background: #edf2f7; color: #4a5568; padding: 2px 6px; border-radius: 4px;">
+                                <strong style="display: block; font-size: 13.5px; line-height: 1.3; margin-bottom: 6px; color: #FFFFFF;"><?= e($item['title']) ?></strong>
+                                <span style="display: inline-block; font-size: 11px; background: #252219; color: #E5B94C; border: 1px solid rgba(229, 185, 76, 0.4); padding: 2px 8px; border-radius: 4px; font-weight: 600;">
                                     <?= e($categories[$item['category']] ?? $item['category']) ?>
                                 </span>
                             </div>

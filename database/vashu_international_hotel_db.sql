@@ -166,7 +166,7 @@ CREATE TABLE `admin_users` (
 LOCK TABLES `admin_users` WRITE;
 /*!40000 ALTER TABLE `admin_users` DISABLE KEYS */;
 INSERT INTO `admin_users` VALUES
-('usr_admin_1','Vashuinternational97@gmail.com','Vashu Admin','super_admin','$2y$12$El2qdAqgi.klJpXpU4ggj.tOHXklRHsejR6NIUj4ka32697PkTYu.',1,0,NULL,0,'2026-11-27 14:25:42','2026-11-27 19:56:17');
+('usr_admin_1','Vashuinternational97@gmail.com','Vashu Admin','super_admin','$2y$12$El2qdAqgi.klJpXpU4ggj.tOHXklRHsejR6NIUj4ka32697PkTYu.',1,0,NULL,0,'2026-11-27 14:25:42','2026-11-27 21:31:47');
 /*!40000 ALTER TABLE `admin_users` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -520,7 +520,8 @@ INSERT INTO `media_assets` VALUES
 ('med_0mvaks89j380be60c1d','uploads/blogs/2026/10/med_0mvaks89j380be60c1d.jpg',NULL,'image/jpeg',211602,750,430,'Explore the Beauty of Forest Tower, Jamshedpur with a Stay at VashuInternationalhotel','blogs','-468974.jpg','2026-10-16 11:47:13','2026-11-27 19:50:06'),
 ('med_0mvaks8s93318da2a6f','uploads/blogs/2026/10/med_0mvaks8s93318da2a6f.jpg',NULL,'image/jpeg',212853,750,430,'Experience Fun at Jubilee Amusement Park with a Stay at VashuInternationalhotel, Jamshedpur','blogs','-679891.jpg','2026-10-16 11:47:14','2026-11-27 19:50:06'),
 ('med_0mvaks99ie2c0d80035','uploads/blogs/2026/10/med_0mvaks99ie2c0d80035.jpg',NULL,'image/jpeg',96207,750,430,'Discover the Beauty of Sitarampur Dam with a Stay at VashuInternationalhotel, Jamshedpur','blogs','-821017.jpg','2026-10-16 11:47:15','2026-11-27 19:50:06'),
-('med_0mvaks9rg93e1e71d7b','uploads/blogs/2026/10/med_0mvaks9rg93e1e71d7b.jpg',NULL,'image/jpeg',68937,640,480,'Exploring Jamshedpur: A City of Steel, Nature & Hospitality','blogs','-701393.jpg','2026-10-16 11:47:15','2026-11-27 19:50:06');
+('med_0mvaks9rg93e1e71d7b','uploads/blogs/2026/10/med_0mvaks9rg93e1e71d7b.jpg',NULL,'image/jpeg',68937,640,480,'Exploring Jamshedpur: A City of Steel, Nature & Hospitality','blogs','-701393.jpg','2026-10-16 11:47:15','2026-11-27 19:50:06'),
+('med_0mwz4kxw0ea37952e6d','uploads/rooms/2026/11/med_0mwz4kxw0ea37952e6d.jpg','uploads/rooms/2026/11/thumbs/med_0mwz4kxw0ea37952e6d.jpg','image/jpeg',322461,1920,1280,'','rooms','room1 (1).jpg','2026-11-27 20:47:39','2026-11-27 20:47:39');
 /*!40000 ALTER TABLE `media_assets` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -665,7 +666,8 @@ INSERT INTO `settings` VALUES
 ('booking','{\"url\":\"https://vashu-international-hotel.retrod.in/\",\"priceDisclaimer\":\"Indicative display price only. Final rate is shown on the booking engine.\"}','2026-11-27 19:50:11'),
 ('contact','{\"email\":\"Vashuinternational97@gmail.com\",\"phone\":\"9973886801\",\"whatsapp\":\"9973886801\",\"address1\":\"Nawada, Bihar, India 805110\",\"address2\":\"\",\"city\":\"Nawada\",\"state\":\"Bihar\",\"country\":\"India\",\"pincode\":\"805110\",\"footerDescription\":\"Welcome to VashuInternationalhotel in Nawada, Bihar. Experience luxury hospitality, premium accommodations, and unforgettable events.\"}','2026-11-27 19:50:11'),
 ('contentSources','{\"blogs\":\"local\",\"rooms\":\"local\"}','2026-11-27 19:50:11'),
-('heroMode','\"vimeo\"','2026-11-27 19:50:10');
+('heroMode','\"vimeo\"','2026-11-27 19:50:10'),
+('page_home','{\"heroMode\":\"vimeo\",\"vimeoId\":\"1206030231\",\"heroBanner\":\"assets/images/banners/about-banner.jpg\",\"heroHeading\":\"Vashu International Hotel\",\"heroSubheading\":\"Premier Luxury Hotel in Nawada, Bihar\",\"heroVideo\":\"\",\"aboutSubtitle\":\"About Us\",\"aboutTitle\":\"Welcome To Vashu \\r\\nInternational Hotel\",\"aboutP1\":\"Experience the pinnacle of hospitality, luxurious accommodations, and bespoke service in the scenic heart of Nawada, Bihar. Whether visiting for business retreats, family holidays, or grand celebrations, we ensure your stay is extraordinary.\",\"aboutP2\":\"From meticulously designed rooms to banquet halls and authentic fine dining, every aspect of our hotel is crafted to elevate your comfort and create timeless memories.\",\"aboutImg1\":\"assets/images/gallery/exterior.jpg\",\"aboutImg2\":\"assets/images/gallery/lobby.jpg\",\"aboutImg3\":\"assets/images/gallery/reception.jpg\",\"facilitiesTitle\":\"Our Hotel Facilities\",\"facilitiesSubtitle\":\"PREMIUM AMENITIES1\",\"facilitiesDesc\":\"Befitting our status among the city’s premier destinations, Vashu International Hotel offers a complete suite of world-class facilities for business stays, holidays, and celebrations.\"}','2026-11-27 20:42:51');
 /*!40000 ALTER TABLE `settings` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -753,4 +755,4 @@ UNLOCK TABLES;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-11-27 20:22:09
+-- Dump completed on 2026-11-27 21:33:35
