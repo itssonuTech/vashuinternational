@@ -1,33 +1,53 @@
-<IfModule mod_headers.c>
-    Header always set Cache-Control "no-cache, no-store, must-revalidate"
-    Header always set Pragma "no-cache"
-    Header always set Expires "0"
-</IfModule>
+# ==============================================================================
+# Vashu International Hotel - Apache Production Routing (.htaccess)
+# Tuned for InfinityFree Shared Hosting (Apache + PHP 8.2 + MySQL)
+# ==============================================================================
+
+# Disable directory file browsing for security
+Options -Indexes
 
 <IfModule mod_rewrite.c>
     RewriteEngine On
-    
-RewriteEngine On
 
-# 1. Prevent MultiViews from interfering
-Options -MultiViews
-Options +FollowSymLinks
+    # 1. Protect Sensitive Files & Configs (.env, .git, .sql, logs)
+    <FilesMatch "^\.(env|git)|(\.(sql|bak))$">
+        <IfModule mod_authz_core.c>
+            Require all denied
+        </IfModule>
+        <IfModule !mod_authz_core.c>
+            Order allow,deny
+            Deny from all
+        </IfModule>
+    </FilesMatch>
 
-# 2. Internal rewrite for empty root to dashboard.php
-# This avoids one external redirect (301/307) which Varnish might cache incorrectly.
-RewriteRule ^$ dashboard.php [L]
+    # 2. Allow Existing Physical Files to Pass Through Directly (CSS, JS, Images, Fonts)
+    RewriteCond %{REQUEST_FILENAME} -f
+    RewriteRule ^ - [L]
 
-# 3. Canonical index.php to root (optional, helps keep URLs clean)
-RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s/index\.php [NC]
-RewriteRule ^index\.php$ / [L,R=301]
+    # 2b. Route Admin Assets directly to manage/assets
+    RewriteRule ^admin/assets/(.*)$ manage/assets/$1 [L]
 
-# 4. Handle trailing slashes for non-directories
-RewriteCond %{REQUEST_FILENAME} !-d
-RewriteRule ^(.+)/$ $1 [L,R=301]
+    # 3. Route Backend REST APIs (/api/book-room, /api/contact, /api/auth)
+    RewriteRule ^api/book-room/?$ backend/api/book-room.php [L,QSA]
+    RewriteRule ^api/contact/?$ backend/api/contact-submit.php [L,QSA]
+    RewriteRule ^api/auth/?$ backend/api/auth.php [L,QSA]
 
-# 5. Hide .php extension: Internally rewrite clean URLs to .php files
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteCond %{REQUEST_FILENAME} !-d
-RewriteCond %{REQUEST_FILENAME}.php -f
-RewriteRule ^(.+)$ $1.php [L,QSA]
+    # 4. Route Backend Admin Panel (/admin, /manage)
+    RewriteRule ^admin(/.*)?$ backend/admin/index.php [L,QSA]
+    RewriteRule ^manage(/.*)?$ backend/admin/index.php [L,QSA]
+
+    # 5. Route Frontend Public Pages
+    RewriteRule ^$ frontend/index.php [L,QSA]
+    RewriteRule ^index(\.php)?$ frontend/index.php [L,QSA]
+    RewriteRule ^about/?$ frontend/about.php [L,QSA]
+    RewriteRule ^room/?$ frontend/rooms.php [L,QSA]
+    RewriteRule ^rooms/?$ frontend/rooms.php [L,QSA]
+    RewriteRule ^gallery/?$ frontend/gallery.php [L,QSA]
+    RewriteRule ^contact/?$ frontend/contact.php [L,QSA]
+    RewriteRule ^testimonial/?$ frontend/testimonials.php [L,QSA]
+    RewriteRule ^testimonials/?$ frontend/testimonials.php [L,QSA]
+
+    # 6. Fallback: Clean URL extensionless .php matching
+    RewriteCond %{REQUEST_FILENAME}.php -f
+    RewriteRule ^(.*)$ $1.php [L,QSA]
 </IfModule>

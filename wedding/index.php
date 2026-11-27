@@ -4,9 +4,9 @@
 <head>
     <meta charset="utf-8">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
-    <meta name="description" content="The golden leaf resort- Best resort in jamshedpur">
-    <meta name="keywords" content="The Golden Leaf Resort is a popular located in Jamshedpur Jharkhand,  Book now for a premium stay and exceptional service ">
-    <title>The Golden Leaf  Resort|| Wedding</title>
+    <meta name="description" content="The VashuInternationalhotel- Best resort in jamshedpur">
+    <meta name="keywords" content="VashuInternationalhotel is a popular located in Jamshedpur Jharkhand,  Book now for a premium stay and exceptional service ">
+    <title>VashuInternationalhotel|| Wedding</title>
     <meta name="description" content="">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
@@ -18,7 +18,7 @@
 
     <main>
 
-        <section class="breadcrumb-area d-flex align-items-center" style="background-image:url('../img/wedding/wedding-banner.jpg');">
+        <section class="breadcrumb-area d-flex align-items-center" style="background-image:url('<?= SITE ?>assets/images/events/wedding-banner.jpg');">
             <div class="banner-bottom-pattern"></div>
             <div class="container">
                 <div class="row align-items-center">
@@ -96,16 +96,16 @@
 
                                 <div class="content-box">
                                     <h2> We give the best Services </h2>
-                                    <p>Golden Leaf Resort, Jamshedpur offers an array of elegant and sophisticated venues for weddings, conferences, meetings and upscale social events. Our 26,000 sq ft of banqueting space ranges, Front lawn the beautifully landscaped gardens for outdoor events. Enjoy any occassion at our green front lawn facing Dalma Hills. It can accomodate uo to 2000 to 2500 guest.</p>
+                                    <p>VashuInternationalhotel, Jamshedpur offers an array of elegant and sophisticated venues for weddings, conferences, meetings and upscale social events. Our 26,000 sq ft of banqueting space ranges, Front lawn the beautifully landscaped gardens for outdoor events. Enjoy any occassion at our green front lawn facing Dalma Hills. It can accomodate uo to 2000 to 2500 guest.</p>
 
 
                                     <div class="two-column">
                                         <div class="row">
                                             <div class="image-column col-xl-6 col-lg-12 col-md-12">
-                                                <figure class="image"><img src="<?= SITE ?>/img/wedding/wedding-img-6.jpeg" alt=" hotel golden leaf event image"></figure>
+                                                <figure class="image"><img src="<?= SITE ?>assets/images/events/wedding-hall.jpg" alt="Vashu International Hotel wedding ceremony" style="width: 100%; height: 260px; object-fit: cover; border-radius: 8px;"></figure>
                                             </div>
                                             <div class="text-column col-xl-6 col-lg-12 col-md-12">
-                                                <figure class="image"><img src="<?= SITE ?>/img/wedding/wedding-img-.webp" alt=" hotel golden leaf event image"></figure>
+                                                <figure class="image"><img src="<?= SITE ?>assets/images/events/banquet-setup.jpg" alt="Vashu International Hotel banquet setup" style="width: 100%; height: 260px; object-fit: cover; border-radius: 8px;"></figure>
                                             </div>
 
                                         </div>
@@ -113,12 +113,12 @@
 
                                     <h3>Platinum Banquet Hall</h3>
 
-                                    <p>A popular venue for any social gathering, corporate event, workshop & exhibition, Banquets are spread over 7000 Sq ft. and 2000 Sq. Ft. area attached with separate bride & groom rooms.</p</p>
+                                    <p>A popular venue for any social gathering, corporate event, workshop & exhibition, Banquets are spread over 7000 Sq ft. and 2000 Sq. Ft. area attached with separate bride & groom rooms.</p></p>
 
                                     <div class="two-column">
                                         <div class="row">
                                             <div class="image-column col-xl-12 col-lg-12 col-md-12">
-                                                <figure class="image"><img src="<?= SITE ?>/img/wedding/wedding-img-7.jpg" alt="hotel golden leaf event image"></figure>
+                                                <figure class="image"><img src="<?= SITE ?>assets/images/events/grand-event.jpg" alt="Vashu International Hotel grand reception" style="width: 100%; height: 320px; object-fit: cover; border-radius: 8px;"></figure>
                                             </div>
 
 

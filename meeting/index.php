@@ -4,9 +4,9 @@
 <head>
     <meta charset="utf-8">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
-    <meta name="description" content="The golden leaf resort- Best resort in jamshedpur">
-    <meta name="keywords" content="The Golden Leaf Resort is a popular located in Jamshedpur Jharkhand,  Book now for a premium stay and exceptional service ">
-    <title>The Golden Leaf Resort || Meetin & Event</title>
+    <meta name="description" content="The VashuInternationalhotel- Best resort in jamshedpur">
+    <meta name="keywords" content="VashuInternationalhotel is a popular located in Jamshedpur Jharkhand,  Book now for a premium stay and exceptional service ">
+    <title>VashuInternationalhotel || Meetin & Event</title>
     <meta name="description" content="">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
@@ -18,7 +18,7 @@
 
     <main>
 
-        <section class="breadcrumb-area d-flex align-items-center" style="background-image:url('../img/wedding/meeting-banner.jpg');">
+        <section class="breadcrumb-area d-flex align-items-center" style="background-image:url('<?= SITE ?>assets/images/events/meeting-banner.jpg');">
             <div class="banner-bottom-pattern"></div>
             <div class="container">
                 <div class="row align-items-center">
@@ -73,7 +73,7 @@
                         </div>
                         <div class="col-md-6">
 
-                            <img src="../img/wedding/meeting-space.png" alt=" golden leaf resort meeting room image">
+                            <img src="../img/wedding/meeting-space.png" alt=" VashuInternationalhotel meeting room image">
                         </div>
 
                         <div class="imagesection">
@@ -81,14 +81,14 @@
                                 <div class="two-column">
                                     <div class="row">
                                         <div class="image-column col-xl-4 col-lg-12 col-md-12">
-                                            <figure class="image"><img src="../img/wedding/meeting_room.jpg" alt=" golden leaf resort meeting room"></figure>
+                                            <figure class="image"><img src="<?= SITE ?>assets/images/events/corporate-meeting.jpg" alt="Vashu International Hotel meeting room" style="width: 100%; height: 220px; object-fit: cover; border-radius: 8px;"></figure>
                                         </div>
                                         <div class="text-column col-xl-4 col-lg-12 col-md-12">
-                                            <figure class="image"><img src="../img/wedding/meeting_room-Recovered.jpg" alt="golden leaf resort meeting room"></figure>
+                                            <figure class="image"><img src="<?= SITE ?>assets/images/events/banquet-setup.jpg" alt="Vashu International Hotel conference hall" style="width: 100%; height: 220px; object-fit: cover; border-radius: 8px;"></figure>
                                         </div>
 
                                         <div class="text-column col-xl-4 col-lg-12 col-md-12">
-                                            <figure class="image"><img src="../img/wedding/meeting_area-room.jpg" alt="golden leaf resort meeting room"></figure>
+                                            <figure class="image"><img src="<?= SITE ?>assets/images/events/grand-event.jpg" alt="Vashu International Hotel meeting area" style="width: 100%; height: 220px; object-fit: cover; border-radius: 8px;"></figure>
                                         </div>
 
 

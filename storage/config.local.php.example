@@ -1,0 +1,25 @@
+<?php
+
+declare(strict_types=1);
+
+/**
+ * Copy to config.local.php and adjust for this environment.
+ * Never commit config.local.php with real secrets.
+ */
+return [
+    'app_name' => 'Golden Leaf Manage',
+    'storage_driver' => 'mysql',
+    'db_host' => '127.0.0.1',
+    'db_port' => 3306,
+    'db_name' => 'goldenleaf',
+    'db_user' => 'root',
+    'db_pass' => '',
+    'db_charset' => 'utf8mb4',
+    'session_name' => 'GL_MANAGE_SESS',
+    'session_lifetime' => 7200,
+    'csrf_token_key' => '_csrf',
+    'login_max_attempts' => 5,
+    'login_lockout_seconds' => 900,
+    'timezone' => 'Asia/Kolkata',
+    'booking_host' => 'https://golden-leaf.retrod.in/',
+];

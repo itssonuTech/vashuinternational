@@ -1,0 +1,83 @@
+{
+    "version": 1,
+    "items": [
+        {
+            "id": "room_standard_deluxe",
+            "name": "Standard Deluxe Room",
+            "description": "Sophisticated luxury room featuring warm wooden furnishings, plush king-size bed, high-speed Wi-Fi, air conditioning, and premium ensuite amenities.",
+            "displayPrice": 2499,
+            "mainImage": "assets/images/rooms/deluxe-room.jpg",
+            "isVisible": true,
+            "sortOrder": 10,
+            "source": "local_seed",
+            "version": 1,
+            "createdAt": "2026-10-16T00:00:00+05:30",
+            "updatedAt": "2026-10-16T00:00:00+05:30"
+        },
+        {
+            "id": "room_super_deluxe",
+            "name": "Super Deluxe Room",
+            "description": "Expansive luxury comfort with panoramic city views, plush seating area, luxury linen, flat-screen smart TV, and 24/7 dedicated room service.",
+            "displayPrice": 3199,
+            "mainImage": "assets/images/rooms/super-deluxe.jpg",
+            "isVisible": true,
+            "sortOrder": 20,
+            "source": "local_seed",
+            "version": 1,
+            "createdAt": "2026-10-16T00:00:00+05:30",
+            "updatedAt": "2026-10-16T00:00:00+05:30"
+        },
+        {
+            "id": "room_executive_king",
+            "name": "Executive King Room",
+            "description": "Opulent master suite with dedicated work desk, executive king bed, marble ensuite bathroom, tea-coffee maker, and personalized VIP concierge privileges.",
+            "displayPrice": 3899,
+            "mainImage": "assets/images/rooms/executive-suite.jpg",
+            "isVisible": true,
+            "sortOrder": 30,
+            "source": "local_seed",
+            "version": 1,
+            "createdAt": "2026-10-16T00:00:00+05:30",
+            "updatedAt": "2026-10-16T00:00:00+05:30"
+        },
+        {
+            "id": "room_luxury_family",
+            "name": "Luxury Family Suite",
+            "description": "Spacious interconnected family suite designed for ultimate comfort, featuring dual king beds, mini-bar, living area, and modern entertainment.",
+            "displayPrice": 4799,
+            "mainImage": "assets/images/rooms/family-room.jpg",
+            "isVisible": true,
+            "sortOrder": 40,
+            "source": "local_seed",
+            "version": 1,
+            "createdAt": "2026-10-16T00:00:00+05:30",
+            "updatedAt": "2026-10-16T00:00:00+05:30"
+        },
+        {
+            "id": "room_royal_club",
+            "name": "Royal Club Suite",
+            "description": "Prestigious club-level accommodation boasting premium wood interiors, private balcony lounge, complimentary breakfast, and elevated luxury amenities.",
+            "displayPrice": 5999,
+            "mainImage": "assets/images/rooms/club-suite.jpg",
+            "isVisible": true,
+            "sortOrder": 50,
+            "source": "local_seed",
+            "version": 1,
+            "createdAt": "2026-10-16T00:00:00+05:30",
+            "updatedAt": "2026-10-16T00:00:00+05:30"
+        },
+        {
+            "id": "room_presidential",
+            "name": "Presidential Suite",
+            "description": "The pinnacle of luxury at Vashu International Hotel. Grand master bedroom, expansive living & dining salon, luxury jacuzzi, and bespoke royal butler service.",
+            "displayPrice": 8999,
+            "mainImage": "assets/images/rooms/presidential-suite.jpg",
+            "isVisible": true,
+            "sortOrder": 60,
+            "source": "local_seed",
+            "version": 1,
+            "createdAt": "2026-10-16T00:00:00+05:30",
+            "updatedAt": "2026-10-16T00:00:00+05:30"
+        }
+    ]
+}

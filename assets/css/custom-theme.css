@@ -1,0 +1,2897 @@
+/* ==========================================================================
+   VASHU INTERNATIONAL HOTEL - STRICT 2-3 COLOR LUXURY THEME
+   Strict Brand Palette Derived From Official Logo:
+   1. Primary Deep Bronze / Royal Gold: #8A6D3B
+   2. Accent Luminous Warm Champagne Gold: #D4AF37 (Hover: #B89025)
+   3. Neutral Dark Charcoal: #1E1E1E & Pure White #FFFFFF / #FAFAFA
+   Fonts: 'Playfair Display', serif & 'Poppins', sans-serif
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+  /* Strict 2-3 Logo-Matched Color System */
+  --primary-gold: #8A6D3B;        /* Primary dominant bronze-gold from logo */
+  --accent-gold: #D4AF37;         /* Accent champagne-gold from logo */
+  --accent-gold-hover: #B89025;   /* Active / hover state */
+  
+  /* Strict Clean Neutrals */
+  --neutral-dark: #1E1E1E;        /* Readable dark charcoal text & deep backgrounds */
+  --neutral-light: #FAFAFA;       /* Soft luxury off-white container background */
+  --pure-white: #FFFFFF;          /* Pure white elements */
+  --neutral-border: #E8E2D8;      /* Subtle muted border */
+  --neutral-muted: #666666;       /* Subtitles and secondary body copy */
+
+  /* Typography */
+  --font-heading: 'Playfair Display', Georgia, serif;
+  --font-body: 'Poppins', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(30, 30, 30, 0.06);
+  --shadow-md: 0 8px 24px rgba(138, 109, 59, 0.12);
+  --shadow-lg: 0 16px 40px rgba(30, 30, 30, 0.15);
+}
+
+/* ==========================================================================
+   OFFICIAL LOGO BRANDING & RESPONSIVE SIZING (TRANSPARENT - NO WHITE BOX)
+   ========================================================================== */
+.vashu-logo-container {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 14px !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+  border: none !important;
+  box-shadow: none !important;
+  text-decoration: none !important;
+  transition: all 0.3s ease !important;
+  line-height: 1 !important;
+}
+
+.vashu-logo-container:hover {
+  background: transparent !important;
+  box-shadow: none !important;
+  transform: scale(1.02);
+}
+
+.vashu-logo-img {
+  height: 75px !important;
+  width: auto !important;
+  max-width: none !important;
+  object-fit: contain !important;
+  display: block !important;
+  margin: 0 !important;
+  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.55));
+  transition: height 0.3s ease, transform 0.3s ease !important;
+}
+
+.vashu-brand-text {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+  line-height: 1.15 !important;
+}
+
+.vashu-brand-text .brand-title {
+  font-family: var(--font-heading) !important;
+  font-size: 19px !important;
+  font-weight: 700 !important;
+  color: #FFFFFF !important;
+  letter-spacing: 1.2px !important;
+  white-space: nowrap !important;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85);
+  margin: 0 !important;
+  padding: 0 !important;
+  text-align: center !important;
+}
+
+.vashu-brand-text .brand-subtitle {
+  font-family: var(--font-body) !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  color: var(--accent-gold) !important;
+  letter-spacing: 3px !important;
+  text-transform: uppercase !important;
+  margin-top: 2px !important;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.85);
+  text-align: center !important;
+  width: 100% !important;
+  display: block !important;
+}
+
+/* Navbar Logo specifics */
+.menu-area .logo,
+.second-menu .logo {
+  width: auto !important;
+  margin: 0 !important;
+  line-height: normal !important;
+  height: auto !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+/* Sticky Header Scroll State */
+.sticky-menu {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  z-index: 9999 !important;
+  background: rgba(12, 12, 12, 0.88) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.35) !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5) !important;
+  padding: 6px 0 !important;
+  transition: all 0.35s ease !important;
+}
+
+.sticky-menu .vashu-logo-container {
+  background: transparent !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  border: none !important;
+}
+
+.sticky-menu .vashu-logo-img {
+  height: 60px !important;
+}
+
+.sticky-menu .vashu-brand-text .brand-title {
+  font-size: 17px !important;
+}
+
+.sticky-menu .vashu-brand-text .brand-subtitle {
+  font-size: 10px !important;
+}
+
+/* Footer Logo specifics */
+.vashu-footer-logo-container {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: flex-start;
+  background: transparent !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+  border: none !important;
+  box-shadow: none !important;
+  margin-bottom: 20px !important;
+  transition: all 0.3s ease !important;
+}
+
+.vashu-footer-logo-img {
+  height: 85px !important;
+  width: auto !important;
+  max-width: 100% !important;
+  object-fit: contain !important;
+  display: block !important;
+  filter: drop-shadow(0 2px 10px rgba(0, 0, 0, 0.5));
+}
+
+/* Admin Login & Modal Logo specifics */
+.vashu-admin-logo-container {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  background: transparent !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+  border: none !important;
+  box-shadow: none !important;
+  margin-bottom: 16px !important;
+}
+
+.vashu-admin-logo-img {
+  height: 95px !important;
+  width: auto !important;
+  max-width: 100% !important;
+  object-fit: contain !important;
+  display: block !important;
+  filter: drop-shadow(0 3px 12px rgba(0, 0, 0, 0.25));
+}
+
+.vashu-modal-logo-container {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  background: transparent !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+  border: none !important;
+}
+
+.vashu-modal-logo-img {
+  height: 52px !important;
+  width: auto !important;
+  object-fit: contain !important;
+  display: block !important;
+  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.3));
+}
+
+.vashu-sidebar-logo-container {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  background: transparent !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+  border: none !important;
+  margin-right: 10px !important;
+}
+
+.vashu-sidebar-logo-img {
+  height: 48px !important;
+  width: auto !important;
+  object-fit: contain !important;
+  display: block !important;
+}
+
+@media (max-width: 768px) {
+  .vashu-logo-img {
+    height: 65px !important;
+  }
+  .vashu-logo-container {
+    padding: 0 !important;
+  }
+}
+
+body {
+  font-family: var(--font-body) !important;
+  color: var(--neutral-dark) !important;
+  background-color: var(--pure-white);
+  line-height: 1.65;
+}
+
+h1, h2, h3, h4, h5, h6, .brand-title {
+  font-family: var(--font-heading) !important;
+  color: var(--neutral-dark);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+/* Semi-Transparent Dark Glass Top Navbar */
+.header-area {
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  z-index: 1000 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  border-bottom: none !important;
+  box-shadow: none !important;
+}
+
+.header-top {
+  background: rgba(10, 10, 10, 0.55) !important;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.18) !important;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  padding: 5px 0;
+}
+
+.header-cta .contactSec li a {
+  color: #FFFFFF !important;
+  font-size: 13px;
+  font-family: var(--font-body);
+  transition: color 0.3s ease;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.6);
+}
+
+.header-cta .contactSec li a:hover,
+.header-cta .contactSec li a i {
+  color: var(--accent-gold) !important;
+}
+
+.menu-area {
+  background: rgba(12, 12, 12, 0.65) !important;
+  backdrop-filter: blur(8px) !important;
+  -webkit-backdrop-filter: blur(8px) !important;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.2) !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35) !important;
+  padding: 10px 0 !important;
+  transition: all 0.35s ease;
+}
+
+.main-menu ul li a {
+  font-family: var(--font-body) !important;
+  font-weight: 600 !important;
+  color: #FFFFFF !important;
+  font-size: 15px !important;
+  text-transform: capitalize;
+  letter-spacing: 0.5px;
+  padding: 24px 16px !important;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.7);
+  transition: all 0.3s ease;
+}
+
+.main-menu ul li a:hover,
+.main-menu ul li.active a,
+.main-menu ul li a.active {
+  color: var(--accent-gold) !important;
+  text-shadow: 0 0 12px rgba(212, 175, 55, 0.6);
+}
+
+/* Navbar Single-Row Flex Layout */
+.vashu-navbar-flex {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  flex-wrap: nowrap !important;
+  width: 100% !important;
+}
+
+.vashu-nav-col-left {
+  flex: 0 0 auto !important;
+}
+
+.vashu-nav-right-group {
+  flex: 0 0 auto !important;
+  margin-left: auto !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 28px !important;
+}
+
+.vashu-nav-right-group .main-menu {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.vashu-nav-right-group .main-menu ul {
+  display: flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  list-style: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.vashu-nav-right-group .main-menu ul li a {
+  padding: 18px 14px !important;
+  display: inline-block !important;
+}
+
+.vashu-nav-cta-wrap {
+  flex-shrink: 0 !important;
+}
+
+/* Standout High-Contrast Book Now Nav Button */
+.btn-book-now,
+.vashu-navbar-cta {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  background: linear-gradient(135deg, #FFD700 0%, #E5B94C 100%) !important;
+  color: #0D0D0D !important;
+  font-family: var(--font-body) !important;
+  font-weight: 700 !important;
+  font-size: 14px !important;
+  text-transform: uppercase !important;
+  letter-spacing: 1px !important;
+  padding: 11px 24px !important;
+  border-radius: 6px !important;
+  border: 2px solid #FFF2B2 !important;
+  box-shadow: 0 4px 18px rgba(255, 215, 0, 0.45) !important;
+  cursor: pointer !important;
+  text-decoration: none !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  white-space: nowrap !important;
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1) !important;
+  z-index: 10 !important;
+}
+
+.btn-book-now i,
+.vashu-navbar-cta i {
+  color: #0D0D0D !important;
+  font-size: 15px !important;
+}
+
+.btn-book-now:hover,
+.vashu-navbar-cta:hover {
+  background: linear-gradient(135deg, #FFE033 0%, #F5C55A 100%) !important;
+  box-shadow: 0 6px 24px rgba(255, 215, 0, 0.6) !important;
+  transform: translateY(-2px) !important;
+  filter: brightness(1.08) !important;
+  color: #000000 !important;
+}
+
+.btn-book-now:active,
+.vashu-navbar-cta:active {
+  transform: translateY(0) !important;
+}
+
+/* Bihar Famous Places Slider Luxury Styling */
+.slider-area#home {
+  height: 100vh;
+  min-height: 650px;
+  position: relative;
+  overflow: hidden;
+}
+
+.bihar-hero-slider {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  min-height: 650px;
+  overflow: hidden;
+  background: var(--neutral-dark);
+}
+
+.bihar-hero-slider .swiper-slide {
+  position: relative;
+  background-size: cover;
+  background-position: center top !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  min-height: 650px;
+}
+
+.bihar-slide-overlay {
+  position: absolute;
+  inset: 0;
+  /* Subtle top gradient only to keep navbar crisp while leaving photos completely clean & vibrant */
+  background: linear-gradient(180deg, rgba(10, 10, 10, 0.45) 0%, rgba(10, 10, 10, 0.05) 25%, transparent 60%);
+  pointer-events: none;
+}
+
+.bihar-slide-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: #FFFFFF;
+  max-width: 920px;
+  padding: 120px 20px 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+.bihar-slide-tag {
+  display: inline-block;
+  font-size: 13px;
+  font-family: var(--font-body);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--accent-gold);
+  font-weight: 600;
+  margin-bottom: 14px;
+  background: rgba(30, 30, 30, 0.65);
+  padding: 7px 18px;
+  border-radius: 30px;
+  border: 1px solid rgba(212, 175, 55, 0.5);
+  backdrop-filter: blur(4px);
+}
+
+.bihar-slide-title {
+  font-size: 52px;
+  font-family: var(--font-heading) !important;
+  font-weight: 700;
+  color: #FFFFFF !important;
+  margin-bottom: 18px;
+  text-shadow: 0 3px 14px rgba(0, 0, 0, 0.8);
+  line-height: 1.2;
+}
+
+.bihar-slide-desc {
+  font-size: 18px;
+  font-family: var(--font-body);
+  line-height: 1.7;
+  color: #F0EDE6;
+  margin-bottom: 30px;
+  max-width: 780px;
+  margin-left: auto;
+  margin-right: auto;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+.bihar-hero-slider .swiper-button-next,
+.bihar-hero-slider .swiper-button-prev {
+  color: var(--accent-gold) !important;
+  background: rgba(30, 30, 30, 0.5) !important;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  backdrop-filter: blur(6px);
+  transition: all 0.3s ease;
+}
+
+.bihar-hero-slider .swiper-button-next:hover,
+.bihar-hero-slider .swiper-button-prev:hover {
+  background: var(--primary-gold) !important;
+  color: #FFFFFF !important;
+}
+
+.bihar-hero-slider .swiper-button-next:after,
+.bihar-hero-slider .swiper-button-prev:after {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.bihar-hero-slider .swiper-pagination-bullet {
+  background: #FFFFFF;
+  opacity: 0.5;
+  width: 12px;
+  height: 12px;
+  transition: all 0.3s ease;
+}
+
+.bihar-hero-slider .swiper-pagination-bullet-active {
+  background: var(--accent-gold) !important;
+  opacity: 1;
+  width: 32px;
+  border-radius: 6px;
+}
+
+/* Room Cards Luxury Polish */
+.single-services, .room-item {
+  border: 1px solid var(--neutral-border);
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--pure-white);
+  transition: all 0.35s ease;
+  box-shadow: var(--shadow-sm);
+}
+
+.single-services:hover, .room-item:hover {
+  border-color: var(--accent-gold);
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-md);
+}
+
+.single-services .services-content h4 a,
+.room-item h4 a {
+  font-family: var(--font-heading) !important;
+  color: #FFFFFF !important;
+  font-weight: 700;
+  transition: color 0.3s;
+}
+
+.single-services .services-content h4 a:hover,
+.room-item h4 a:hover {
+  color: var(--primary-gold) !important;
+}
+
+.day-book .booking_price li:first-child {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--primary-gold) !important;
+  font-size: 18px;
+}
+
+.day-book .booking_price li a {
+  background: var(--accent-gold) !important;
+  color: #FFFFFF !important;
+  font-family: var(--font-body);
+  font-weight: 600;
+  border-radius: 4px;
+  padding: 8px 18px;
+  transition: background 0.3s;
+}
+
+.day-book .booking_price li a:hover {
+  background: var(--primary-gold) !important;
+}
+
+/* Footer Luxury Palette */
+.footer-top-area {
+  background: #141414 !important;
+  border-top: 3px solid var(--primary-gold);
+  color: #D6D6D6;
+}
+
+.single-widget h3 {
+  font-family: var(--font-heading) !important;
+  color: var(--accent-gold) !important;
+  position: relative;
+  padding-bottom: 12px;
+  margin-bottom: 20px;
+}
+
+.single-widget h3::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 45px;
+  height: 2px;
+  background: var(--primary-gold);
+}
+
+.single-widget ul li a {
+  color: #CCCCCC !important;
+  transition: color 0.3s ease;
+}
+
+.single-widget ul li a:hover {
+  color: var(--accent-gold) !important;
+  padding-left: 4px;
+}
+
+.social-icon li a {
+  border: 1px solid rgba(212, 175, 55, 0.3) !important;
+  color: var(--accent-gold) !important;
+  transition: all 0.3s;
+}
+
+.social-icon li a:hover {
+  background: var(--primary-gold) !important;
+  color: #FFFFFF !important;
+  border-color: var(--primary-gold) !important;
+}
+
+.copyright-area {
+  background: #0B0B0B !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 18px 0;
+  color: #999999;
+}
+
+/* Booking Modal Luxury Styling */
+#bookingModal .modal-content {
+  border: 2px solid var(--accent-gold) !important;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+
+#bookingModal .modal-header {
+  background: var(--neutral-dark) !important;
+  border-bottom: 2px solid var(--accent-gold) !important;
+}
+
+#bookingModal .modal-header h4 {
+  color: var(--accent-gold) !important;
+  font-family: var(--font-heading) !important;
+}
+
+#bookingModal .form-control {
+  border: 1px solid var(--neutral-border);
+  border-radius: 6px;
+  font-family: var(--font-body);
+  transition: border-color 0.3s;
+}
+
+#bookingModal .form-control:focus {
+  border-color: var(--accent-gold);
+  box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.15);
+}
+
+#bookingModal #btnSubmitBooking {
+  background: linear-gradient(135deg, var(--accent-gold) 0%, var(--primary-gold) 100%) !important;
+  border: none !important;
+  color: #FFFFFF !important;
+  font-family: var(--font-body);
+  font-weight: 600;
+}
+
+#bookingModal #btnSubmitBooking:hover {
+  background: linear-gradient(135deg, var(--primary-gold) 0%, #6E5328 100%) !important;
+}
+
+/* Admin Dashboard Luxury Theme */
+.app-shell .sidebar {
+  background: #141414 !important;
+  border-right: 2px solid var(--primary-gold);
+}
+
+.app-shell .brand strong {
+  font-family: var(--font-heading) !important;
+  color: #FFFFFF !important;
+}
+
+.app-shell .brand span {
+  color: var(--accent-gold) !important;
+}
+
+.app-shell .nav-link:hover,
+.app-shell .nav-link.active {
+  background: rgba(138, 109, 59, 0.25) !important;
+  color: var(--accent-gold) !important;
+  border-left: 3px solid var(--accent-gold);
+}
+
+.app-shell .btn-primary {
+  background: var(--primary-gold) !important;
+  border-color: var(--primary-gold) !important;
+  color: #FFFFFF !important;
+}
+
+.app-shell .btn-primary:hover {
+  background: var(--accent-gold-hover) !important;
+  border-color: var(--accent-gold-hover) !important;
+}
+
+@media (max-width: 768px) {
+  .slider-area#home,
+  .bihar-hero-slider,
+  .bihar-hero-slider .swiper-slide { height: 100vh; min-height: 560px; }
+  .bihar-slide-content { padding-top: 140px; }
+  .bihar-slide-title { font-size: 32px !important; }
+  .bihar-slide-desc { font-size: 14px !important; margin-bottom: 22px; }
+  .btn-book-now { padding: 9px 16px !important; font-size: 12px !important; }
+  .vashu-logo-img { height: 50px !important; }
+  .vashu-brand-text .brand-title { font-size: 14px !important; letter-spacing: 0.8px !important; }
+  .vashu-brand-text .brand-subtitle { font-size: 9px !important; letter-spacing: 3px !important; }
+}
+
+@media (max-width: 480px) {
+  .vashu-brand-text .brand-title { font-size: 12px !important; }
+  .vashu-brand-text .brand-subtitle { font-size: 8px !important; letter-spacing: 2px !important; }
+  .vashu-logo-container { gap: 8px !important; }
+}
+
+/* ==========================================================================
+   HOTEL FACILITIES / AMENITIES - LUXURY BRAND REDESIGN
+   ========================================================================== */
+.luxury-facilities-section {
+  background: var(--neutral-light) !important;
+  position: relative;
+  overflow: hidden;
+  padding: 85px 0 70px 0;
+}
+
+.luxury-facilities-section .section-title {
+  margin-bottom: 50px;
+}
+
+.luxury-facilities-section .facilities-subtitle {
+  font-family: var(--font-body) !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  letter-spacing: 3px !important;
+  text-transform: uppercase !important;
+  color: var(--primary-gold) !important;
+  margin-bottom: 12px !important;
+  display: inline-block;
+}
+
+.luxury-facilities-section .facilities-title {
+  font-family: var(--font-heading) !important;
+  font-size: 38px !important;
+  font-weight: 700 !important;
+  color: #FFFFFF !important;
+  line-height: 1.25 !important;
+  margin-bottom: 16px !important;
+  letter-spacing: -0.5px;
+}
+
+.luxury-facilities-section .facilities-desc {
+  font-family: var(--font-body) !important;
+  font-size: 15px !important;
+  line-height: 1.7 !important;
+  color: #D4D4D4 !important;
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+/* Facility Card Item */
+.facility-card-item {
+  margin-bottom: 30px;
+  height: calc(100% - 30px);
+}
+
+.facility-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 230px;
+  background: #FFFFFF;
+  border: 1px solid var(--neutral-border);
+  border-radius: 14px;
+  padding: 34px 28px 28px 28px;
+  transition: all 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
+  box-shadow: 0 4px 16px rgba(30, 30, 30, 0.04);
+  position: relative;
+  overflow: hidden;
+}
+
+.facility-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, var(--primary-gold), var(--accent-gold));
+  opacity: 0;
+  transition: opacity 0.35s ease;
+}
+
+.facility-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(212, 175, 55, 0.65);
+  box-shadow: 0 16px 36px rgba(138, 109, 59, 0.16);
+}
+
+.facility-card:hover::before {
+  opacity: 1;
+}
+
+/* Icon Badge */
+.facility-icon-badge {
+  width: 62px;
+  height: 62px;
+  border-radius: 12px;
+  background: rgba(212, 175, 55, 0.12);
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  color: var(--primary-gold);
+  margin-bottom: 22px;
+  transition: all 0.35s ease;
+  flex-shrink: 0;
+}
+
+.facility-card:hover .facility-icon-badge {
+  background: linear-gradient(135deg, var(--primary-gold) 0%, var(--accent-gold) 100%);
+  border-color: var(--accent-gold);
+  color: #FFFFFF;
+  transform: scale(1.08) rotate(2deg);
+  box-shadow: 0 8px 18px rgba(138, 109, 59, 0.28);
+}
+
+/* Facility Content */
+.facility-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.facility-card h3 {
+  font-family: var(--font-heading) !important;
+  font-size: 20px !important;
+  font-weight: 700 !important;
+  color: #FFFFFF !important;
+  margin-bottom: 10px !important;
+  line-height: 1.35 !important;
+  letter-spacing: -0.2px;
+  transition: color 0.3s ease;
+}
+
+.facility-card:hover h3 {
+  color: var(--primary-gold) !important;
+}
+
+.facility-card p {
+  font-family: var(--font-body) !important;
+  font-size: 14px !important;
+  line-height: 1.65 !important;
+  color: #D4D4D4 !important;
+  margin: 0 !important;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+@media (max-width: 991px) {
+  .luxury-facilities-section .facilities-title {
+    font-size: 32px !important;
+  }
+  .facility-card {
+    padding: 28px 22px 24px 22px;
+  }
+}
+
+@media (max-width: 576px) {
+  .luxury-facilities-section {
+    padding: 60px 0 45px 0;
+  }
+  .luxury-facilities-section .facilities-title {
+    font-size: 28px !important;
+  }
+}
+
+/* ==========================================================================
+   LUXURY WHAT OUR GUESTS SAY (TESTIMONIAL) SECTION & CARDS
+   ========================================================================== */
+.vashu-testimonial-section {
+  background: #FAF7F2 !important;
+  border-top: 1px solid rgba(212, 175, 55, 0.2) !important;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.2) !important;
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+.vashu-testimonial-section::before {
+  content: '' !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+  width: 100% !important;
+  max-width: 1200px !important;
+  height: 100% !important;
+  background: radial-gradient(circle at 50% 20%, rgba(212, 175, 55, 0.06) 0%, transparent 70%) !important;
+  pointer-events: none !important;
+}
+
+.vashu-testi-badge {
+  display: inline-flex !important;
+  align-items: center !important;
+  font-family: var(--font-body) !important;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  color: var(--primary-gold) !important;
+  letter-spacing: 2.5px !important;
+  text-transform: uppercase !important;
+  background: rgba(138, 109, 59, 0.1) !important;
+  padding: 6px 16px !important;
+  border-radius: 30px !important;
+  margin-bottom: 12px !important;
+  border: 1px solid rgba(138, 109, 59, 0.22) !important;
+}
+
+.vashu-testi-title {
+  font-family: var(--font-heading) !important;
+  font-size: 38px !important;
+  font-weight: 700 !important;
+  color: #1A1A1A !important;
+  line-height: 1.25 !important;
+  margin-bottom: 10px !important;
+  letter-spacing: -0.5px !important;
+}
+
+.vashu-testi-subtitle {
+  font-family: var(--font-body) !important;
+  font-size: 14.5px !important;
+  line-height: 1.65 !important;
+  color: #666666 !important;
+  max-width: 620px !important;
+  margin: 0 auto !important;
+}
+
+/* Slick Slide Container */
+.vashu-testi-slider .slick-slide {
+  padding: 10px 12px 25px 12px !important;
+  margin: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  outline: none !important;
+  display: flex !important;
+  height: auto !important;
+}
+
+.vashu-testi-slider .slick-slide > div {
+  width: 100% !important;
+  height: 100% !important;
+  display: flex !important;
+}
+
+.vashu-testi-slider .slick-track {
+  display: flex !important;
+  align-items: stretch !important;
+}
+
+/* Reset Any Legacy Slider & Testimonial Rules */
+.vashu-testimonial-section .testimonial-active .slick-track,
+.testimonial-active .slick-track {
+  height: auto !important;
+  display: flex !important;
+  align-items: stretch !important;
+}
+
+.vashu-testimonial-section .testimonial-active .slick-slide,
+.testimonial-active .slick-slide {
+  position: relative !important;
+  padding: 10px 12px 25px 12px !important;
+  margin: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  outline: none !important;
+  display: flex !important;
+  height: auto !important;
+}
+
+.vashu-testimonial-section .testimonial-active .slick-slide > div,
+.testimonial-active .slick-slide > div {
+  width: 100% !important;
+  height: 100% !important;
+  display: flex !important;
+}
+
+/* Luxury Testimonial Card */
+.vashu-luxury-review-card {
+  background: rgba(24, 24, 24, 0.95) !important;
+  border: 1px solid rgba(229, 185, 76, 0.3) !important;
+  border-radius: 14px !important;
+  padding: 24px 26px !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5) !important;
+  transition: all 0.35s cubic-bezier(0.165, 0.84, 0.44, 1) !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  align-items: flex-start !important;
+  gap: 16px !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 220px !important;
+  position: relative !important;
+  overflow: visible !important;
+}
+
+.vashu-luxury-review-card::before,
+.vashu-luxury-review-card::after,
+/* ==========================================================================
+   Vashu International Hotel - Testimonial Horizontal Carousel (2-Col Slides)
+   ========================================================================== */
+.vashu-reviews-carousel-outer {
+  max-width: 1150px;
+  margin: 0 auto;
+  position: relative;
+  padding: 0 58px 50px 58px;
+}
+
+.vashu-reviews-swiper {
+  width: 100%;
+  overflow: hidden;
+  padding: 8px 0;
+}
+
+.vashu-reviews-swiper .swiper-slide {
+  height: auto;
+  display: flex;
+}
+
+.vashu-luxury-review-card {
+  background: #161616 !important;
+  border: 1px solid rgba(229, 185, 76, 0.28) !important;
+  border-radius: 14px !important;
+  padding: 24px 26px !important;
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: flex-start !important;
+  gap: 20px !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45) !important;
+  width: 100% !important;
+  height: 100% !important;
+  position: relative !important;
+  overflow: visible !important;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease !important;
+}
+
+.vashu-luxury-review-card:hover {
+  transform: translateY(-4px) !important;
+  border-color: rgba(229, 185, 76, 0.6) !important;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.6), 0 0 16px rgba(229, 185, 76, 0.2) !important;
+}
+
+.vashu-luxury-review-card::before,
+.vashu-luxury-review-card::after,
+.single-testimonial::before,
+.single-testimonial::after {
+  display: none !important;
+  content: none !important;
+}
+
+/* Left: Avatar Column (72px x 72px) */
+.vashu-review-avatar-col {
+  flex-shrink: 0 !important;
+  width: 72px !important;
+}
+
+.vashu-review-avatar-img {
+  width: 72px !important;
+  height: 72px !important;
+  border-radius: 50% !important;
+  object-fit: cover !important;
+  border: 2px solid #E5B94C !important;
+  display: block !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5) !important;
+}
+
+/* Right: Review Info & Text Column */
+.vashu-review-info-col {
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+.vashu-review-meta-row {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: flex-start !important;
+  flex-wrap: wrap !important;
+  gap: 8px !important;
+  margin-bottom: 6px !important;
+}
+
+.vashu-review-author-wrap {
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+.vashu-guest-name {
+  color: #FFFFFF !important;
+  font-size: 18px !important;
+  font-weight: 700 !important;
+  font-family: var(--font-heading, 'Playfair Display', Georgia, serif) !important;
+  margin: 0 !important;
+  line-height: 1.25 !important;
+  letter-spacing: 0.3px !important;
+}
+
+.vashu-guest-tag {
+  color: #A3A3A3 !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.8px !important;
+  display: block !important;
+  margin-top: 3px !important;
+}
+
+.vashu-gold-stars {
+  color: #E5B94C !important;
+  font-size: 14px !important;
+  white-space: nowrap !important;
+  letter-spacing: 2px !important;
+}
+
+.vashu-gold-stars i {
+  color: #E5B94C !important;
+}
+
+.vashu-review-quote {
+  color: #DCDCDC !important;
+  font-size: 15px !important;
+  line-height: 1.65 !important;
+  font-style: italic !important;
+  margin: 8px 0 0 0 !important;
+  padding: 0 !important;
+  display: block !important;
+  overflow: visible !important;
+  text-overflow: clip !important;
+  -webkit-line-clamp: unset !important;
+}
+
+/* Sleek Gold Navigation Arrows */
+.vashu-review-arrow {
+  position: absolute !important;
+  top: calc(50% - 24px) !important;
+  width: 44px !important;
+  height: 44px !important;
+  border-radius: 50% !important;
+  background: rgba(22, 22, 22, 0.9) !important;
+  border: 1px solid #E5B94C !important;
+  color: #E5B94C !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  font-size: 16px !important;
+  cursor: pointer !important;
+  transition: all 0.3s ease !important;
+  z-index: 10 !important;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4) !important;
+  outline: none !important;
+}
+
+.vashu-review-arrow:hover {
+  background: #E5B94C !important;
+  color: #0D0D0D !important;
+  box-shadow: 0 0 16px rgba(229, 185, 76, 0.6) !important;
+  transform: scale(1.08) !important;
+}
+
+.vashu-review-prev {
+  left: 0 !important;
+}
+
+.vashu-review-next {
+  right: 0 !important;
+}
+
+/* 3 Gold Pagination Dots */
+.vashu-reviews-pagination {
+  position: absolute !important;
+  bottom: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  gap: 8px !important;
+  z-index: 10 !important;
+}
+
+.vashu-reviews-pagination .swiper-pagination-bullet {
+  width: 12px !important;
+  height: 12px !important;
+  background: rgba(229, 185, 76, 0.35) !important;
+  border: 1px solid #E5B94C !important;
+  border-radius: 50% !important;
+  opacity: 1 !important;
+  transition: all 0.3s ease !important;
+  cursor: pointer !important;
+  margin: 0 4px !important;
+}
+
+.vashu-reviews-pagination .swiper-pagination-bullet-active {
+  background: #E5B94C !important;
+  width: 32px !important;
+  border-radius: 12px !important;
+  box-shadow: 0 0 10px rgba(229, 185, 76, 0.7) !important;
+}
+
+/* ==========================================================================
+   Floating Quick-Action Buttons: WhatsApp (Bottom-Left) & Book Now (Bottom-Right)
+   ========================================================================== */
+.vashu-floating-whatsapp {
+  position: fixed !important;
+  bottom: 24px !important;
+  left: 24px !important;
+  z-index: 999 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  pointer-events: auto !important;
+}
+
+.vashu-whatsapp-bubble {
+  background: #1A1A1A !important;
+  color: #F5F5F5 !important;
+  border: 1px solid rgba(229, 185, 76, 0.35) !important;
+  border-radius: 12px !important;
+  padding: 10px 28px 10px 14px !important;
+  font-size: 13px !important;
+  line-height: 1.45 !important;
+  max-width: 250px !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.55) !important;
+  margin-bottom: 10px !important;
+  position: relative !important;
+  transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s ease !important;
+}
+
+.vashu-whatsapp-bubble.dismissed {
+  opacity: 0 !important;
+  visibility: hidden !important;
+  transform: translateY(10px) !important;
+  pointer-events: none !important;
+  display: none !important;
+}
+
+.vashu-whatsapp-bubble-close {
+  position: absolute !important;
+  top: 5px !important;
+  right: 8px !important;
+  color: #A3A3A3 !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  line-height: 1 !important;
+  background: transparent !important;
+  border: none !important;
+  cursor: pointer !important;
+  padding: 2px !important;
+  transition: color 0.2s ease !important;
+}
+
+.vashu-whatsapp-bubble-close:hover {
+  color: #E5B94C !important;
+}
+
+.vashu-whatsapp-bubble-link {
+  color: #F5F5F5 !important;
+  text-decoration: none !important;
+  display: block !important;
+}
+
+.vashu-whatsapp-bubble-link:hover {
+  color: #E5B94C !important;
+}
+
+.vashu-whatsapp-icon-btn {
+  width: 56px !important;
+  height: 56px !important;
+  border-radius: 50% !important;
+  background: #25D366 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-shadow: 0 6px 20px rgba(37, 211, 102, 0.45) !important;
+  color: #FFFFFF !important;
+  font-size: 30px !important;
+  cursor: pointer !important;
+  text-decoration: none !important;
+  position: relative !important;
+  transition: transform 0.25s ease, box-shadow 0.25s ease !important;
+}
+
+.vashu-whatsapp-icon-btn:hover {
+  transform: scale(1.08) !important;
+  box-shadow: 0 8px 25px rgba(37, 211, 102, 0.6) !important;
+  color: #FFFFFF !important;
+}
+
+.vashu-whatsapp-badge {
+  position: absolute !important;
+  top: -2px !important;
+  right: -2px !important;
+  width: 20px !important;
+  height: 20px !important;
+  background: #E53935 !important;
+  color: #FFFFFF !important;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  border-radius: 50% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border: 2px solid #1A1A1A !important;
+}
+
+/* Floating Book Now (Bottom-Right) */
+.vashu-floating-booking {
+  position: fixed !important;
+  bottom: 24px !important;
+  right: 24px !important;
+  z-index: 999 !important;
+  pointer-events: auto !important;
+}
+
+.vashu-floating-book-btn {
+  background: linear-gradient(135deg, #FFD700, #E5B94C) !important;
+  color: #0D0D0D !important;
+  font-weight: 700 !important;
+  padding: 12px 24px !important;
+  border-radius: 50px !important;
+  box-shadow: 0 6px 20px rgba(229, 185, 76, 0.4) !important;
+  font-size: 14px !important;
+  letter-spacing: 0.5px !important;
+  text-transform: uppercase !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-decoration: none !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+  transition: all 0.25s ease !important;
+  cursor: pointer !important;
+}
+
+.vashu-floating-book-btn:hover {
+  background: linear-gradient(135deg, #FFE033, #F2C359) !important;
+  transform: translateY(-2px) scale(1.02) !important;
+  box-shadow: 0 8px 25px rgba(229, 185, 76, 0.6) !important;
+  color: #000000 !important;
+}
+
+/* Scroll-to-top positioned cleanly above floating Book Now */
+#scrollUp {
+  bottom: 82px !important;
+  right: 24px !important;
+  z-index: 998 !important;
+}
+
+@media (max-width: 991px) {
+  .vashu-reviews-carousel-outer {
+    padding: 0 48px 44px 48px;
+  }
+}
+
+@media (max-width: 767px) {
+  .vashu-reviews-carousel-outer {
+    padding: 0 40px 42px 40px;
+  }
+  .vashu-luxury-review-card {
+    padding: 20px 22px !important;
+  }
+}
+
+@media (max-width: 575px) {
+  .vashu-reviews-carousel-outer {
+    padding: 0 34px 40px 34px;
+  }
+  .vashu-luxury-review-card {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 14px !important;
+    padding: 18px !important;
+  }
+  .vashu-review-avatar-col {
+    width: 60px !important;
+  }
+  .vashu-review-avatar-img {
+    width: 60px !important;
+    height: 60px !important;
+  }
+  .vashu-floating-whatsapp {
+    bottom: 16px !important;
+    left: 16px !important;
+  }
+  .vashu-whatsapp-icon-btn {
+    width: 48px !important;
+    height: 48px !important;
+    font-size: 26px !important;
+  }
+  .vashu-whatsapp-bubble {
+    max-width: 210px !important;
+    font-size: 12px !important;
+  }
+  .vashu-floating-booking {
+    bottom: 16px !important;
+    right: 16px !important;
+  }
+  .vashu-floating-book-btn {
+    padding: 10px 18px !important;
+    font-size: 12px !important;
+  }
+  #scrollUp {
+    bottom: 74px !important;
+    right: 16px !important;
+  }
+}
+
+/* ==========================================================================
+   EXPERIENCE VASHU INTERNATIONAL / SOCIAL SHOWCASE SECTION
+   ========================================================================== */
+.vashu-social-showcase-sec {
+  background: linear-gradient(180deg, #FAF7F2 0%, #F5EFE6 100%) !important;
+  border-top: 1px solid rgba(138, 109, 59, 0.15) !important;
+  border-bottom: 1px solid rgba(138, 109, 59, 0.15) !important;
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+.vashu-social-showcase-sec::before {
+  content: '' !important;
+  position: absolute !important;
+  top: -100px !important;
+  right: -100px !important;
+  width: 400px !important;
+  height: 400px !important;
+  background: radial-gradient(circle, rgba(212, 175, 55, 0.08) 0%, transparent 70%) !important;
+  pointer-events: none !important;
+}
+
+.vashu-social-pill {
+  display: inline-flex !important;
+  align-items: center !important;
+  font-family: var(--font-body) !important;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  color: var(--primary-gold) !important;
+  letter-spacing: 2.5px !important;
+  text-transform: uppercase !important;
+  background: rgba(138, 109, 59, 0.1) !important;
+  padding: 6px 14px !important;
+  border-radius: 30px !important;
+  margin-bottom: 14px !important;
+  border: 1px solid rgba(138, 109, 59, 0.2) !important;
+}
+
+.vashu-social-title {
+  font-family: var(--font-heading) !important;
+  font-size: 36px !important;
+  font-weight: 700 !important;
+  color: #1A1A1A !important;
+  line-height: 1.25 !important;
+  margin-bottom: 16px !important;
+  letter-spacing: -0.5px !important;
+}
+
+.vashu-social-desc {
+  font-family: var(--font-body) !important;
+  font-size: 14.5px !important;
+  line-height: 1.7 !important;
+  color: #555555 !important;
+  margin-bottom: 12px !important;
+}
+
+.vashu-social-subtext {
+  font-family: var(--font-body) !important;
+  font-size: 13.5px !important;
+  line-height: 1.6 !important;
+  color: #777777 !important;
+  margin-bottom: 20px !important;
+}
+
+/* Luxury Social Buttons */
+.vashu-social-icons {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 10px !important;
+  margin-bottom: 24px !important;
+}
+
+.vashu-social-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  padding: 9px 16px !important;
+  background: #FFFFFF !important;
+  border: 1.5px solid rgba(138, 109, 59, 0.25) !important;
+  border-radius: 8px !important;
+  color: #222222 !important;
+  font-family: var(--font-body) !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1) !important;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04) !important;
+}
+
+.vashu-social-btn i {
+  font-size: 15px !important;
+  color: var(--primary-gold) !important;
+  transition: all 0.3s ease !important;
+}
+
+.vashu-social-btn:hover {
+  background: #1A1A1A !important;
+  color: #FFFFFF !important;
+  border-color: #1A1A1A !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15) !important;
+}
+
+.vashu-social-btn:hover i {
+  color: var(--accent-gold) !important;
+}
+
+.vashu-btn-whatsapp:hover {
+  background: #25D366 !important;
+  border-color: #25D366 !important;
+  color: #FFFFFF !important;
+}
+
+.vashu-btn-whatsapp:hover i {
+  color: #FFFFFF !important;
+}
+
+/* Actions CTA Buttons */
+.vashu-social-actions {
+  display: flex !important;
+  align-items: center !important;
+  flex-wrap: wrap !important;
+  gap: 14px !important;
+}
+
+.btn-vashu-gold {
+  display: inline-flex !important;
+  align-items: center !important;
+  background: linear-gradient(135deg, #FFD700 0%, #D4AF37 100%) !important;
+  color: #0D0D0D !important;
+  font-family: var(--font-body) !important;
+  font-size: 13.5px !important;
+  font-weight: 700 !important;
+  padding: 12px 24px !important;
+  border-radius: 6px !important;
+  text-decoration: none !important;
+  box-shadow: 0 4px 15px rgba(212, 175, 55, 0.35) !important;
+  transition: all 0.3s ease !important;
+  border: none !important;
+}
+
+.btn-vashu-gold:hover {
+  background: linear-gradient(135deg, #FFFFFF 0%, #F5EFE6 100%) !important;
+  color: #0D0D0D !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18) !important;
+}
+
+.btn-vashu-outline {
+  display: inline-flex !important;
+  align-items: center !important;
+  background: rgba(22, 22, 22, 0.75) !important;
+  color: #FFFFFF !important;
+  font-family: var(--font-body) !important;
+  font-size: 13.5px !important;
+  font-weight: 600 !important;
+  padding: 11px 22px !important;
+  border-radius: 6px !important;
+  border: 1.5px solid #E5B94C !important;
+  text-decoration: none !important;
+  transition: all 0.3s ease !important;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35) !important;
+}
+
+.btn-vashu-outline i {
+  color: #E5B94C !important;
+}
+
+.btn-vashu-outline:hover {
+  background: #E5B94C !important;
+  color: #0D0D0D !important;
+  border-color: #E5B94C !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 20px rgba(229, 185, 76, 0.45) !important;
+}
+
+.btn-vashu-outline:hover i {
+  color: #0D0D0D !important;
+}
+
+/* 4-Card Bento Photo Grid */
+.vashu-bento-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, 1fr) !important;
+  grid-gap: 16px !important;
+  position: relative !important;
+}
+
+.vashu-bento-card {
+  position: relative !important;
+  border-radius: 12px !important;
+  overflow: hidden !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08) !important;
+  border: 2px solid #FFFFFF !important;
+  background: #000000 !important;
+  cursor: pointer !important;
+  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1) !important;
+}
+
+.vashu-bento-card:hover {
+  transform: translateY(-4px) scale(1.01) !important;
+  box-shadow: 0 14px 32px rgba(138, 109, 59, 0.22) !important;
+  border-color: var(--accent-gold) !important;
+}
+
+.bento-card-1 {
+  height: 220px !important;
+}
+
+.bento-card-2 {
+  height: 220px !important;
+  margin-top: 18px !important;
+}
+
+.bento-card-3 {
+  height: 220px !important;
+  margin-top: -18px !important;
+}
+
+.bento-card-4 {
+  height: 220px !important;
+}
+
+.vashu-bento-img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  display: block !important;
+  transition: transform 0.6s cubic-bezier(0.165, 0.84, 0.44, 1) !important;
+}
+
+.vashu-bento-card:hover .vashu-bento-img {
+  transform: scale(1.08) !important;
+  opacity: 0.9 !important;
+}
+
+.vashu-bento-overlay {
+  position: absolute !important;
+  bottom: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  padding: 14px 16px !important;
+  background: linear-gradient(180deg, transparent 0%, rgba(13, 13, 13, 0.85) 100%) !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 4px !important;
+  z-index: 2 !important;
+}
+
+.vashu-bento-tag {
+  font-family: var(--font-body) !important;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  color: #FFFFFF !important;
+  background: rgba(138, 109, 59, 0.85) !important;
+  padding: 3px 8px !important;
+  border-radius: 4px !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.5px !important;
+}
+
+.vashu-bento-handle {
+  font-family: var(--font-body) !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  color: var(--accent-gold) !important;
+}
+
+@media (max-width: 991px) {
+  .vashu-social-title {
+    font-size: 30px !important;
+  }
+  .bento-card-2, .bento-card-3 {
+    margin-top: 0 !important;
+  }
+}
+
+@media (max-width: 576px) {
+  .vashu-social-showcase-sec {
+    padding: 40px 0 !important;
+  }
+  .vashu-social-title {
+    font-size: 26px !important;
+  }
+  .vashu-bento-grid {
+    grid-template-columns: 1fr !important;
+  }
+  .bento-card-1, .bento-card-2, .bento-card-3, .bento-card-4 {
+    height: 190px !important;
+    margin-top: 0 !important;
+  }
+}
+
+/* ==========================================================================
+   GLOBAL DARK LUXURY PALETTE (#0D0D0D / #141414) & LOGO WATERMARK SYSTEM
+   Zero plain white backgrounds anywhere across the website
+   ========================================================================== */
+
+/* 1. Fixed Centered Gold Logo Watermark Across All Pages */
+.vashu-global-watermark {
+  position: fixed !important;
+  top: 50% !important;
+  left: 50% !important;
+  transform: translate(-50%, -50%) !important;
+  width: 580px !important;
+  height: 580px !important;
+  max-width: 80vw !important;
+  max-height: 80vw !important;
+  background: url('../images/logo/vashu-logo.png') center center no-repeat !important;
+  background-size: contain !important;
+  opacity: 0.085 !important;
+  filter: drop-shadow(0 0 25px rgba(229, 185, 76, 0.25)) !important;
+  pointer-events: none !important;
+  z-index: 0 !important;
+}
+
+/* 2. Global Dark Backgrounds & High-Contrast Typography */
+html, body {
+  background-color: #0D0D0D !important;
+  color: #D4D4D4 !important;
+}
+
+body {
+  position: relative !important;
+  min-height: 100vh !important;
+  background: #0D0D0D !important;
+}
+
+main {
+  position: relative !important;
+  z-index: 1 !important;
+  background: transparent !important;
+}
+
+/* Universal Section Overrides to Semi-Transparent Dark Charcoal Tones */
+section, 
+.about-area, 
+.services-area, 
+.room-area, 
+.pricing-area, 
+.testimonial-area, 
+.gallery-area, 
+.contact-area, 
+.menu-area,
+.vashu-testimonial-section,
+.vashu-social-showcase-sec,
+.luxury-facilities-section,
+.faq-area {
+  background-color: transparent !important;
+  position: relative !important;
+  z-index: 1 !important;
+}
+
+/* Alternating Semi-Transparent Dark Rows so the Golden Watermark Shines Through */
+.about-area,
+.vashu-testimonial-section,
+.pricing-area {
+  background: rgba(18, 18, 18, 0.65) !important;
+  border-top: 1px solid rgba(212, 175, 55, 0.12) !important;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.12) !important;
+}
+
+.luxury-facilities-section,
+.vashu-social-showcase-sec {
+  background: rgba(14, 14, 14, 0.70) !important;
+  border-top: 1px solid rgba(212, 175, 55, 0.15) !important;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.15) !important;
+}
+
+/* High Contrast Headings Across All Pages */
+h1, h2, h3, h4,
+.section-title h2,
+.about-title h2,
+.vashu-testi-title,
+.vashu-social-title,
+.facilities-title,
+.services-content h4,
+.services-content h4 a,
+.facility-card h3,
+.single-room h4,
+.single-room h3,
+.breadcrumb-title h2 {
+  color: #FFFFFF !important;
+}
+
+h5, h6,
+.section-title h5,
+.about-title h5,
+.facilities-subtitle,
+.vashu-testi-badge,
+.vashu-social-pill,
+.single-widget h3 {
+  color: #E5B94C !important;
+}
+
+/* Body & Description Paragraphs */
+p, 
+span:not(.brand-title):not(.brand-subtitle):not(.facilities-subtitle):not(.vashu-testi-badge):not(.vashu-social-pill),
+li,
+label,
+.section-title p,
+.about-content p,
+.services-content p,
+.facility-card p,
+.facilities-desc,
+.vashu-testi-subtitle,
+.vashu-social-desc,
+.vashu-social-subtext,
+.contact-info p,
+.contact-info p a {
+  color: #D4D4D4 !important;
+}
+
+/* 3. Luxury Dark Cards & Frames (Rooms, Facilities, Testimonials) */
+.single-room,
+.room-box,
+.facility-card,
+.vashu-luxury-review-card,
+.vashu-compact-card,
+.single-services,
+.single-testimonial,
+.single-pricing,
+.contact-info-box,
+.single-cta,
+.card {
+  background: rgba(24, 24, 24, 0.85) !important;
+  backdrop-filter: blur(4px) !important;
+  -webkit-backdrop-filter: blur(4px) !important;
+  border: 1px solid rgba(212, 175, 55, 0.22) !important;
+  border-radius: 14px !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45) !important;
+  color: #D4D4D4 !important;
+  transition: all 0.35s ease !important;
+}
+
+.single-room:hover,
+.facility-card:hover,
+.vashu-luxury-review-card:hover,
+.vashu-compact-card:hover,
+.single-services:hover {
+  border-color: #E5B94C !important;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.65), 0 0 20px rgba(229, 185, 76, 0.16) !important;
+  transform: translateY(-4px) !important;
+}
+
+/* Card Titles & Text */
+.single-room .room-content h4 a,
+.single-room h4,
+.single-room h3,
+.facility-card h3,
+.vashu-guest-name,
+.single-services .services-content h4 a {
+  color: #FFFFFF !important;
+}
+
+.single-room .room-content p,
+.facility-card p,
+.vashu-review-quote,
+.single-services .services-content p {
+  color: #D4D4D4 !important;
+}
+
+/* Gallery Filter Buttons */
+.button-group button,
+.filterData {
+  background: rgba(30, 30, 30, 0.8) !important;
+  border: 1px solid rgba(212, 175, 55, 0.3) !important;
+  color: #D4D4D4 !important;
+  padding: 8px 18px !important;
+  border-radius: 20px !important;
+  font-weight: 600 !important;
+  margin: 4px 6px !important;
+  transition: all 0.3s ease !important;
+}
+
+.button-group button:hover,
+.button-group button.active,
+.filterData:hover,
+.filterData.active {
+  background: #E5B94C !important;
+  color: #0D0D0D !important;
+  border-color: #E5B94C !important;
+  font-weight: 700 !important;
+  box-shadow: 0 4px 14px rgba(229, 185, 76, 0.35) !important;
+}
+
+.button-group button::before {
+  display: none !important;
+}
+
+/* About Page Specific Boxes */
+#aboutMoreContent h5 {
+  background: rgba(26, 26, 26, 0.85) !important;
+  border: 1px solid rgba(212, 175, 55, 0.3) !important;
+  border-radius: 12px !important;
+  color: #F5F5F5 !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4) !important;
+}
+
+#aboutMoreContent blockquote {
+  background: rgba(22, 22, 22, 0.8) !important;
+  border-left: 4px solid #E5B94C !important;
+  border-radius: 8px !important;
+  padding: 20px 24px !important;
+}
+
+#aboutMoreContent blockquote h6 {
+  color: #E5B94C !important;
+  line-height: 1.7 !important;
+}
+
+/* Contact Info CTA on Contact Page */
+.contact-info .single-cta {
+  padding: 24px 20px !important;
+}
+
+.contact-info .single-cta h5 {
+  color: #E5B94C !important;
+  font-size: 18px !important;
+  margin-bottom: 8px !important;
+}
+
+.contact-info .single-cta .f-cta-icon i {
+  color: #E5B94C !important;
+}
+
+/* 4. Luxury Dark Modal Styling (Booking Modal) */
+.modal-content {
+  background: #141414 !important;
+  border: 1px solid rgba(212, 175, 55, 0.35) !important;
+  border-radius: 16px !important;
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.8), 0 0 30px rgba(212, 175, 55, 0.15) !important;
+  color: #F5F5F5 !important;
+}
+
+.modal-header {
+  background: #1A1A1A !important;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.2) !important;
+}
+
+.modal-header .modal-title {
+  color: #F5F5F5 !important;
+}
+
+.modal-body {
+  background: #141414 !important;
+}
+
+.modal-body label {
+  color: #E0E0E0 !important;
+}
+
+/* Form Inputs on Dark Surfaces */
+.form-control,
+.modal-body .form-control,
+.contact-form .form-control,
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="number"],
+select,
+textarea {
+  background: #1C1C1C !important;
+  border: 1px solid rgba(212, 175, 55, 0.28) !important;
+  color: #FFFFFF !important;
+  border-radius: 6px !important;
+  transition: all 0.3s ease !important;
+}
+
+.form-control:focus,
+input:focus,
+select:focus,
+textarea:focus {
+  background: #222222 !important;
+  border-color: #E5B94C !important;
+  box-shadow: 0 0 10px rgba(229, 185, 76, 0.3) !important;
+  color: #FFFFFF !important;
+}
+
+/* 5. Luxury Dark Footer & Bottom Bar */
+footer.footer-top-area {
+  background: #0A0A0A !important;
+  border-top: 1px solid rgba(212, 175, 55, 0.25) !important;
+}
+
+.footer-top-area .single-widget h3 {
+  color: #E5B94C !important;
+}
+
+.footer-top-area p,
+.footer-top-area ul li,
+.footer-top-area ul li a {
+  color: #BDBDBD !important;
+}
+
+.footer-top-area ul li a:hover {
+  color: #E5B94C !important;
+}
+
+.copyright-area {
+  background: #050505 !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.05) !important;
+  color: #A0A0A0 !important;
+}
+
+/* Breadcrumb Subpage Banners in Dark Luxury */
+.breadcrumb-area {
+  background-color: #0E0E0E !important;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.2) !important;
+}
+
+.breadcrumb-area h2 {
+  color: #FFFFFF !important;
+}
+
+.breadcrumb-area .breadcrumb li,
+.breadcrumb-area .breadcrumb li a {
+  color: #D4D4D4 !important;
+}
+
+.breadcrumb-area .breadcrumb li.active {
+  color: #E5B94C !important;
+}
+
+
+
+
+
+/* ==========================================================================
+   FOUR NEW LUXURY HOMEPAGE SECTIONS: PACKAGES, DINING, ATTRACTIONS, FAQ
+   ========================================================================== */
+
+/* Universal Section Headers */
+.vashu-packages-sec,
+.vashu-dining-sec,
+.vashu-attractions-sec,
+.vashu-faq-sec {
+  background: transparent !important;
+  position: relative !important;
+  z-index: 2 !important;
+}
+
+.vashu-section-head {
+  max-width: 800px;
+  margin: 0 auto 48px auto;
+}
+
+.vashu-gold-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 18px;
+  background: rgba(229, 185, 76, 0.12);
+  border: 1px solid rgba(229, 185, 76, 0.35);
+  border-radius: 50px;
+  color: #E5B94C !important;
+  font-family: var(--font-body, 'Poppins', sans-serif);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.vashu-section-title {
+  font-family: var(--font-heading, 'Playfair Display', Georgia, serif) !important;
+  font-size: 36px !important;
+  font-weight: 700 !important;
+  color: #FFFFFF !important;
+  line-height: 1.25 !important;
+  margin-bottom: 14px !important;
+}
+
+.vashu-section-sub {
+  font-family: var(--font-body, 'Poppins', sans-serif) !important;
+  font-size: 15px !important;
+  line-height: 1.7 !important;
+  color: #D4D4D4 !important;
+  margin: 0 auto !important;
+}
+
+/* 1. SPECIAL PACKAGES & EXCLUSIVE OFFERS */
+.vashu-package-card {
+  background: rgba(22, 22, 22, 0.9) !important;
+  border: 1px solid rgba(229, 185, 76, 0.3) !important;
+  border-radius: 16px !important;
+  overflow: hidden !important;
+  display: flex !important;
+  flex-direction: column !important;
+  height: 100% !important;
+  position: relative !important;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.5) !important;
+  transition: all 0.35s ease !important;
+}
+
+.vashu-package-card:hover {
+  transform: translateY(-6px) !important;
+  border-color: #E5B94C !important;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.7), 0 0 25px rgba(229, 185, 76, 0.2) !important;
+}
+
+.vashu-package-featured {
+  border-color: rgba(229, 185, 76, 0.55) !important;
+}
+
+.vashu-package-badge {
+  position: absolute !important;
+  top: 14px !important;
+  right: 14px !important;
+  background: #E5B94C !important;
+  color: #0D0D0D !important;
+  font-size: 11px !important;
+  font-weight: 800 !important;
+  letter-spacing: 1px !important;
+  padding: 6px 14px !important;
+  border-radius: 30px !important;
+  z-index: 5 !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4) !important;
+}
+
+.vashu-badge-red {
+  background: #E53935 !important;
+  color: #FFFFFF !important;
+}
+
+.vashu-badge-blue {
+  background: #1E88E5 !important;
+  color: #FFFFFF !important;
+}
+
+.vashu-package-img-wrap {
+  position: relative !important;
+  width: 100% !important;
+  height: 220px !important;
+  overflow: hidden !important;
+}
+
+.vashu-package-img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  transition: transform 0.6s ease !important;
+}
+
+.vashu-package-card:hover .vashu-package-img {
+  transform: scale(1.06) !important;
+}
+
+.vashu-package-overlay {
+  position: absolute !important;
+  inset: 0 !important;
+  background: linear-gradient(to top, rgba(22, 22, 22, 0.95) 0%, rgba(22, 22, 22, 0.1) 70%, transparent 100%) !important;
+  display: flex !important;
+  align-items: flex-end !important;
+  padding: 16px 20px !important;
+}
+
+.vashu-package-duration {
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  color: #F5F5F5 !important;
+  background: rgba(0, 0, 0, 0.65) !important;
+  backdrop-filter: blur(4px) !important;
+  padding: 4px 12px !important;
+  border-radius: 20px !important;
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+}
+
+.vashu-package-content {
+  padding: 24px 22px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  flex-grow: 1 !important;
+}
+
+.vashu-package-header {
+  margin-bottom: 12px !important;
+}
+
+.vashu-package-category {
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  color: #E5B94C !important;
+  letter-spacing: 1.5px !important;
+  text-transform: uppercase !important;
+  display: block !important;
+  margin-bottom: 4px !important;
+}
+
+.vashu-package-title {
+  font-family: var(--font-heading, 'Playfair Display', Georgia, serif) !important;
+  font-size: 21px !important;
+  font-weight: 700 !important;
+  color: #FFFFFF !important;
+  line-height: 1.3 !important;
+  margin: 0 !important;
+}
+
+.vashu-package-desc {
+  font-size: 13.5px !important;
+  line-height: 1.6 !important;
+  color: #D4D4D4 !important;
+  margin-bottom: 18px !important;
+}
+
+.vashu-package-perks {
+  list-style: none !important;
+  padding: 0 !important;
+  margin: 0 0 22px 0 !important;
+  flex-grow: 1 !important;
+}
+
+.vashu-package-perks li {
+  font-size: 13px !important;
+  line-height: 1.5 !important;
+  color: #E2E2E2 !important;
+  margin-bottom: 8px !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+}
+
+.vashu-package-perks li i {
+  color: #E5B94C !important;
+  font-size: 13px !important;
+  flex-shrink: 0 !important;
+}
+
+.vashu-package-footer {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  padding-top: 18px !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+  margin-top: auto !important;
+}
+
+.vashu-package-price {
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+.vashu-from {
+  font-size: 11px !important;
+  color: #9E9E9E !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.5px !important;
+}
+
+.vashu-price-tag {
+  font-size: 22px !important;
+  font-weight: 800 !important;
+  color: #E5B94C !important;
+  line-height: 1.1 !important;
+}
+
+.vashu-price-tag small {
+  font-size: 11px !important;
+  color: #BDBDBD !important;
+  font-weight: 500 !important;
+}
+
+.btn-vashu-claim-offer {
+  display: inline-flex !important;
+  align-items: center !important;
+  background: #E5B94C !important;
+  color: #0D0D0D !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.5px !important;
+  padding: 10px 18px !important;
+  border-radius: 8px !important;
+  text-decoration: none !important;
+  transition: all 0.3s ease !important;
+}
+
+.btn-vashu-claim-offer:hover {
+  background: #FFFFFF !important;
+  color: #0D0D0D !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 18px rgba(229, 185, 76, 0.4) !important;
+}
+
+/* 2. FINE DINING SHOWCASE SECTION */
+.vashu-dining-collage-wrap {
+  position: relative !important;
+  padding: 15px 25px 25px 15px !important;
+}
+
+.vashu-dining-main-img-box {
+  position: relative !important;
+  border-radius: 16px !important;
+  overflow: hidden !important;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6) !important;
+  border: 1px solid rgba(229, 185, 76, 0.3) !important;
+  width: 90% !important;
+  height: 380px !important;
+}
+
+.vashu-dining-img-main {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+}
+
+.vashu-dining-badge-time {
+  position: absolute !important;
+  bottom: 16px !important;
+  left: 16px !important;
+  background: rgba(13, 13, 13, 0.85) !important;
+  backdrop-filter: blur(6px) !important;
+  border: 1px solid rgba(229, 185, 76, 0.35) !important;
+  color: #F5F5F5 !important;
+  font-size: 12.5px !important;
+  padding: 8px 16px !important;
+  border-radius: 30px !important;
+}
+
+.vashu-dining-badge-time i {
+  color: #E5B94C !important;
+}
+
+.vashu-dining-sub-img-box {
+  position: absolute !important;
+  bottom: 0 !important;
+  right: 10px !important;
+  width: 52% !important;
+  height: 220px !important;
+  border-radius: 14px !important;
+  overflow: hidden !important;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.75) !important;
+  border: 2px solid #E5B94C !important;
+  z-index: 3 !important;
+}
+
+.vashu-dining-img-sub {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+}
+
+.vashu-dining-tag-pill {
+  position: absolute !important;
+  top: 12px !important;
+  right: 12px !important;
+  background: #E5B94C !important;
+  color: #0D0D0D !important;
+  font-size: 11px !important;
+  font-weight: 800 !important;
+  padding: 4px 12px !important;
+  border-radius: 20px !important;
+}
+
+.vashu-dining-frame-accent {
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 180px !important;
+  height: 180px !important;
+  border-top: 2px solid #E5B94C !important;
+  border-left: 2px solid #E5B94C !important;
+  border-radius: 16px 0 0 0 !important;
+  pointer-events: none !important;
+  opacity: 0.5 !important;
+}
+
+.vashu-sub-caption {
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  color: #E5B94C !important;
+  letter-spacing: 2px !important;
+  text-transform: uppercase !important;
+  display: block !important;
+  margin-bottom: 6px !important;
+}
+
+.vashu-dining-title {
+  font-family: var(--font-heading, 'Playfair Display', Georgia, serif) !important;
+  font-size: 34px !important;
+  font-weight: 700 !important;
+  color: #FFFFFF !important;
+  line-height: 1.25 !important;
+  margin-bottom: 16px !important;
+}
+
+.vashu-dining-lead {
+  font-size: 15px !important;
+  line-height: 1.7 !important;
+  color: #E8E8E8 !important;
+  margin-bottom: 12px !important;
+}
+
+.vashu-dining-sub {
+  font-size: 13.5px !important;
+  line-height: 1.65 !important;
+  color: #BDBDBD !important;
+  margin-bottom: 22px !important;
+}
+
+.vashu-dining-features {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 16px !important;
+  margin-bottom: 24px !important;
+}
+
+.vashu-dining-feature-item {
+  display: flex !important;
+  align-items: flex-start !important;
+  gap: 14px !important;
+}
+
+.vashu-feature-icon {
+  width: 44px !important;
+  height: 44px !important;
+  background: rgba(229, 185, 76, 0.12) !important;
+  border: 1px solid rgba(229, 185, 76, 0.3) !important;
+  border-radius: 10px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex-shrink: 0 !important;
+}
+
+.vashu-feature-icon i {
+  color: #E5B94C !important;
+  font-size: 18px !important;
+}
+
+.vashu-feature-text h6 {
+  font-family: var(--font-heading, 'Playfair Display', Georgia, serif) !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  color: #FFFFFF !important;
+  margin: 0 0 4px 0 !important;
+}
+
+.vashu-feature-text p {
+  font-size: 13px !important;
+  line-height: 1.5 !important;
+  color: #BDBDBD !important;
+  margin: 0 !important;
+}
+
+.vashu-dining-actions {
+  display: flex !important;
+  align-items: center !important;
+  flex-wrap: wrap !important;
+  gap: 12px !important;
+}
+
+/* 3. EXPLORE NEARBY BIHAR ATTRACTIONS (4-COLUMN CARD GRID) */
+.vashu-landmark-card {
+  background: rgba(22, 22, 22, 0.9) !important;
+  border: 1px solid rgba(229, 185, 76, 0.25) !important;
+  border-radius: 14px !important;
+  overflow: hidden !important;
+  height: 100% !important;
+  display: flex !important;
+  flex-direction: column !important;
+  transition: all 0.35s ease !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45) !important;
+}
+
+.vashu-landmark-card:hover {
+  transform: translateY(-5px) !important;
+  border-color: #E5B94C !important;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.65), 0 0 20px rgba(229, 185, 76, 0.15) !important;
+}
+
+.vashu-landmark-img-box {
+  position: relative !important;
+  width: 100% !important;
+  height: 190px !important;
+  overflow: hidden !important;
+}
+
+.vashu-landmark-img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  transition: transform 0.5s ease !important;
+}
+
+.vashu-landmark-card:hover .vashu-landmark-img {
+  transform: scale(1.08) !important;
+}
+
+.vashu-landmark-badge {
+  position: absolute !important;
+  bottom: 12px !important;
+  left: 12px !important;
+  background: rgba(13, 13, 13, 0.88) !important;
+  backdrop-filter: blur(4px) !important;
+  border: 1px solid rgba(229, 185, 76, 0.4) !important;
+  color: #E5B94C !important;
+  font-size: 11.5px !important;
+  font-weight: 700 !important;
+  padding: 4px 12px !important;
+  border-radius: 20px !important;
+}
+
+.vashu-landmark-body {
+  padding: 20px 18px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  flex-grow: 1 !important;
+}
+
+.vashu-landmark-cat {
+  font-size: 10.5px !important;
+  font-weight: 700 !important;
+  color: #E5B94C !important;
+  letter-spacing: 1.2px !important;
+  text-transform: uppercase !important;
+  margin-bottom: 6px !important;
+  display: block !important;
+}
+
+.vashu-landmark-title {
+  font-family: var(--font-heading, 'Playfair Display', Georgia, serif) !important;
+  font-size: 17px !important;
+  font-weight: 700 !important;
+  color: #FFFFFF !important;
+  line-height: 1.3 !important;
+  margin: 0 0 10px 0 !important;
+}
+
+.vashu-landmark-desc {
+  font-size: 13px !important;
+  line-height: 1.6 !important;
+  color: #BDBDBD !important;
+  margin-bottom: 16px !important;
+  flex-grow: 1 !important;
+}
+
+.vashu-landmark-footer {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  padding-top: 14px !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+.vashu-landmark-dist {
+  font-size: 11.5px !important;
+  color: #9E9E9E !important;
+}
+
+.vashu-landmark-link {
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  color: #E5B94C !important;
+  text-decoration: none !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 5px !important;
+  transition: gap 0.2s ease !important;
+}
+
+.vashu-landmark-link:hover {
+  color: #FFFFFF !important;
+  gap: 8px !important;
+}
+
+.vashu-travel-cta-strip {
+  background: rgba(22, 22, 22, 0.95) !important;
+  border: 1px solid rgba(229, 185, 76, 0.35) !important;
+  border-radius: 14px !important;
+  padding: 24px 28px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  flex-wrap: wrap !important;
+  gap: 20px !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4) !important;
+}
+
+.vashu-travel-text h5 {
+  font-family: var(--font-heading, 'Playfair Display', Georgia, serif) !important;
+  font-size: 18px !important;
+  font-weight: 700 !important;
+  color: #FFFFFF !important;
+  margin: 0 0 6px 0 !important;
+}
+
+.vashu-travel-text p {
+  font-size: 13.5px !important;
+  color: #BDBDBD !important;
+  margin: 0 !important;
+}
+
+/* 4. INTERACTIVE FAQ ACCORDION */
+.vashu-faq-accordion {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 12px !important;
+}
+
+.vashu-faq-card {
+  background: rgba(22, 22, 22, 0.92) !important;
+  border: 1px solid rgba(229, 185, 76, 0.25) !important;
+  border-radius: 12px !important;
+  overflow: hidden !important;
+  transition: all 0.3s ease !important;
+}
+
+.vashu-faq-card.active {
+  border-color: #E5B94C !important;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5), 0 0 15px rgba(229, 185, 76, 0.12) !important;
+}
+
+.vashu-faq-header {
+  width: 100% !important;
+  background: transparent !important;
+  border: none !important;
+  padding: 18px 22px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 16px !important;
+  text-align: left !important;
+  cursor: pointer !important;
+  color: #FFFFFF !important;
+  transition: background 0.2s ease !important;
+}
+
+.vashu-faq-header:hover {
+  background: rgba(229, 185, 76, 0.05) !important;
+}
+
+.vashu-faq-icon-prefix {
+  width: 32px !important;
+  height: 32px !important;
+  background: rgba(229, 185, 76, 0.12) !important;
+  border-radius: 8px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  color: #E5B94C !important;
+  font-size: 13px !important;
+  flex-shrink: 0 !important;
+}
+
+.vashu-faq-question {
+  font-family: var(--font-heading, 'Playfair Display', Georgia, serif) !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  color: #FFFFFF !important;
+  flex-grow: 1 !important;
+  line-height: 1.4 !important;
+}
+
+.vashu-faq-toggle {
+  width: 28px !important;
+  height: 28px !important;
+  border: 1px solid rgba(229, 185, 76, 0.4) !important;
+  border-radius: 50% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  color: #E5B94C !important;
+  font-size: 12px !important;
+  flex-shrink: 0 !important;
+  transition: all 0.3s ease !important;
+}
+
+.vashu-faq-card.active .vashu-faq-toggle {
+  background: #E5B94C !important;
+  color: #0D0D0D !important;
+}
+
+.vashu-faq-content {
+  display: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.06) !important;
+}
+
+.vashu-faq-body {
+  padding: 18px 22px 22px 68px !important;
+}
+
+.vashu-faq-body p {
+  font-family: var(--font-body, 'Poppins', sans-serif) !important;
+  font-size: 14px !important;
+  line-height: 1.7 !important;
+  color: #D4D4D4 !important;
+  margin: 0 !important;
+}
+
+.vashu-faq-body strong {
+  color: #FFFFFF !important;
+}
+
+.vashu-faq-help-card {
+  background: rgba(24, 24, 24, 0.8) !important;
+  border: 1px dashed rgba(229, 185, 76, 0.35) !important;
+  border-radius: 12px !important;
+  padding: 24px !important;
+}
+
+.vashu-faq-help-card p {
+  font-size: 14.5px !important;
+  color: #BDBDBD !important;
+}
+
+.vashu-faq-help-actions {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex-wrap: wrap !important;
+  gap: 12px !important;
+}
+
+@media (max-width: 767px) {
+  .vashu-section-title {
+    font-size: 26px !important;
+  }
+  .vashu-dining-main-img-box {
+    width: 100% !important;
+    height: 280px !important;
+  }
+  .vashu-dining-sub-img-box {
+    display: none !important;
+  }
+  .vashu-faq-body {
+    padding: 14px 18px 18px 18px !important;
+  }
+}
+
+/* ==========================================================================
+   Luxury Centered Signature Layout (Zero Overlap with Floating Buttons)
+   ========================================================================== */
+.vashu-footer-signature-bar {
+  padding: 28px 20px 85px 20px !important;
+  text-align: center !important;
+  background: #0A0A0A !important;
+  border-top: 1px solid rgba(229, 185, 76, 0.25) !important;
+  width: 100% !important;
+  position: relative !important;
+}
+
+.vashu-signature-copyright {
+  margin: 0 0 14px 0 !important;
+  padding: 0 !important;
+  font-family: var(--font-body, 'Poppins', sans-serif) !important;
+  font-size: 13.5px !important;
+  line-height: 1.6 !important;
+  color: #A8A8A8 !important;
+  text-align: center !important;
+}
+
+.vashu-signature-copyright strong {
+  color: #FFFFFF !important;
+  font-weight: 600 !important;
+}
+
+.vashu-signature-badge-wrap {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 100% !important;
+}
+
+.vashu-dev-signature-pill {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  padding: 8px 22px !important;
+  border-radius: 50px !important;
+  background: linear-gradient(145deg, #161616, #1F1C14) !important;
+  border: 1px solid rgba(229, 185, 76, 0.45) !important;
+  box-shadow: 0 4px 20px rgba(229, 185, 76, 0.12) !important;
+  transition: all 0.3s ease !important;
+  text-decoration: none !important;
+  cursor: pointer !important;
+}
+
+.vashu-pill-crown-icon {
+  color: #E5B94C !important;
+  font-size: 14px !important;
+  filter: drop-shadow(0 0 6px rgba(229, 185, 76, 0.5)) !important;
+  transition: transform 0.3s ease !important;
+}
+
+.vashu-pill-credit-label {
+  color: #EAEAEA !important;
+  font-family: var(--font-body, 'Poppins', sans-serif) !important;
+  font-size: 13.5px !important;
+  font-weight: 400 !important;
+}
+
+.vashu-pill-dev-name {
+  color: #FFD700 !important;
+  font-family: var(--font-heading, 'Playfair Display', Georgia, serif) !important;
+  font-size: 14.5px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.6px !important;
+}
+
+.vashu-dev-signature-pill:hover {
+  transform: translateY(-2px) !important;
+  border-color: #FFD700 !important;
+  box-shadow: 0 6px 25px rgba(229, 185, 76, 0.28) !important;
+  background: linear-gradient(145deg, #1F1C14, #292418) !important;
+}
+
+.vashu-dev-signature-pill:hover .vashu-pill-crown-icon {
+  transform: scale(1.15) rotate(-8deg) !important;
+  filter: drop-shadow(0 0 10px rgba(255, 215, 0, 0.8)) !important;
+}
+
+.vashu-dev-signature-pill:hover .vashu-pill-dev-name {
+  color: #FFE566 !important;
+  text-shadow: 0 0 10px rgba(255, 215, 0, 0.4) !important;
+}
+
+/* Footer Book a Room Button Contrast Enforcer */
+.footer-middle-area .btn-book-now,
+.vashu-footer-book-btn {
+  background: linear-gradient(135deg, #FFD700 0%, #E5B94C 100%) !important;
+  color: #0D0D0D !important;
+  font-weight: 700 !important;
+  font-size: 12.5px !important;
+  padding: 8px 18px !important;
+  border-radius: 6px !important;
+  border: 1px solid #FFF2B2 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.5px !important;
+  display: inline-block !important;
+  text-decoration: none !important;
+  box-shadow: 0 3px 12px rgba(229, 185, 76, 0.35) !important;
+  transition: all 0.25s ease !important;
+}
+
+.footer-middle-area .btn-book-now:hover,
+.vashu-footer-book-btn:hover {
+  color: #000000 !important;
+  background: linear-gradient(135deg, #FFE033 0%, #F5C55A 100%) !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 5px 18px rgba(229, 185, 76, 0.55) !important;
+}
+
+@media (max-width: 768px) {
+  .vashu-footer-signature-bar {
+    padding: 24px 16px 85px 16px !important;
+  }
+  .vashu-dev-signature-pill {
+    padding: 7px 16px !important;
+    gap: 6px !important;
+  }
+  .vashu-pill-credit-label {
+    font-size: 12px !important;
+  }
+  .vashu-pill-dev-name {
+    font-size: 13.5px !important;
+  }
+}

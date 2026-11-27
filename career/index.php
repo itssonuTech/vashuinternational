@@ -4,9 +4,9 @@
 <head>
     <meta charset="utf-8">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
-    <meta name="description" content="The  Golden Leaf Resort resort- Best resort in jamshedpur.">
-    <meta name="keywords" content="The  Golden Leaf Resort Resort is a popular located in Jamshedpur Jharkhand,  Book now for a premium stay and exceptional service ">
-    <title>The  Golden Leaf Resort  Resort|| Career</title>
+    <meta name="description" content="VashuInternationalhotel resort- Best resort in jamshedpur.">
+    <meta name="keywords" content="VashuInternationalhotel Resort is a popular located in Jamshedpur Jharkhand,  Book now for a premium stay and exceptional service ">
+    <title>VashuInternationalhotel  Resort|| Career</title>
     <meta name="description" content="">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
@@ -119,7 +119,7 @@
                                             </thead>
                                             <tbody>
                                                 <tr>
-                                                    <td style="text-align: center;"> Golden Leaf Resort</td>
+                                                    <td style="text-align: center;"> VashuInternationalhotel</td>
                                                     <td style="text-align: center;">HR Executive (Male)</td>
                                                     <td style="text-align: center;">MBA (HR)</td>
                                                     <td style="text-align: center;">2 to 3 Years with Good Communication Skill and Computer Knowledge.</td>
@@ -128,7 +128,7 @@
                                                     </td>
                                                 </tr>
                                                 <tr>
-                                                    <td style="text-align: center;"> Golden Leaf Resort (Pre-Opening)</td>
+                                                    <td style="text-align: center;"> VashuInternationalhotel (Pre-Opening)</td>
                                                     <td style="text-align: center;">Front Office Manager</td>
                                                     <td style="text-align: center;">Degree/Diploma in Hotel Management</td>
                                                     <td style="text-align: center;">8 to 10 years of work experience in a hotel or resort</td>
@@ -137,7 +137,7 @@
                                                     </td>
                                                 </tr>
                                                 <tr>
-                                                    <td style="text-align: center;"> Golden Leaf Resort (Pre-Opening)</td>
+                                                    <td style="text-align: center;"> VashuInternationalhotel (Pre-Opening)</td>
                                                     <td style="text-align: center;">Sales Manager</td>
                                                     <td style="text-align: center;">Degree/Diploma in hotel management</td>
                                                     <td style="text-align: center;">6 to 7 years of experience from a reputed hotel or resort.</td>
@@ -146,7 +146,7 @@
                                                     </td>
                                                 </tr>
                                                 <tr>
-                                                    <td style="text-align: center;"> Golden Leaf Resort (Pre-Opening)</td>
+                                                    <td style="text-align: center;"> VashuInternationalhotel (Pre-Opening)</td>
                                                     <td style="text-align: center;">Manager Recreation</td>
                                                     <td style="text-align: center;">Diploma in event management</td>
                                                     <td style="text-align: center;">Min. 5 years of work experience as a manager recreation</td>
@@ -155,7 +155,7 @@
                                                     </td>
                                                 </tr>
                                                 <tr>
-                                                    <td style="text-align: center;"> Golden Leaf Resort (Pre-Opening)</td>
+                                                    <td style="text-align: center;"> VashuInternationalhotel (Pre-Opening)</td>
                                                     <td style="text-align: center;">Executive Chef</td>
                                                     <td style="text-align: center;">Degree/Diploma in hotel management</td>
                                                     <td style="text-align: center;">8 to 10 years of experience from reputed hotels and minimum 4 yrs. as executive chef from star category hotel</td>

@@ -4,9 +4,9 @@
 <head>
     <meta charset="utf-8">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
-    <meta name="description" content="The golden leaf resort- Best resort in jamshedpur">
-    <meta name="keywords" content=" The Golden Leaf Resort is a popular   located in Jamshedpur Jharkhand,  Book now for a premium stay and exceptional service ">
-    <title>The Golden Leaf Resort || Sitemap</title>
+    <meta name="description" content="The VashuInternationalhotel- Best resort in jamshedpur">
+    <meta name="keywords" content=" VashuInternationalhotel is a popular   located in Jamshedpur Jharkhand,  Book now for a premium stay and exceptional service ">
+    <title>VashuInternationalhotel || Sitemap</title>
     <meta name="description" content="">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
@@ -40,7 +40,7 @@
                         <!-- <div class="no-gutter clearfix"> -->
                         <div class="clearfix widget-wrapper predef_content" data-widget-id="">
                             <div class="col-sm-12 text-content">
-                                <h1><span class="headH1">Sitemap -The Golden Leaf Resort</span></h1>
+                                <h1><span class="headH1">Sitemap -VashuInternationalhotel</span></h1>
                             </div>
                         </div>
                         <div class="no-gutter clearfix">

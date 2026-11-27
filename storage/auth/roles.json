@@ -1,0 +1,32 @@
+{
+    "version": 1,
+    "items": [
+        {
+            "id": "role_super_admin",
+            "slug": "super_admin",
+            "name": "Super admin",
+            "description": "Full access. Manages users, roles, and every module.",
+            "isSystem": true,
+            "modules": [
+                "*"
+            ],
+            "createdAt": "2026-11-17T18:48:09+05:30",
+            "updatedAt": "2026-11-17T18:48:09+05:30"
+        },
+        {
+            "id": "role_editor",
+            "slug": "editor",
+            "name": "Editor",
+            "description": "Blogs, rooms, media, and dashboard.",
+            "isSystem": true,
+            "modules": [
+                "dashboard",
+                "blogs",
+                "rooms",
+                "media"
+            ],
+            "createdAt": "2026-11-17T18:48:09+05:30",
+            "updatedAt": "2026-11-17T18:48:09+05:30"
+        }
+    ]
+}

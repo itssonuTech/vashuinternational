@@ -1,0 +1,24 @@
+{
+    "version": 1,
+    "heroMode": "vimeo",
+    "contentSources": {
+        "blogs": "local",
+        "rooms": "local"
+    },
+    "booking": {
+        "url": "https://vashu-international-hotel.retrod.in/",
+        "priceDisclaimer": "Indicative display price only. Final rate is shown on the booking engine."
+    },
+    "contact": {
+        "email": "Vashuinternational97@gmail.com",
+        "phone": "9973886801",
+        "whatsapp": "9973886801",
+        "address1": "Nawada, Bihar, India 805110",
+        "address2": "",
+        "city": "Nawada",
+        "state": "Bihar",
+        "country": "India",
+        "pincode": "805110",
+        "footerDescription": "Welcome to VashuInternationalhotel in Nawada, Bihar. Experience luxury hospitality, premium accommodations, and unforgettable events."
+    }
+}

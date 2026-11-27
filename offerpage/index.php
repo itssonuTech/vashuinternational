@@ -4,9 +4,9 @@
 <head>
     <meta charset="utf-8">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
-    <meta name="description" content="The golden leaf resort- Best resort in jamshedpur">
-    <meta name="keywords" content="The Golden Leaf Resort is a popular located in Jamshedpur Jharkhand,  Book now for a premium stay and exceptional service ">
-    <title>The Golden Leaf Resort|| Best Offer</title>
+    <meta name="description" content="The VashuInternationalhotel- Best resort in jamshedpur">
+    <meta name="keywords" content="VashuInternationalhotel is a popular located in Jamshedpur Jharkhand,  Book now for a premium stay and exceptional service ">
+    <title>VashuInternationalhotel|| Best Offer</title>
     <meta name="description" content="">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
@@ -56,7 +56,7 @@
                                    
                                 </div>
                               
-                                <span class="credit-img">Contact: info@goldenleafresorts.com</span>
+                                <span class="credit-img">Contact: Vashuinternational97@gmail.com</span>
                             </div>
                         </div>
 
@@ -69,7 +69,7 @@
                                    
                                 </div>
                               
-                                <span class="credit-img">Contact: info@goldenleafresorts.com</span>
+                                <span class="credit-img">Contact: Vashuinternational97@gmail.com</span>
                             </div>
                         </div>
 
@@ -82,7 +82,7 @@
                                    
                                 </div>
                               
-                                <span class="credit-img">Contact: info@goldenleafresorts.com</span>
+                                <span class="credit-img">Contact: Vashuinternational97@gmail.com</span>
                             </div>
                         </div>
 

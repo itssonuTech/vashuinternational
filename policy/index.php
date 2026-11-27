@@ -4,9 +4,9 @@
 <head>
     <meta charset="utf-8">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
-    <meta name="description" content="The golden leaf resort- Best resort in jamshedpur">
-    <meta name="keywords" content="The Golden Leaf Resort is a popular located in Jamshedpur Jharkhand,  Book now for a premium stay and exceptional service ">
-    <title>The Golden Leaf Resort || Policy</title>
+    <meta name="description" content="The VashuInternationalhotel- Best resort in jamshedpur">
+    <meta name="keywords" content="VashuInternationalhotel is a popular located in Jamshedpur Jharkhand,  Book now for a premium stay and exceptional service ">
+    <title>VashuInternationalhotel || Policy</title>
     <meta name="description" content="">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
@@ -22,7 +22,7 @@
                     <div class="col-md-12">
                         <div class="page">
                             <div id="terms-and-conditions">
-                                <h1>Golden Leaf Resort</h1>
+                                <h1>VashuInternationalhotel</h1>
                                 <p>Terms & Conditions</p>
 
                                 <ul>
@@ -46,7 +46,7 @@
                                 </ul>
                                 <h2>Contact Us</h2>
                                 <p>In order to resolve a complaint regarding the Services or to receive further information regarding use of the Services, please contact us at:</p>
-                                <h4> Golden Leaf Resorts</h4>
+                                <h4> VashuInternationalhotel</h4>
                                 <ul class="information">
                                     <li class="address">
                                         <i class="fas fa-map-marker-alt"></i>

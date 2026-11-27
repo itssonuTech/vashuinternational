@@ -4,9 +4,9 @@
 <head>
     <meta charset="utf-8">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
-    <meta name="description" content="The golden leaf resort- Best resort in jamshedpur">
-    <meta name="keywords" content=" The Golden Leaf Resort is a popular located in Jamshedpur Jharkhand,  Book now for a premium stay and exceptional service ">
-    <title>The Golden Leaf Resort ||Service</title>
+    <meta name="description" content="The VashuInternationalhotel- Best resort in jamshedpur">
+    <meta name="keywords" content=" VashuInternationalhotel is a popular located in Jamshedpur Jharkhand,  Book now for a premium stay and exceptional service ">
+    <title>VashuInternationalhotel ||Service</title>
     <meta name="description" content="">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
@@ -95,16 +95,16 @@
 
                                 <div class="content-box">
                                     <h2> We give the best Services </h2>
-                                    <p>Golden Leaf Resort, Jamshedpur offers an array of elegant and sophisticated venues for weddings, conferences, meetings and upscale social events. Our 26,000 sq ft of banqueting space ranges, Front lawn the beautifully landscaped gardens for outdoor events. Enjoy any occassion at our green front lawn facing Dalma Hills. It can accomodate uo to 2000 to 2500 guest.</p>
+                                    <p>VashuInternationalhotel, Jamshedpur offers an array of elegant and sophisticated venues for weddings, conferences, meetings and upscale social events. Our 26,000 sq ft of banqueting space ranges, Front lawn the beautifully landscaped gardens for outdoor events. Enjoy any occassion at our green front lawn facing Dalma Hills. It can accomodate uo to 2000 to 2500 guest.</p>
 
 
                                     <div class="two-column">
                                         <div class="row">
                                             <div class="image-column col-xl-6 col-lg-12 col-md-12">
-                                                <figure class="image"><img src="img/wedding/wedding-img-6.jpeg" alt=" hotel golden leaf resort image"></figure>
+                                                <figure class="image"><img src="img/wedding/wedding-img-6.jpeg" alt=" hotel VashuInternationalhotel image"></figure>
                                             </div>
                                             <div class="text-column col-xl-6 col-lg-12 col-md-12">
-                                                <figure class="image"><img src="img/wedding/wedding-img-.webp" alt=" hotel golden leaf resort image"></figure>
+                                                <figure class="image"><img src="img/wedding/wedding-img-.webp" alt=" hotel VashuInternationalhotel image"></figure>
                                             </div>
 
                                         </div>
@@ -117,7 +117,7 @@
                                     <div class="two-column">
                                         <div class="row">
                                             <div class="image-column col-xl-12 col-lg-12 col-md-12">
-                                                <figure class="image"><img src="img/wedding/wedding-img-7.jpg" alt=" hotel golden leaf resort image"></figure>
+                                                <figure class="image"><img src="img/wedding/wedding-img-7.jpg" alt=" hotel VashuInternationalhotel image"></figure>
                                             </div>
 
 

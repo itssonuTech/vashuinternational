@@ -1,0 +1,20 @@
+{
+    "version": 1,
+    "items": [
+        {
+            "id": "usr_owner",
+            "email": "Vashuinternational97@gmail.com",
+            "name": "Vashu Admin",
+            "role": "super_admin",
+            "passwordHash": "$2y$12$El2qdAqgi.klJpXpU4ggj.tOHXklRHsejR6NIUj4ka32697PkTYu.",
+            "isActive": true,
+            "failedLogins": 0,
+            "lockedUntil": null,
+            "passwordResetTokenHash": null,
+            "passwordResetExpires": null,
+            "mustChangePassword": false,
+            "createdAt": "2026-10-15T00:00:00+05:30",
+            "updatedAt": "2026-11-27T19:17:31+05:30"
+        }
+    ]
+}

@@ -1,0 +1,30 @@
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Logs and runtime data
+*.log
+logs/
+storage/logs/
+storage/sessions/
+storage/backups/
+storage/cache/
+*.lock
+scratch/
+cookie.txt
+
+# Temporary and cache files
+.DS_Store
+Thumbs.db
+*.bak
+*.tmp
+*.swp
+
+# IDE and editors
+.vscode/
+.idea/
+
+# Keep database export and env template tracked
+!.env.example
+!database/vashu_international_hotel_db.sql

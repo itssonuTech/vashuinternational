@@ -1,0 +1,34 @@
+[
+    {
+        "id": "sl_1",
+        "place_name": "Great Buddha Statue, Bodh Gaya",
+        "location_tag": "Bodh Gaya, Bihar",
+        "description": "Experience Spiritual Bihar at the iconic 80-foot Great Buddha statue, a serene monument of meditation and peace.",
+        "image_url": "assets/images/slider/bodhgaya.jpg",
+        "sort_order": 10
+    },
+    {
+        "id": "sl_2",
+        "place_name": "Ancient Nalanda University",
+        "location_tag": "Nalanda, Bihar",
+        "description": "One of the world's greatest ancient centers of learning and monastic excellence in historic Bihar.",
+        "image_url": "assets/images/slider/nalanda.jpg",
+        "sort_order": 20
+    },
+    {
+        "id": "sl_3",
+        "place_name": "Vishwa Shanti Stupa, Rajgir",
+        "location_tag": "Rajgir, Bihar",
+        "description": "A monument of universal peace atop the Ratnagiri Hills, reached by the picturesque Rajgir ropeway.",
+        "image_url": "assets/images/slider/rajgir.jpg",
+        "sort_order": 30
+    },
+    {
+        "id": "sl_4",
+        "place_name": "Kakolat Waterfall, Nawada",
+        "location_tag": "Nawada, Bihar",
+        "description": "Picturesque natural cascade surrounded by lush green hills—Nawada's most celebrated scenic retreat.",
+        "image_url": "assets/images/slider/kakolat.jpg",
+        "sort_order": 40
+    }
+]

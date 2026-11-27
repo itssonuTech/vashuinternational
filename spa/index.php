@@ -4,9 +4,9 @@
 <head>
     <meta charset="utf-8">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
-    <meta name="description" content="The golden leaf resort- Best resort in jamshedpur">
-    <meta name="keywords" content="The Golden Leaf Resort is a popular located in Jamshedpur Jharkhand,  Book now for a premium stay and exceptional service ">
-    <title>The Golden Leaf Resort|| Spa</title>
+    <meta name="description" content="The VashuInternationalhotel- Best resort in jamshedpur">
+    <meta name="keywords" content="VashuInternationalhotel is a popular located in Jamshedpur Jharkhand,  Book now for a premium stay and exceptional service ">
+    <title>VashuInternationalhotel|| Spa</title>
     <meta name="description" content="">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
@@ -17,43 +17,51 @@
     <?php include('../screen/nav.php') ?>
     <main>
     <?php
-    // API URL
-                $HotelId = HOTELID;
-                $apiUrl = API_HOST."api/gallery_api.php/?HotelId=" . $HotelId;
+    $spaCarouselImages = [
+        [
+            'img' => SITE . 'img/spa/spa_room.jpg',
+            'alt' => 'Vashu International Hotel spa room',
+        ],
+        [
+            'img' => SITE . 'img/spa/spa_roomview.jpg',
+            'alt' => 'Vashu International Hotel spa room',
+        ],
+        [
+            'img' => SITE . 'img/spa/spa_rooms.jpg',
+            'alt' => 'Vashu International Hotel spa room',
+        ],
+    ];
 
-                // Call API
-                $response = file_get_contents($apiUrl);
-                $responseData = json_decode($response, true);
-
-                $galleryArray = [];
-
-                // Map category IDs from API → category slugs used in UI
-                $categoryMap = [
-                    "108" => "hotel",
-                    "107" => "room",
-                    "106" => "resturant",
-                    "105" => "pool",
-                    "104" => "spa",
-                    "103" => "theater",
-                ];
-
-                // Build gallery array
-                if ($responseData && isset($responseData['status']) && $responseData['status'] === 'success') {
-                    foreach ($responseData['data'] as $item) {
-                        if ($item['category'] === "104") { // Only include theater category
-                            $target = $categoryMap["104"];
-                            $galleryArray[] = [
-                                'img'    => IMG_HOST . $item['img'],
-                                'alt'    => $item['text'] ?: 'Theater Image',
-                                'target' => $target
-                            ];
-                        }
-                    }
-                }
-                ?>
+    $spaGalleryImages = [
+        [
+            'img' => SITE . 'img/spa/beauty-spa-image.jpg',
+            'alt' => 'hotel VashuInternationalhotel spa-room image',
+        ],
+        [
+            'img' => SITE . 'img/spa/beauty-spa-img.jpg',
+            'alt' => 'hotel VashuInternationalhotel spa-room image',
+        ],
+        [
+            'img' => SITE . 'img/spa/beauty-spa-room_img.jpg',
+            'alt' => 'hotel VashuInternationalhotel spa-room image',
+        ],
+        [
+            'img' => SITE . 'img/spa/hotel-spaarea.jpg',
+            'alt' => 'hotel VashuInternationalhotel spa-room image',
+        ],
+        [
+            'img' => SITE . 'img/spa/spa_area-img.jpg',
+            'alt' => 'hotel VashuInternationalhotel spa room image',
+        ],
+        [
+            'img' => SITE . 'img/spa/beauty_spa_room.jpg',
+            'alt' => 'hotel VashuInternationalhotel spa room image',
+        ],
+    ];
+    ?>
 
         <!-- breadcrumb-area -->
-        <section class="breadcrumb-area d-flex align-items-center" style="background-image:url(img/spa-banner.jpg)">
+        <section class="breadcrumb-area d-flex align-items-center" style="background-image:url('<?= SITE ?>img/spa-banner.jpg')">
             <div class="banner-bottom-pattern"></div>
             <div class="container">
                 <div class="row align-items-center">
@@ -89,10 +97,9 @@
 
                                 <?php
                                 $first = true;
-                                foreach ($galleryArray as $item) {
+                                foreach ($spaCarouselImages as $item) {
                                     $img    = $item['img'];
                                     $alt    = $item['alt'];
-                                    $target = $item['target'];
 
                                     //  Add the 'active' class to the first image only
                                     $activeClass = $first ? 'active' : '';
@@ -101,7 +108,7 @@
                                     $first = false;
 
                                     echo '<div class="carousel-item ' . $activeClass . '">
-                                        <img src="' . $img . '" class="d-block w-100" alt="' . htmlspecialchars($alt) . '">
+                                        <img src="' . htmlspecialchars($img) . '" class="d-block w-100" alt="' . htmlspecialchars($alt) . '">
                                     </div>
                                           ';
                                 }
@@ -146,19 +153,15 @@
 
                 <?php
 
-                // Debug (optional)
-                // echo "<pre>"; print_r($galleryArray); echo "</pre>";
-
                 // Loop images
-                foreach ($galleryArray as $item) {
+                foreach ($spaGalleryImages as $item) {
                     $img    = $item['img'];
                     $alt    = $item['alt'];
-                    $target = $item['target'];
 
                     echo '<div class="col-sm-4 portfolio-item">
-                        <a href="' . $img . '" data-fancybox="spatImg" class="portfolio-link">
+                        <a href="' . htmlspecialchars($img) . '" data-fancybox="spatImg" class="portfolio-link">
 
-                            <img src="' . $img . '" class="img-fluid " alt="' . htmlspecialchars($alt) . '">
+                            <img src="' . htmlspecialchars($img) . '" class="img-fluid " alt="' . htmlspecialchars($alt) . '">
                         </a>
                     </div>
                           ';

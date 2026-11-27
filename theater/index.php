@@ -4,9 +4,9 @@
 <head>
     <meta charset="utf-8">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
-    <meta name="description" content="The golden leaf resort- Best resort in jamshedpur">
-    <meta name="keywords" content="The Golden Leaf Resort is a popular located in Jamshedpur Jharkhand,  Book now for a premium stay and exceptional service ">
-    <title>The Golden Leaf Resort || Theater</title>
+    <meta name="description" content="The VashuInternationalhotel- Best resort in jamshedpur">
+    <meta name="keywords" content="VashuInternationalhotel is a popular located in Jamshedpur Jharkhand,  Book now for a premium stay and exceptional service ">
+    <title>VashuInternationalhotel || Theater</title>
     <meta name="description" content="">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
@@ -18,7 +18,7 @@
     <main>
 
         <!-- breadcrumb-area -->
-        <section class="breadcrumb-area d-flex align-items-center" style="background-image:url(../img/theater/theater_banner.jpg)">
+        <section class="breadcrumb-area d-flex align-items-center" style="background-image:url('<?= SITE ?>img/theater/theater_banner.jpg')">
             <div class="banner-bottom-pattern"></div>
             <div class="container">
                 <div class="row align-items-center">
@@ -53,13 +53,13 @@
                                 <h5>Our Resort Theatre</h5>
                                 <h2>Unveiling Entertainment Excellence</h2>
                             </div>
-                            <p>Welcome to a world of captivating performances and cinematic delights at Golden Leaf's state of-the-art theatre facility</p>
+                            <p>Welcome to a world of captivating performances and cinematic delights at VashuInternationalhotel's state of-the-art theatre facility</p>
                             <p> We are proud to present a venue where entertainment meets luxury, providing an immersive experience for our valued guests.</p>
 
                         </div>
                         <div class="col-lg-6 col-md-6">
                             <div class="pricing-box2 ">
-                                <img src="<?= SITE ?>/img/theater/hotel-golden-leaf-resort-theater.jpg" alt=" hotel golden leaf theater image">
+                                <img src="<?= SITE ?>img/theater/hotel-vashu-international-theater.jpg" alt=" hotel VashuInternationalhotel theater image">
                             </div>
 
                         </div>
@@ -79,54 +79,38 @@
                 <div class="row no-gutter gallery slideanim">
 
                 <?php
-                // API URL
-                $HotelId = HOTELID;
-                $apiUrl = API_HOST ."api/gallery.php/?HotelId=" . $HotelId;
-
-                // Call API
-                $response = file_get_contents($apiUrl);
-                $responseData = json_decode($response, true);
-
-                $galleryArray = [];
-
-                // Map category IDs from API → category slugs used in UI
-                $categoryMap = [
-                    "108" => "hotel",
-                    "107" => "room",
-                    "106" => "resturant",
-                    "105" => "pool",
-                    "104" => "spa",
-                    "103" => "theater",
+                $theaterImages = [
+                    [
+                        'img' => SITE . 'img/theater/theater-area.jpg',
+                        'alt' => 'hotel VashuInternationalhotel theater image'
+                    ],
+                    [
+                        'img' => SITE . 'img/theater/theater-hall.jpg',
+                        'alt' => 'hotel VashuInternationalhotel theater image'
+                    ],
+                    [
+                        'img' => SITE . 'img/theater/theater-area-hall.jpg',
+                        'alt' => 'hotel VashuInternationalhotel theater image'
+                    ],
+                    [
+                        'img' => SITE . 'img/theater/theater-area-view.jpg',
+                        'alt' => 'hotel VashuInternationalhotel theater image'
+                    ],
+                    [
+                        'img' => SITE . 'img/theater/theater-room.jpg',
+                        'alt' => 'hotel VashuInternationalhotel theater image'
+                    ],
                 ];
 
-                // Build gallery array
-                if ($responseData && isset($responseData['status']) && $responseData['status'] === 'success') {
-                    foreach ($responseData['data'] as $item) {
-                        if ($item['category'] === "103") { // Only include theater category
-                            $target = $categoryMap["103"];
-                            $galleryArray[] = [
-                                'img'    => IMG_HOST . $item['img'],
-                                'alt'    => $item['text'] ?: 'Theater Image',
-                                'target' => $target
-                            ];
-                        }
-                    }
-                }
+                foreach ($theaterImages as $item) {
+                    $img = $item['img'];
+                    $alt = $item['alt'];
 
-                // Debug (optional)
-                // echo "<pre>"; print_r($galleryArray); echo "</pre>";
-
-                // Loop images
-                foreach ($galleryArray as $item) {
-                    $img    = $item['img'];
-                    $alt    = $item['alt'];
-                    $target = $item['target'];
-
-                    echo '<div class="col-md-4 col-sm-6 col-xs-12 mb-3 pr-0 galleryItem ' . $target . '">
+                    echo '<div class="col-md-4 col-sm-6 col-xs-12 mb-3 pr-0 galleryItem theater">
                             <div class="card">
                                 <div class="card-image">
-                                    <a href="' . $img . '" data-fancybox="gallery" data-caption="' . htmlspecialchars($alt) . '">
-                                        <img src="' . $img . '" alt="' . htmlspecialchars($alt) . '">
+                                    <a href="' . htmlspecialchars($img) . '" data-fancybox="gallery" data-caption="' . htmlspecialchars($alt) . '">
+                                        <img src="' . htmlspecialchars($img) . '" alt="' . htmlspecialchars($alt) . '" style="width: 100%; height: 260px; object-fit: cover;">
                                     </a>
                                 </div>
                             </div>

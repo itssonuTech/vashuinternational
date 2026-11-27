@@ -4,13 +4,16 @@
 <head>
     <meta charset="utf-8">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
-    <meta name="description" content="The golden leaf resort- Best resort in jamshedpur">
-    <meta name="keywords" content="The Golden Leaf Resort is a popular  located in Jamshedpur Jharkhand,  Book now for a premium stay and exceptional service">
-    <title>The Golden Leaf Resort || Restaurant</title>
+    <meta name="description" content="The VashuInternationalhotel- Best resort in jamshedpur">
+    <meta name="keywords" content="VashuInternationalhotel is a popular  located in Jamshedpur Jharkhand,  Book now for a premium stay and exceptional service">
+    <title>VashuInternationalhotel || Restaurant</title>
     <meta name="description" content="">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <?php include('../screen/link.php') ?>
+    <?php 
+    include('../screen/link.php');
+    $restaurantCms = \Gl\Site\ContentFacade::restaurant();
+    ?>
 </head>
 
 <body>
@@ -18,7 +21,7 @@
 
     <main>
 
-        <section class="breadcrumb-area d-flex align-items-center" style="background-image:url(https://goldenleafresorts.com/img/resturant/resturant-banner-img.jpg);">
+        <section class="breadcrumb-area d-flex align-items-center" style="background-image:url(<?= htmlspecialchars(\Gl\Site\ContentFacade::imageUrl($restaurantCms['bannerImg'] ?? '', SITE)) ?>);">
             <div class="banner-bottom-pattern"></div>
             <div class="container">
                 <div class="row align-items-center">
@@ -30,7 +33,7 @@
 
                                     <nav aria-label="breadcrumb">
                                         <ol class="breadcrumb">
-                                            <li class="breadcrumb-item"><a href="index.php">Home</a></li>
+                                            <li class="breadcrumb-item"><a href="<?= SITE ?>">Home</a></li>
                                             <li class="breadcrumb-item active" aria-current="page">Restaurant</li>
                                         </ol>
                                     </nav>
@@ -52,7 +55,7 @@
                 <div class="row pb-3">
                     <div class="col-sm-5">
                         <div class="hov-img">
-                            <img src="https://goldenleafresorts.com/img/resturant/resturant.png" alt="golden leaf resturant image">
+                            <img src="<?= htmlspecialchars(\Gl\Site\ContentFacade::imageUrl($restaurantCms['aboutImg'] ?? '', SITE)) ?>" alt="VashuInternationalhotel resturant image">
                         </div>
 
                     </div>
@@ -60,12 +63,8 @@
                     <div class="col-sm-7">
                         <div class="row">
                             <div class="restaurant-history slideanim text-center">
-                                <h3 class="section-heading"> The Woods !</h3>
-                                <p class="about-history first">Delight yourself at Golden Leaf Resort 4 star restaurants facilities in Jamshedpur.Golden Leaf Resort offers an eclectic selection of food and beverage outlets. from casual, all day eateries to exquisite multicuisine fine dining restaurants, you will enjoy impeccable service, multicuisine and a welcoming ambience.<br /> <br>
-                                    where every dish tells a story and every bite is an adventure.
-                                    Indulge in a symphony of flavors in an ambiance that seamlessly blends elegance with warmth.
-                                    Step into a world of sophistication and comfort. Our restaurant is designed to create a relaxed yet refined atmosphere
-                                </p>
+                                <h3 class="section-heading"><?= htmlspecialchars($restaurantCms['mainHeading'] ?? 'The Woods !') ?></h3>
+                                <p class="about-history first"><?= nl2br(htmlspecialchars($restaurantCms['storyText'] ?? '')) ?></p>
                                 <a class="button secBg" href="<?= SITE . 'contact' ?>" >Contact us</a>
                                 <div id="demo" class="collapse">
                                     <p class="about-history"> Thanks to Boulanger and his imitators, these soups moved from the category of remedy into the category of health food and ultimately into the category of ordinary food. Their existence was predicated on health, not gustatory, requirements.</p>
@@ -81,38 +80,32 @@
 
                     <div class="col-md-4 col-sm-6 col-xs-12 mb-3">
                         <div class="hov-img">
-                            <img src="https://goldenleafresorts.com/img/resturant/dining_area-img.jpg" alt="golden leaf resturant image" class="hov-img-bottom img-fluid">
+                            <img src="<?= htmlspecialchars(\Gl\Site\ContentFacade::imageUrl($restaurantCms['feature1Img'] ?? '', SITE)) ?>" alt="VashuInternationalhotel resturant image" class="hov-img-bottom img-fluid">
                             <div class="hov-img-top hov-img-slideup">
-                                <div class="hov-img-text">
-                                    <h5>Dining</h5>
-                                    <p>Step into our dining realm, where experience filled with flavor, laughter, and maybe just a pinch of silliness</p>
-                                </div>
                             </div>
                         </div>
+                        <h5><?= htmlspecialchars($restaurantCms['feature1Title'] ?? 'Dining') ?></h5>
+                        <p><?= htmlspecialchars($restaurantCms['feature1Desc'] ?? 'Step into our dining realm, where experience filled with flavor, laughter, and maybe just a pinch of silliness') ?></p>
                     </div>
 
                     <div class="col-md-4 col-sm-6 col-xs-12 mb-3">
                         <div class="hov-img">
-                            <img src="https://goldenleafresorts.com/img/resturant/bar_outside_view.jpg" alt="golden leaf bar image" class="hov-img-bottom img-fluid">
+                            <img src="<?= htmlspecialchars(\Gl\Site\ContentFacade::imageUrl($restaurantCms['feature2Img'] ?? '', SITE)) ?>" alt="VashuInternationalhotel bar image" class="hov-img-bottom img-fluid">
                             <div class="hov-img-top hov-img-slideup">
-                                <div class="hov-img-text">
-                                    <h5>Bar & Lounge</h5>
-                                    <p> We take our drinks seriously, but not ourselves, Cheers to unforgettable nights at the "Golden Sips</p>
-                                </div>
                             </div>
                         </div>
+                        <h5><?= htmlspecialchars($restaurantCms['feature2Title'] ?? 'Bar & Lounge') ?></h5>
+                        <p><?= htmlspecialchars($restaurantCms['feature2Desc'] ?? 'We take our drinks seriously, but not ourselves, Cheers to unforgettable nights at the "Golden Sips') ?></p>
                     </div>
 
                     <div class="col-md-4 col-sm-6 col-xs-12 mb-3">
                         <div class="hov-img">
-                            <img src="https://goldenleafresorts.com/img/resturant/hotel_spcial_drink.jpg" alt="golden leaf resturant spcial drink image" class="hov-img-bottom img-fluid">
+                            <img src="<?= htmlspecialchars(\Gl\Site\ContentFacade::imageUrl($restaurantCms['feature3Img'] ?? '', SITE)) ?>" alt="VashuInternationalhotel resturant spcial drink image" class="hov-img-bottom img-fluid">
                             <div class="hov-img-top hov-img-slideup">
-                                <div class="hov-img-text">
-                                    <h5> Cocktails & Light Fare</h5>
-                                    <p>Welcome to the land where the cocktails are as fabulous as the sunsets and the light fare is lighter than your vacation worrie</p>
-                                </div>
                             </div>
                         </div>
+                        <h5><?= htmlspecialchars($restaurantCms['feature3Title'] ?? 'Cocktails & Light Fare') ?></h5>
+                        <p><?= htmlspecialchars($restaurantCms['feature3Desc'] ?: 'Welcome to the land where the cocktails are as fabulous as the sunsets and the light fare is lighter than your vacation worrie') ?></p>
                     </div>
 
                 </div>
@@ -177,7 +170,7 @@
                                 <div class="col-sm-5">
                                     <div class="right-cover">
                                         <h3>Breakfast</h3>
-                                        <img src="https://goldenleafresorts.com/img/resturant/breakfast.jpg" class="menu-img img-fluid" alt=" hotel golden resort food image">
+                                        <img src="https://vashuinternationalresorts.com/img/resturant/breakfast.jpg" class="menu-img img-fluid" alt=" hotel golden resort food image">
                                     </div>
                                 </div>
                             </div>
@@ -212,7 +205,7 @@
                                 <div class="col-sm-5">
                                     <div class="right-cover">
                                         <h3>Small Bites</h3>
-                                        <img src="https://goldenleafresorts.com/img/resturant/lunch.jpg" class="menu-img img-fluid" alt=" hotel golden leaf resort brekfast-img">
+                                        <img src="https://vashuinternationalresorts.com/img/resturant/lunch.jpg" class="menu-img img-fluid" alt=" hotel VashuInternationalhotel brekfast-img">
                                     </div>
                                 </div>
                             </div>
@@ -247,7 +240,7 @@
                                 <div class="col-sm-5">
                                     <div class="right-cover">
                                         <h3>PIzza</h3>
-                                        <img src="https://goldenleafresorts.com/img/resturant/dinner.jpg" class="menu-img img-fluid" alt="hotel golden resort food image">
+                                        <img src="https://vashuinternationalresorts.com/img/resturant/dinner.jpg" class="menu-img img-fluid" alt="hotel golden resort food image">
                                     </div>
                                 </div>
                             </div>
@@ -282,7 +275,7 @@
                                 <div class="col-sm-5">
                                     <div class="right-cover">
                                         <h3>Dessert</h3>
-                                        <img src="https://goldenleafresorts.com/img/resturant/dessert.jpg" class="menu-img img-fluid" alt=" hotel golden resort food image">
+                                        <img src="https://vashuinternationalresorts.com/img/resturant/dessert.jpg" class="menu-img img-fluid" alt=" hotel golden resort food image">
                                     </div>
                                 </div>
                             </div>
@@ -314,7 +307,7 @@
                                 <div class="col-sm-5">
                                     <div class="right-cover">
                                         <h3>Salads</h3>
-                                        <img src="https://goldenleafresorts.com/img/resturant/salads.jpg" class="menu-img img-fluid" alt="hotel golden resort food image">
+                                        <img src="https://vashuinternationalresorts.com/img/resturant/salads.jpg" class="menu-img img-fluid" alt="hotel golden resort food image">
                                     </div>
                                 </div>
                             </div>
@@ -345,7 +338,7 @@
                                 <div class="col-sm-5">
                                     <div class="right-cover">
                                         <h3>Drink</h3>
-                                        <img src="https://goldenleafresorts.com/img/resturant/hotel_spcial_drink.jpg" class="menu-img img-fluid" alt="golden leaf special drink image">
+                                        <img src="https://vashuinternationalresorts.com/img/resturant/hotel_spcial_drink.jpg" class="menu-img img-fluid" alt="VashuInternationalhotel special drink image">
                                     </div>
                                 </div>
                             </div>
@@ -392,93 +385,93 @@
                 <div class="row no-gutter gallery slideanim">
 
                     <div class="col-sm-4 portfolio-item">
-                        <a href="https://goldenleafresorts.com/img/resturant/bar_outside_view.jpg" data-fancybox="restaurantImg" class="portfolio-link">
+                        <a href="https://vashuinternationalresorts.com/img/resturant/bar_outside_view.jpg" data-fancybox="restaurantImg" class="portfolio-link">
                             <div class="caption">
                                 <div class="caption-content">
                                     <i class="fa fa-instagram fa-3x"></i>
                                 </div>
                             </div>
-                            <img src="https://goldenleafresorts.com/img/resturant/bar_outside_view.jpg" class="img-fluid " alt="hotel golden leaf bar image">
+                            <img src="https://vashuinternationalresorts.com/img/resturant/bar_outside_view.jpg" class="img-fluid " alt="hotel VashuInternationalhotel bar image">
                         </a>
                     </div>
                     <div class="col-sm-4 portfolio-item">
-                        <a href="https://goldenleafresorts.com/img/resturant/bar-img.jpg" data-fancybox="restaurantImg" class="portfolio-link">
+                        <a href="https://vashuinternationalresorts.com/img/resturant/bar-img.jpg" data-fancybox="restaurantImg" class="portfolio-link">
                             <div class="caption">
                                 <div class="caption-content">
                                     <i class="fa fa-instagram fa-3x"></i>
                                 </div>
                             </div>
-                            <img src="https://goldenleafresorts.com/img/resturant/bar-img.jpg" class="img-fluid" alt="hotel golden leaf bar image">
+                            <img src="https://vashuinternationalresorts.com/img/resturant/bar-img.jpg" class="img-fluid" alt="hotel VashuInternationalhotel bar image">
                         </a>
                     </div>
                     <div class="col-sm-4 portfolio-item">
-                        <a href="https://goldenleafresorts.com/img/resturant/hotel_spcial_drink.jpg" data-fancybox="restaurantImg" class="portfolio-link">
+                        <a href="https://vashuinternationalresorts.com/img/resturant/hotel_spcial_drink.jpg" data-fancybox="restaurantImg" class="portfolio-link">
                             <div class="caption">
                                 <div class="caption-content">
                                     <i class="fa fa-instagram fa-3x"></i>
                                 </div>
                             </div>
-                            <img src="https://goldenleafresorts.com/img/resturant/hotel_spcial_drink.jpg" class="img-fluid" alt="hotel golden leaf special drink image">
+                            <img src="https://vashuinternationalresorts.com/img/resturant/hotel_spcial_drink.jpg" class="img-fluid" alt="hotel VashuInternationalhotel special drink image">
                         </a>
                     </div>
                     <div class="col-sm-4 portfolio-item">
-                        <a href="https://goldenleafresorts.com/img/resturant/guest_image.jpg" data-fancybox="restaurantImg" class="portfolio-link">
+                        <a href="https://vashuinternationalresorts.com/img/resturant/guest_image.jpg" data-fancybox="restaurantImg" class="portfolio-link">
                             <div class="caption">
                                 <div class="caption-content">
                                     <i class="fa fa-instagram fa-3x"></i>
                                 </div>
                             </div>
-                            <img src="https://goldenleafresorts.com/img/resturant/guest_image.jpg" class="img-fluid" alt="hotel golden leaf restaurant image">
+                            <img src="https://vashuinternationalresorts.com/img/resturant/guest_image.jpg" class="img-fluid" alt="hotel VashuInternationalhotel restaurant image">
                         </a>
                     </div>
                     <div class="col-sm-4 portfolio-item">
-                        <a href="https://goldenleafresorts.com/img/resturant/cafe-area.jpg" data-fancybox="restaurantImg" class="portfolio-link">
+                        <a href="https://vashuinternationalresorts.com/img/resturant/cafe-area.jpg" data-fancybox="restaurantImg" class="portfolio-link">
                             <div class="caption">
                                 <div class="caption-content">
                                     <i class="fa fa-instagram fa-3x"></i>
                                 </div>
                             </div>
-                            <img src="https://goldenleafresorts.com/img/resturant/cafe-area.jpg" class="img-fluid" alt="hotel golden leaf  cafeteria image">
+                            <img src="https://vashuinternationalresorts.com/img/resturant/cafe-area.jpg" class="img-fluid" alt="hotel VashuInternationalhotel  cafeteria image">
                         </a>
                     </div>
                     <div class="col-sm-4 portfolio-item">
-                        <a href="https://goldenleafresorts.com/img/resturant/mocktail-drink.jpg" data-fancybox="restaurantImg" class="portfolio-link">
+                        <a href="https://vashuinternationalresorts.com/img/resturant/mocktail-drink.jpg" data-fancybox="restaurantImg" class="portfolio-link">
                             <div class="caption">
                                 <div class="caption-content">
                                     <i class="fa fa-instagram fa-3x"></i>
                                 </div>
                             </div>
-                            <img src="https://goldenleafresorts.com/img/resturant/mocktail-drink.jpg" class="img-fluid" alt="hotel golden leaf restaurant special drink image">
+                            <img src="https://vashuinternationalresorts.com/img/resturant/mocktail-drink.jpg" class="img-fluid" alt="hotel VashuInternationalhotel restaurant special drink image">
                         </a>
                     </div>
                     <div class="col-sm-4 portfolio-item">
-                        <a href="https://goldenleafresorts.com/img/resturant/goldenleaf-restaurant.webp" data-fancybox="restaurantImg" class="portfolio-link">
+                        <a href="https://vashuinternationalresorts.com/img/resturant/vashuinternational-restaurant.webp" data-fancybox="restaurantImg" class="portfolio-link">
                             <div class="caption">
                                 <div class="caption-content">
                                     <i class="fa fa-instagram fa-3x"></i>
                                 </div>
                             </div>
-                            <img src="https://goldenleafresorts.com/img/resturant/goldenleaf-restaurant.webp" class="img-fluid" alt="hotel golden leaf restaurant  image">
+                            <img src="https://vashuinternationalresorts.com/img/resturant/vashuinternational-restaurant.webp" class="img-fluid" alt="hotel VashuInternationalhotel restaurant  image">
                         </a>
                     </div>
                     <div class="col-sm-4 portfolio-item">
-                        <a href="https://goldenleafresorts.com/img/resturant/goldenleaf_restaurant.webp" data-fancybox="restaurantImg" class="portfolio-link">
+                        <a href="https://vashuinternationalresorts.com/img/resturant/vashuinternational_restaurant.webp" data-fancybox="restaurantImg" class="portfolio-link">
                             <div class="caption">
                                 <div class="caption-content">
                                     <i class="fa fa-instagram fa-3x"></i>
                                 </div>
                             </div>
-                            <img src="https://goldenleafresorts.com/img/resturant/goldenleaf_restaurant.webp" class="img-fluid" alt="hotel golden leaf restaurant  image">
+                            <img src="https://vashuinternationalresorts.com/img/resturant/vashuinternational_restaurant.webp" class="img-fluid" alt="hotel VashuInternationalhotel restaurant  image">
                         </a>
                     </div>
                     <div class="col-sm-4 portfolio-item">
-                        <a href="https://goldenleafresorts.com/img/resturant/cafeArea-goldenleaf.webp" data-fancybox="restaurantImg" class="portfolio-link">
+                        <a href="https://vashuinternationalresorts.com/img/resturant/cafeArea-vashuinternational.webp" data-fancybox="restaurantImg" class="portfolio-link">
                             <div class="caption">
                                 <div class="caption-content">
                                     <i class="fa fa-instagram fa-3x"></i>
                                 </div>
                             </div>
-                            <img src="https://goldenleafresorts.com/img/resturant/cafeArea-goldenleaf.webp" class="img-fluid" alt="hotel golden leaf restaurant  image">
+                            <img src="https://vashuinternationalresorts.com/img/resturant/cafeArea-vashuinternational.webp" class="img-fluid" alt="hotel VashuInternationalhotel restaurant  image">
                         </a>
                     </div>
                 </div>
@@ -489,7 +482,7 @@
             <div class="modal-dialog modal-dialog-centered">
                 <div class="modal-content">
                     <div class="modal-body">
-                        <embed src="https://goldenleafresorts.com/img/menu/food-menu.pdf" width="100%" height="550px" type="application/pdf">
+                        <embed src="https://vashuinternationalresorts.com/img/menu/food-menu.pdf" width="100%" height="550px" type="application/pdf">
                         <div class="modal-btn delete-action">
                             <div class="row">
 

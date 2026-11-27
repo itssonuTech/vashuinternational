@@ -36,7 +36,7 @@
                             Get In Touch
                         </h2>
                     </div>
-                    <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d14705.464838499962!2d86.2051766!3d22.8629266!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f5e162c5ca0ab1%3A0xd20007731b3db635!2sGolden%20Leaf%20Resort!5e0!3m2!1sen!2sin!4v1703331781096!5m2!1sen!2sin" width="600" height="450" style="border:0; transform: scale(1)!important;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    <iframe src="https://maps.google.com/maps?q=Nawada,+Bihar,+India+805110&t=&z=14&ie=UTF8&iwloc=&output=embed" width="100%" height="450" style="border:0; border-radius: 12px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
                 </div>
 
             </div>
